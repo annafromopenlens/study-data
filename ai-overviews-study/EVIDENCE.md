@@ -16,17 +16,16 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | 6 | Rebuttal | these features are rooted in its core Search ranking and quality systems | are rooted in our core Search ranking and quality systems | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified | The article's wording is a paraphrase of the source's 'our'. In the guide this sentence explains why SEO still matters. |
 | 9 | How often | The OpenLens docs say OpenLens retries a search when no AI Overview shows on the first try | When a search doesn't surface an AI Overview on the first try, OpenLens now retries before recording it as absent, so transient misses don't understate your visibility. | https://docs.openlens.com/changelog/overview#improved | Verified Dec 9 through OpenLens docs search | Changelog entry 'Google AI Overview retries'. |
 | 10 | What the links point to | The OpenLens docs say OpenLens's Google AI platform measures Google's AI Overviews | Google AI measures Google's AI Overviews. | https://docs.openlens.com/glossary#platforms | Verified Dec 9 | The run's export doesn't record which Google surface was asked |
-| 11 | Introduction | Google AI Overviews carries links to "supporting information from the web" | Click the links to supporting information from the web | https://support.google.com/websearch/answer/14901683 | Checked Dec 9 through a page fetch summary; reopen the page in a browser to confirm the exact line | Section "How AI Overviews work"; the sentence continues "and try other Google Search results too" and sits in the double-check guidance |
+| 11 | Introduction | Google tells searchers to click the links to "supporting information from the web" | Click the links to supporting information from the web | https://support.google.com/websearch/answer/14901683 | Checked Dec 9 through a page fetch summary; reopen the page in a browser to confirm the exact line | Section "How AI Overviews work"; the sentence continues "and try other Google Search results too" and sits in the double-check guidance |
 | 12 | How often | Google's Search Help page says AI Overviews appear "when our systems determine that generative AI can be especially helpful" | when our systems determine that generative AI can be especially helpful | https://support.google.com/websearch/answer/14901683 | Checked Dec 9 through a page fetch summary; reopen the page in a browser to confirm the exact line | Section "AI Overviews in Search results" |
-| 13 | TL;DR | and that its AI features are rooted in its core Search ranking and quality systems | are rooted in our core Search ranking and quality systems | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified | "our" became "its", as in row 6 |
+| 13 | TL;DR | According to Google, AI Overviews are rooted in its core Search ranking and quality systems | are rooted in our core Search ranking and quality systems | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified | "our" became "its", as in row 6 |
 | 14 | The OpenLens agent | the 13 platforms OpenLens tracks | One of the thirteen AI systems OpenLens measures | https://docs.openlens.com/glossary | Checked by a reviewer Dec 9 | Counts may change |
 
 ## OpenLens study figures
 
 | # | Article section | Claim in the article (verbatim) | Where the figure comes from (`queries.sql`) |
 |---|---|---|---|
-| S1 | Coverage | OpenLens recorded no AI Overview for 4 of the 200 searches, and 4 more searches returned no stored answer | query 1: stored_but_no_overview 4, no_answer_stored 4 |
-| S2 | Method | OpenLens captured a usable answer for 192 of 200 local searches it ran on Google | query 1: usable_answers 192 of 200 (96.0%) |
+| S2 | Method | Of the 200 searches, 196 stored an answer and 192 were usable | query 1: answers_stored 196, usable_answers 192 |
 | S10 | Source types | 61 of 192 answers (32%) linked a directory | query 2: directory_or_listing 61 of 192 (31.8%) |
 | S11 | Source types | business websites (26%) | query 2: brand_or_business 49 of 192 (25.5%) |
 | S12 | Source types | 116 of the 315 links (37%) pointed to one | query 3: directory_or_listing 116 of 315 (36.8%) |
@@ -44,6 +43,21 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S28 | Per service | Yelp led for roofers (8 of 19 answers, 42%) and Angi was second (4 of 19, 21%) | query 7: Roofing contractor yelp.com 8, angi.com 4; query 6: 19 usable |
 | S29 | Per service | Yelp led or tied among directories for 8 of the 10 services | query 7: Yelp top or tied top for every service except personal injury lawyer and real estate agent |
 | S31 | Per service table | Healthgrades, Yelp (1 each) | query 7: Dentist healthgrades.com 1, yelp.com 1 |
+| S38 | Source types | OpenLens stored links for 81 of the 192 usable answers, 315 links in all | query 5: answers_with_links 81, usable 192, links 315 |
+| S39 | Limits | 111 of 192 answers (58%) had no stored links | 192 minus 81 = 111; 111 / 192 = 57.8% |
+| S40 | Limits | Each service has 18 to 20 usable answers | query 6: usable_answers range 18 to 20 |
+| S41 | Source types table | (table row) Community (forums, social networks) 23 12% 26 8.3% | queries 2 and 3: community 23 (12.0%), 26 links (8.3%) |
+| S42 | Source types table | (table row) Review site 22 11% 25 7.9% | queries 2 and 3: review_site 22 (11.5%), 25 (7.9%) |
+| S43 | Source types table | (table row) Ranked list 10 5.2% 12 3.8% | queries 2 and 3: ranked_list 10, 12 |
+| S44 | Source types table | (table row) Reference 2 1.0% 2 0.6% | queries 2 and 3: reference 2, 2 |
+| S45 | Source types table | (table row) Other 2 1.0% 2 0.6% | queries 2 and 3: other 2, 2 |
+| S46 | Source types table | (table row) Business or brand site 49 26% 114 36% | queries 2 and 3: brand_or_business 49 (25.5%), 114 (36.2%) |
+| S47 | Source types table | (table row) Directory or listing 61 32% 116 37% | queries 2 and 3: directory_or_listing 61 (31.8%), 116 (36.8%) |
+| S48 | Limits | with two exceptions: Google Maps links count as directories and Wirecutter links as review sites | queries.sql classification rules (url rules before the domain map) |
+| S49 | Limits | Reddit and Facebook count as community | domain-map.csv: reddit.com, facebook.com category community |
+| S50 | Method | We ran 200 Google searches once, on December 2, 2026, from the US | ai-overviews-study/README.md, Method section |
+| S51 | Source types | Community sites were linked in 12% of answers | query 2: community 23 of 192 (12.0%) |
+| S52 | Limits | OpenLens recorded no AI Overview for 4 of the 200 searches, and 4 more searches returned no stored answer | query 1: stored_but_no_overview 4, no_answer_stored 4 |
 
 ## What this record does not cover
 

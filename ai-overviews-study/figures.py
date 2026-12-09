@@ -93,7 +93,7 @@ items = [("Yelp", sites["yelp.com"][1]), ("Reddit", sites["reddit.com"][1]), ("F
 items.sort(key=lambda t: -t[1])
 hbar("fig-05-top-sites", "Yelp was linked in 34 of 192 answers",
      "Answers with a stored link to each of the most frequent sites",
-     [i[0] for i in items], [i[1] for i in items], [f"{i[1]}  ({i[1]/192*100:.1f}%)" for i in items],
+     [i[0] for i in items], [i[1] for i in items], [f"{i[1]}  ({i[1]/192*100:.0f}%)" if i[1]/192*100 >= 10 else f"{i[1]}  ({i[1]/192*100:.1f}%)" for i in items],
      [BLUE if i[0] == "Yelp" else GRID for i in items],
      "Justia and Super Lawyers appeared only in injury lawyer answers. Source: OpenLens study, December 2026.", h=4.8)
 print("wrote", sorted(p.name for p in out.glob("*.png")))
