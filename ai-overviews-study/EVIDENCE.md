@@ -42,7 +42,7 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S26 | Per service | Justia and Super Lawyers were each linked in 10 of 20 injury lawyer answers (50%) | query 7: justia.com 10, superlawyers.com 10; query 6: 20 usable |
 | S27 | Per service | Zillow was the most cited directory for agents, in 6 of 20 answers (30%) | query 7: Real estate agent zillow.com 6; query 6: 20 usable |
 | S28 | Per service | Yelp led for roofers (8 of 19 answers, 42%) and Angi was second (4 of 19, 21%) | query 7: Roofing contractor yelp.com 8, angi.com 4; query 6: 19 usable |
-| S29 | Per service | Yelp led or tied among directories for 8 of the 10 services | query 7: Yelp top or tied top for every service except personal injury lawyer and real estate agent |
+| S29 | Per service | Yelp was the most-linked or tied directory in 8 of the 10 services, including veterinarians, auto repair, electricians, plumbers and hair salons, though for hair salons and dentists that rests on 1 answer | query 7: Yelp top or tied top for every service except personal injury lawyer and real estate agent |
 | S31 | Per service table | Healthgrades, Yelp (1 each) | query 7: Dentist healthgrades.com 1, yelp.com 1 |
 | S38 | Source types | OpenLens stored links for 81 of the 192 usable answers, 315 links in all | query 5: answers_with_links 81, usable 192, links 315 |
 | S39 | Limits | 111 of 192 answers (58%) had no stored links | 192 minus 81 = 111; 111 / 192 = 57.8% |
@@ -61,6 +61,17 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S52 | Limits | OpenLens recorded no AI Overview for 4 of the 200 searches, and 4 more searches returned no stored answer | query 1: stored_but_no_overview 4, no_answer_stored 4 |
 | S53 | TL;DR | Reviews and directory listings: directories are where its local links point most often, Yelp for most services, Justia and Super Lawyers for injury lawyers, Zillow for real estate agents | queries 2 and 7: directory_or_listing most answers (61 of 192); top directory per service |
 | S54 | TL;DR | Press that names you: news and media sites were a smaller source of links than directories or business sites | query 2: news_media 16 of 192 (8.3%) against directory 61 and business 49 |
+| S55 | Per service table (table row) | Personal injury lawyer | 20 | 15 | 11 | Justia, Super Lawyers (10 each) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
+| S56 | Per service table (table row) | Real estate agent | 20 | 12 | 5 | Zillow (6) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
+| S57 | Per service table (table row) | Roofing contractor | 19 | 9 | 8 | Yelp (8) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
+| S58 | Per service table (table row) | Veterinarian | 20 | 6 | 5 | Yelp (6) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
+| S59 | Per service table (table row) | Auto repair | 19 | 4 | 3 | Yelp (4) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
+| S60 | Per service table (table row) | Chiropractor | 19 | 3 | 6 | Yelp, Zocdoc (2 each) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
+| S61 | Per service table (table row) | Electrician | 19 | 6 | 4 | Yelp (4) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
+| S62 | Per service table (table row) | Hair salon | 18 | 1 | 4 | Yelp (1) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
+| S63 | Per service table (table row) | Plumber | 20 | 4 | 2 | Yelp (3) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
+| S64 | Headline answer | in the links OpenLens stored for local searches, directories such as Yelp came first, then business sites and community sites | query 2 and 4: directory 61 of 192 answers, business 49, community 23; Yelp 34 answers |
+| S65 | Introduction | what Google says where it says anything | wording only: Google is cited for Business Profile eligibility and schema, not for reviews or press |
 
 ## What this record does not cover
 
