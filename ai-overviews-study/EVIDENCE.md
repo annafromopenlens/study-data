@@ -18,8 +18,9 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | 10 | What the links point to | The OpenLens docs say OpenLens's Google AI platform measures Google's AI Overviews | Google AI measures Google's AI Overviews. | https://docs.openlens.com/glossary#platforms | Verified Dec 9 | The run's export doesn't record which Google surface was asked |
 | 11 | Introduction | Google tells searchers to click the links to "supporting information from the web" | Click the links to supporting information from the web | https://support.google.com/websearch/answer/14901683 | Checked Dec 9 through a page fetch summary; reopen the page in a browser to confirm the exact line | Section "How AI Overviews work"; the sentence continues "and try other Google Search results too" and sits in the double-check guidance |
 | 12 | How often | Google's Search Help page says AI Overviews appear "when our systems determine that generative AI can be especially helpful" | when our systems determine that generative AI can be especially helpful | https://support.google.com/websearch/answer/14901683 | Checked Dec 9 through a page fetch summary; reopen the page in a browser to confirm the exact line | Section "AI Overviews in Search results" |
-| 13 | TL;DR | According to Google, AI Overviews are rooted in its core Search ranking and quality systems | are rooted in our core Search ranking and quality systems | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified | "our" became "its", as in row 6 |
 | 14 | The OpenLens agent | the 13 platforms OpenLens tracks | One of the thirteen AI systems OpenLens measures | https://docs.openlens.com/glossary | Checked by a reviewer Dec 9 | Counts may change |
+| 15 | TL;DR | Google Business Profile: Google says it can help your business be visible in AI responses | can help your products and services to be visible in both AI responses and other Google Search results | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified | Paraphrase of row 1 |
+| 16 | TL;DR | Schema: Google says no special markup is needed, so it is an optional check | there's no special schema.org markup you need to add | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified | Paraphrase of row 4; "so it is an optional check" is the article's inference |
 
 ## OpenLens study figures
 
@@ -58,6 +59,8 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S50 | Method | We ran 200 Google searches once, on December 2, 2026, from the US | ai-overviews-study/README.md, Method section |
 | S51 | Source types | Community sites were linked in 12% of answers | query 2: community 23 of 192 (12.0%) |
 | S52 | Limits | OpenLens recorded no AI Overview for 4 of the 200 searches, and 4 more searches returned no stored answer | query 1: stored_but_no_overview 4, no_answer_stored 4 |
+| S53 | TL;DR | Reviews and directory listings: directories are where its local links point most often, Yelp for most services, Justia and Super Lawyers for injury lawyers, Zillow for real estate agents | queries 2 and 7: directory_or_listing most answers (61 of 192); top directory per service |
+| S54 | TL;DR | Press that names you: news and media sites were a smaller source of links than directories or business sites | query 2: news_media 16 of 192 (8.3%) against directory 61 and business 49 |
 
 ## What this record does not cover
 
