@@ -23,6 +23,8 @@ This repository is public. These rules are enforced by `scripts/check_guardrails
 
 8. **Only OpenLens team members open pull requests.** Everyone else is welcome to open an issue. A pull request from anyone outside the OpenLens team is closed without review.
 
+9. **Never cite private product code.** No file paths, line numbers, constants, commit hashes or code excerpts from OpenLens's private repositories, in any file here. Product facts come only from public documentation.
+
 Each study lives in its own folder with a README that says what the data is for, how it was collected, what each file holds, and how to re-run it.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a study.

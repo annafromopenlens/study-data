@@ -17,7 +17,7 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | 7 | What the links point to | Google's guide says its AI features show prominent, clickable links to web pages that support the information in the response | showing prominent, clickable links to relevant web pages that support the information in the response | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified (paraphrase) | The article drops 'relevant'. |
 | 8 | (cut Dec 9) | Google's AI features guide doesn't say when an overview shows | (absence claim, cut from the article after review round 1) | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Absence claim | Two reviewers read the whole guide (Dec 7 and Dec 8) and found no statement about when an overview shows. |
 | 9 | How often | The OpenLens docs say OpenLens retries a search when no AI Overview shows on the first try | When a search doesn't surface an AI Overview on the first try, OpenLens now retries before recording it as absent, so transient misses don't understate your visibility. | https://docs.openlens.com/changelog/overview#improved | Verified Dec 9 through OpenLens docs search | Changelog entry 'Google AI Overview retries'. |
-| 10 | What the links point to | OpenLens requested Google's AI Overview for these searches | Google AI measures Google's AI Overviews. | https://docs.openlens.com/glossary#platforms | Verified Dec 9 through OpenLens docs search | The docs describe the platform in general. They don't prove this run's route; the article says engineering hasn't confirmed it. |
+| 10 | What the links point to | The OpenLens docs say OpenLens's Google AI platform measures Google's AI Overviews | Google AI measures Google's AI Overviews. | https://docs.openlens.com/glossary#platforms | Verified Dec 9 | The run's export doesn't record which Google surface was asked |
 
 ## OpenLens study figures
 
@@ -37,7 +37,7 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S12 | Source types | 116 of the 315 links (37%) pointed to one | query 3: directory_or_listing 116 of 315 (36.8%) |
 | S13 | Source types | Review sites appeared in 22 answers (11%) | query 2: review_site 22 (11.5%) |
 | S14 | Source types | News and media sites appeared in 16 of 192 answers (8.3%) and made up 18 of 315 links (5.7%) | query 2: news_media 16 (8.3%); query 3: news_media 18 (5.7%) |
-| S15 | Source types | Business websites appeared in 49 answers (26%) and made up 114 links (36%) | query 2: 49 (25.5%); query 3: brand_or_business 114 (36.2%) |
+| S15 | Source types table | Business websites appeared in 49 answers (26%) and made up 114 links (36%) | query 2: 49 (25.5%); query 3: brand_or_business 114 (36.2%) |
 | S16 | Source types | Yelp | query 4: yelp.com 47 links, 34 answers; 34 / 192 = 17.7% |
 | S17 | Source types | Reddit (13 links, in 13 answers, 6.8%) | query 4: reddit.com 13 links, 13 answers; 13 / 192 = 6.8% |
 | S18 | Source types | Facebook (11 links, in 10 answers, 5.2%) | query 4: facebook.com 11, 10; 10 / 192 = 5.2% |
@@ -63,6 +63,6 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 
 ## What this record does not cover
 
-- Two sentences in the article rest on a code check made on December 7, 2026 (OpenLens dev commit 9bfc9119): that a language model extracts the links from Google's reference list and the overview text, and that the route requests the AI Overview block. They were not re-checked on December 9.
-- Engineering has not confirmed which Google surface this run used. The OpenLens docs say Google AI measures Google's AI Overviews.
-- The article keeps internal links to other OpenLens posts and one product sentence about the in-app agent, as published. Their claims were not re-checked.
+- Which Google surface this run asked is not recorded in the run's export. The article cites only the public docs sentence in row 10.
+- The article keeps one sentence on the number of platforms OpenLens tracks, internal links to other OpenLens posts and one product sentence about the in-app agent, as published. Their claims were not re-checked here.
+- Advice on Business Profile fields is the article's own advice, not evidence.
