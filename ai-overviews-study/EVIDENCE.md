@@ -2,7 +2,7 @@
 
 Every outside source and every study figure behind the article "How Google AI Overviews Decide Which Local Businesses to Show in 2026". Claims are copied from the article draft. Source lines are copied from the source. Search this page for a phrase, then search the source for the same phrase.
 
-Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and compare each value with `queries.sql`.
+Checked December 9, 2026. Study figures: the full SQL and its output are at the end of this file (section "The SQL behind every study figure"). To re-run, use `python3 run.py` in this folder.
 
 ## Outside sources
 
@@ -88,3 +88,242 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 - Rows 11 and 12 were checked through a page fetch summary, not a raw copy of the page. Reopen the Search Help page to confirm the exact lines.
 - The article keeps two internal links to other OpenLens posts and one product sentence about the in-app agent, as published. Their claims were not re-checked here.
 - Advice on Business Profile fields is the article's own advice, not evidence.
+
+## The SQL behind every study figure
+
+Each row above that says "query N" refers to the numbered query below. These are copied from `queries.sql` in this folder, with the output of `python3 run.py`. The tables they read are the CSV files in this folder (`answers.csv`, `links.csv`, `domain-map.csv`, `domain-types.csv`).
+
+### Setup (loads the CSV files)
+
+```sql
+CREATE VIEW phrasing_of AS
+SELECT service, prompt, usable,
+       CASE WHEN prompt LIKE 'best %' THEN 'best' WHEN prompt LIKE '% near %' THEN 'near' ELSE 'other' END AS phrasing
+FROM answers;
+
+CREATE VIEW classified AS
+SELECT l.service, l.prompt, l.url, l.domain,
+  COALESCE(
+    -- 1. URL rules
+    CASE
+      WHEN (l.domain = 'google.com' OR l.domain LIKE '%.google.com') AND l.url LIKE '%/maps%' THEN 'directory_or_listing'
+      WHEN (l.domain = 'goo.gl' OR l.domain LIKE '%.goo.gl') AND l.url LIKE '%/maps%' THEN 'directory_or_listing'
+      WHEN (l.domain = 'nytimes.com' OR l.domain LIKE '%.nytimes.com') AND l.url LIKE '%/wirecutter%' THEN 'review_site'
+    END,
+    -- 2. The domain map: the domain itself, then its parent domain
+    (SELECT category FROM domain_map m WHERE m.domain = l.domain AND m.url_contains = ''),
+    (SELECT category FROM domain_map m WHERE m.url_contains = '' AND m.domain =
+        CASE WHEN length(l.domain) - length(replace(l.domain, '.', '')) >= 2
+             THEN substr(l.domain, instr(l.domain, '.') + 1) ELSE l.domain END),
+    -- 3. OpenLens's own domain type
+    (SELECT category FROM domain_types t WHERE t.domain = l.domain),
+    'unclassified') AS category
+FROM links l;
+```
+
+### Query 1 coverage
+
+```sql
+-- 200 searches were planned (10 services x 10 cities x 2 phrasings); answers.csv holds the 196 that came back.
+SELECT 200 AS expected_searches,
+       count(*) AS answers_stored,
+       sum(usable) AS usable_answers,
+       round(100.0 * sum(usable) / 200, 1) AS usable_pct,
+       sum(1 - usable) AS stored_but_no_overview,
+       200 - count(*) AS no_answer_stored
+FROM answers;
+```
+
+Output:
+
+```
+expected_searches | answers_stored | usable_answers | usable_pct | stored_but_no_overview | no_answer_stored
+200 | 196 | 192 | 96.0 | 4 | 4
+```
+
+### Query 2 share of usable answers citing each source type (base: usable answers)
+
+```sql
+SELECT category,
+       count(DISTINCT service || '|' || prompt) AS answers_citing,
+       (SELECT sum(usable) FROM answers) AS usable_answers,
+       round(100.0 * count(DISTINCT service || '|' || prompt) / (SELECT sum(usable) FROM answers), 1) AS share_pct
+FROM classified WHERE category != 'not_a_source'
+GROUP BY category ORDER BY answers_citing DESC, category;
+```
+
+Output:
+
+```
+category | answers_citing | usable_answers | share_pct
+directory_or_listing | 61 | 192 | 31.8
+brand_or_business | 49 | 192 | 25.5
+community | 23 | 192 | 12.0
+review_site | 22 | 192 | 11.5
+news_media | 16 | 192 | 8.3
+ranked_list | 10 | 192 | 5.2
+other | 2 | 192 | 1.0
+reference | 2 | 192 | 1.0
+```
+
+### Query 3 share of links by source type
+
+```sql
+SELECT category, count(*) AS links,
+       (SELECT count(*) FROM classified WHERE category != 'not_a_source') AS all_links,
+       round(100.0 * count(*) / (SELECT count(*) FROM classified WHERE category != 'not_a_source'), 1) AS share_pct
+FROM classified WHERE category != 'not_a_source'
+GROUP BY category ORDER BY links DESC, category;
+```
+
+Output:
+
+```
+category | links | all_links | share_pct
+directory_or_listing | 116 | 315 | 36.8
+brand_or_business | 114 | 315 | 36.2
+community | 26 | 315 | 8.3
+review_site | 25 | 315 | 7.9
+news_media | 18 | 315 | 5.7
+ranked_list | 12 | 315 | 3.8
+other | 2 | 315 | 0.6
+reference | 2 | 315 | 0.6
+```
+
+### Query 4 most cited sites
+
+```sql
+SELECT domain, category, count(*) AS links,
+       count(DISTINCT service || '|' || prompt) AS answers_citing
+FROM classified WHERE category != 'not_a_source'
+GROUP BY domain, category ORDER BY answers_citing DESC, links DESC, domain LIMIT 12;
+```
+
+Output:
+
+```
+domain | category | links | answers_citing
+yelp.com | directory_or_listing | 47 | 34
+reddit.com | community | 13 | 13
+facebook.com | community | 11 | 10
+justia.com | directory_or_listing | 10 | 10
+angi.com | directory_or_listing | 8 | 7
+zillow.com | directory_or_listing | 6 | 6
+attorneys.superlawyers.com | directory_or_listing | 5 | 5
+superlawyers.com | directory_or_listing | 5 | 5
+thumbtack.com | directory_or_listing | 5 | 5
+realtrends.com | ranked_list | 5 | 4
+lawyers.findlaw.com | directory_or_listing | 4 | 4
+ontoplist.com | ranked_list | 4 | 4
+```
+
+### Query 5 link coverage (answers with links, links per answer, homepage links)
+
+```sql
+SELECT count(DISTINCT service || '|' || prompt) AS answers_with_links,
+       (SELECT sum(usable) FROM answers) AS usable_answers,
+       round(100.0 * count(DISTINCT service || '|' || prompt) / (SELECT sum(usable) FROM answers), 1) AS pct_with_links,
+       count(*) AS links,
+       round(1.0 * count(*) / count(DISTINCT service || '|' || prompt), 2) AS links_per_answer_with_links,
+       sum(CASE WHEN url REGEXP '^https?://[^/?#]+/?([?#].*)?$' THEN 1 ELSE 0 END) AS homepage_links,
+       round(100.0 * sum(CASE WHEN url REGEXP '^https?://[^/?#]+/?([?#].*)?$' THEN 1 ELSE 0 END) / count(*), 1) AS homepage_pct
+FROM classified WHERE category != 'not_a_source';
+```
+
+Output:
+
+```
+answers_with_links | usable_answers | pct_with_links | links | links_per_answer_with_links | homepage_links | homepage_pct
+81 | 192 | 42.2 | 315 | 3.89 | 215 | 68.3
+```
+
+### Query 6 by service
+
+```sql
+SELECT a.service,
+       sum(a.usable) AS usable_answers,
+       (SELECT count(DISTINCT c.prompt) FROM classified c WHERE c.service = a.service AND c.category != 'not_a_source') AS with_links,
+       (SELECT count(DISTINCT c.prompt) FROM classified c WHERE c.service = a.service AND c.category = 'directory_or_listing') AS citing_directory,
+       (SELECT count(DISTINCT c.prompt) FROM classified c WHERE c.service = a.service AND c.category = 'brand_or_business') AS citing_business_site,
+       (SELECT count(*) FROM classified c WHERE c.service = a.service AND c.category != 'not_a_source') AS links
+FROM answers a GROUP BY a.service ORDER BY with_links DESC, a.service;
+```
+
+Output:
+
+```
+service | usable_answers | with_links | citing_directory | citing_business_site | links
+Personal injury lawyer | 20 | 16 | 15 | 11 | 89
+Real estate agent | 20 | 13 | 12 | 5 | 54
+Roofing contractor | 19 | 13 | 9 | 8 | 55
+Veterinarian | 20 | 8 | 6 | 5 | 28
+Auto repair | 19 | 6 | 4 | 3 | 13
+Chiropractor | 19 | 6 | 3 | 6 | 19
+Electrician | 19 | 6 | 6 | 4 | 30
+Hair salon | 18 | 6 | 1 | 4 | 9
+Plumber | 20 | 5 | 4 | 2 | 14
+Dentist | 18 | 2 | 1 | 1 | 4
+```
+
+### Query 7 top directories per service (answers citing; ties alphabetical; top 3)
+
+```sql
+SELECT service, domain, answers_citing, links_total FROM (
+  SELECT service, domain, answers_citing, links_total,
+         row_number() OVER (PARTITION BY service ORDER BY answers_citing DESC, links_total DESC, domain) AS rn
+  FROM (
+    SELECT service,
+           CASE WHEN domain LIKE '%.%.%' THEN substr(domain, instr(domain, '.') + 1) ELSE domain END AS domain,
+           count(DISTINCT prompt) AS answers_citing, count(*) AS links_total
+    FROM classified WHERE category = 'directory_or_listing'
+    GROUP BY service, 2))
+WHERE rn <= 3 ORDER BY service, rn;
+```
+
+Output:
+
+```
+service | domain | answers_citing | links_total
+Auto repair | yelp.com | 4 | 9
+Chiropractor | yelp.com | 2 | 3
+Chiropractor | zocdoc.com | 2 | 2
+Chiropractor | healthgrades.com | 1 | 1
+Dentist | healthgrades.com | 1 | 1
+Dentist | yelp.com | 1 | 1
+Electrician | yelp.com | 4 | 8
+Electrician | angi.com | 2 | 3
+Electrician | bbb.org | 1 | 1
+Hair salon | yelp.com | 1 | 3
+Personal injury lawyer | justia.com | 10 | 10
+Personal injury lawyer | superlawyers.com | 10 | 10
+Personal injury lawyer | findlaw.com | 4 | 4
+Plumber | yelp.com | 3 | 3
+Plumber | angi.com | 2 | 2
+Plumber | thumbtack.com | 2 | 2
+Real estate agent | zillow.com | 6 | 6
+Real estate agent | yelp.com | 4 | 5
+Real estate agent | fastexpert.com | 3 | 4
+Roofing contractor | yelp.com | 8 | 8
+Roofing contractor | angi.com | 4 | 4
+Roofing contractor | bbb.org | 2 | 2
+Veterinarian | yelp.com | 6 | 6
+```
+
+### Query 8 by phrasing
+
+```sql
+SELECT p.phrasing, sum(p.usable) AS usable_answers,
+       (SELECT count(DISTINCT c.service || '|' || c.prompt) FROM classified c
+         WHERE c.category != 'not_a_source'
+           AND (CASE WHEN c.prompt LIKE 'best %' THEN 'best' WHEN c.prompt LIKE '% near %' THEN 'near' ELSE 'other' END) = p.phrasing) AS with_links
+FROM phrasing_of p GROUP BY p.phrasing ORDER BY p.phrasing;
+```
+
+Output:
+
+```
+phrasing | usable_answers | with_links
+best | 97 | 53
+near | 95 | 28
+```
+
