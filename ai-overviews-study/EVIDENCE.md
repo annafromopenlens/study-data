@@ -59,7 +59,7 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S50 | Method | We ran 200 Google searches once, on December 2, 2026, from the US | ai-overviews-study/README.md, Method section |
 | S51 | Source types | Community sites were linked in 12% of answers | query 2: community 23 of 192 (12.0%) |
 | S52 | Limits | OpenLens recorded no AI Overview for 4 of the 200 searches, and 4 more searches returned no stored answer | query 1: stored_but_no_overview 4, no_answer_stored 4 |
-| S53 | TL;DR | Reviews and directory listings: in the links OpenLens stored, directories came first, Yelp for most services, Justia and Super Lawyers for injury lawyers, Zillow for real estate agents | queries 2 and 7: directory_or_listing most answers (61 of 192); top directory per service |
+| S53 | TL;DR | Reviews and directory listings: in the 192 answers OpenLens recorded, the links pointed most often to directories, Yelp for most services, Justia and Super Lawyers for injury lawyers, Zillow for real estate agents | queries 2 and 7: directory_or_listing most answers (61 of 192); top directory per service |
 | S54 | TL;DR | Press that names you: news and media sites were a smaller source of links than directories or business sites | query 2: news_media 16 of 192 (8.3%) against directory 61 and business 49 |
 | S55 | Per service table (table row) | Personal injury lawyer | 20 | 15 | 11 | Justia, Super Lawyers (10 each) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
 | S56 | Per service table (table row) | Real estate agent | 20 | 12 | 5 | Zillow (6) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
@@ -70,7 +70,7 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S61 | Per service table (table row) | Electrician | 19 | 6 | 4 | Yelp (4) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
 | S62 | Per service table (table row) | Hair salon | 18 | 1 | 4 | Yelp (1) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
 | S63 | Per service table (table row) | Plumber | 20 | 4 | 2 | Yelp (3) | queries 6 and 7: usable, with a directory, with a business site, top directory by answers citing |
-| S64 | Headline answer | in the links OpenLens stored for local searches, directories such as Yelp came first, then business sites and community sites | query 2 and 4: directory 61 of 192 answers, business 49, community 23; Yelp 34 answers |
+| S64 | Headline answer | In the 192 local-search answers OpenLens recorded, the links captured from each answer pointed most often to directories such as Yelp, then to business sites and community sites | query 2 and 4: directory 61 of 192 answers, business 49, community 23; Yelp 34 answers |
 | S65 | Introduction | what Google says where it says anything | wording only: Google is cited for Business Profile eligibility and schema, not for reviews or press |
 | S67 | Limits | A language model extracted the links from Google's reference list and the overview text, so some may be missing or shortened to a homepage | ai-overviews-study/README.md, data notes: links were extracted by a language model; some may be missing, added or shortened to a homepage |
 | S68 | Limits | The study is one run, from the US, in English, across 10 cities | ai-overviews-study/README.md, Method section |
