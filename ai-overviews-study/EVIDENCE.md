@@ -15,7 +15,7 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | 5 | Signal 3 | structured data isn't required for generative AI search | Structured data isn't required for generative AI search | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified |  |
 | 6 | Rebuttal | these features are rooted in its core Search ranking and quality systems | are rooted in our core Search ranking and quality systems | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified | The article's wording is a paraphrase of the source's 'our'. In the guide this sentence explains why SEO still matters. |
 | 7 | What the links point to | Google's guide says its AI features show prominent, clickable links to web pages that support the information in the response | showing prominent, clickable links to relevant web pages that support the information in the response | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified (paraphrase) | The article drops 'relevant'. |
-| 8 | FAQ 1 | Google's AI features guide doesn't say when an overview shows | (absence claim, no source line) | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Absence claim | Two reviewers read the whole guide (Dec 7 and Dec 8) and found no statement about when an overview shows. |
+| 8 | (cut Dec 9) | Google's AI features guide doesn't say when an overview shows | (absence claim, cut from the article after review round 1) | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Absence claim | Two reviewers read the whole guide (Dec 7 and Dec 8) and found no statement about when an overview shows. |
 | 9 | How often | The OpenLens docs say OpenLens retries a search when no AI Overview shows on the first try | When a search doesn't surface an AI Overview on the first try, OpenLens now retries before recording it as absent, so transient misses don't understate your visibility. | https://docs.openlens.com/changelog/overview#improved | Verified Dec 9 through OpenLens docs search | Changelog entry 'Google AI Overview retries'. |
 | 10 | What the links point to | OpenLens requested Google's AI Overview for these searches | Google AI measures Google's AI Overviews. | https://docs.openlens.com/glossary#platforms | Verified Dec 9 through OpenLens docs search | The docs describe the platform in general. They don't prove this run's route; the article says engineering hasn't confirmed it. |
 
@@ -54,6 +54,12 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S29 | Per service | Yelp led or tied among directories for 8 of the 10 services | query 7: Yelp top or tied top for every service except personal injury lawyer and real estate agent |
 | S30 | Per service | Dentists had the fewest stored links (2 of 18 answers) | query 6: Dentist 18 usable, 2 with links |
 | S31 | Per service table | Healthgrades, Yelp (1 each) | query 7: Dentist healthgrades.com 1, yelp.com 1 |
+| S32 | Coverage table | Searches run 200, 100% | query 1: searches planned 200 |
+| S33 | Coverage table | Answers stored 196, 98% | query 1: 196 / 200 = 98.0% |
+| S34 | Coverage table | Usable answers 192, 96% | query 1: 192 / 200 = 96.0% |
+| S35 | Coverage table | Usable answers with stored links 81, 42% of the 192 usable | query 5: 81 / 192 = 42.2% |
+| S36 | Headline | 58% had no stored links | 111 / 192 = 57.8% |
+| S37 | Source types table | Community 23, 12%, 26 links, 8.3%; Review site 22, 11%, 25, 7.9%; Ranked list 10, 5.2%, 12, 3.8%; Reference 2, 1.0%, 2, 0.6%; Other 2, 1.0%, 2, 0.6% | queries 2 and 3 |
 
 ## What this record does not cover
 
