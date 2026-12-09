@@ -84,6 +84,7 @@ Checked December 9, 2026. Study figures: the full SQL and its output are at the 
 | S73 | Per service | We ran 10 local services. | query 6: 10 services |
 | S74 | Method | Each link's source type comes from the domain map and a short list of our own domain types in the study-data repository on GitHub. | ai-overviews-study/domain-map.csv and domain-types.csv; README: type decided by URL rule, then domain map, then domain types |
 | S75 | Per service | Reddit and Facebook are the two community sites in that list. | domain-map.csv: reddit.com and facebook.com are category community; the other listed sites are not |
+| S76 | Reviews and directory listings | The searches covered 10 local services in 10 US cities, and 192 produced usable answers. | query 6: 10 services, 192 usable answers in total; ai-overviews-study/README.md Method section: 10 cities |
 
 ## What this record does not cover
 
