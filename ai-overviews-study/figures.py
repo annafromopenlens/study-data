@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Draw the article figures from the same queries run.py uses. Needs matplotlib.
-python3 figures.py [font_dir]   writes PNGs into figures/ (2,400 px wide)."""
+python3 figures.py [font_dir] [out_dir]   writes PNGs (2,400 px wide) to out_dir, default ./figures-out.
+The repo checker rejects images, so keep the PNGs outside the repo."""
 import csv, re, sqlite3, pathlib, sys
 import matplotlib
 matplotlib.use("Agg")
@@ -8,7 +9,8 @@ import matplotlib.pyplot as plt
 from matplotlib import font_manager
 
 here = pathlib.Path(__file__).parent
-out = here / "figures"; out.mkdir(exist_ok=True)
+out = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else here.parent.parent / "figures-out"
+out.mkdir(parents=True, exist_ok=True)
 
 # --- run the study queries (same loader as run.py) ---
 db = sqlite3.connect(":memory:")
