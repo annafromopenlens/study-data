@@ -75,6 +75,12 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S67 | Limits | A language model extracted the links from Google's reference list and the overview text, so some may be missing or shortened to a homepage | ai-overviews-study/README.md, data notes: links were extracted by a language model; some may be missing, added or shortened to a homepage |
 | S68 | Limits | The study is one run, from the US, in English, across 10 cities | ai-overviews-study/README.md, Method section |
 | S69 | Limits | The business or brand category includes company sites that sell their own product, so it is not only local providers' own sites | domain-map.csv notes on business_or_brand entries |
+| S70 | Per service | Dentist | 18 | 1 | 1 | Healthgrades, Yelp (1 each) | queries 6 and 7: dentist usable 18, with a directory 1, with a business site 1; Healthgrades 1, Yelp 1 |
+| S71 | Per service | Healthgrades and Yelp were each linked in 1 of 18 dentist answers, too few to name a leader. | query 7: Dentist healthgrades.com 1, yelp.com 1; query 6: 18 usable |
+| S72 | Method | The searches covered 10 local services in 10 US cities, each phrased | ai-overviews-study/README.md, Method section; query 6: 10 services; query 8: best and near phrasings |
+| S73 | Per service | We ran 10 local services. | query 6: 10 services |
+| S74 | Method | Each link's source type comes from the domain map and a short list of our own domain types in the study-data repository on GitHub. | ai-overviews-study/domain-map.csv and domain-types.csv; README: type decided by URL rule, then domain map, then domain types |
+| S75 | Per service | Reddit and Facebook are the two community sites in that list. | domain-map.csv: reddit.com and facebook.com are category community; the other listed sites are not |
 
 ## What this record does not cover
 
