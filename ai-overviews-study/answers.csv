@@ -1,0 +1,197 @@
+service,prompt,usable
+Auto repair,"auto repair shop near Atlanta, GA",1
+Auto repair,"auto repair shop near Austin, TX",1
+Auto repair,"auto repair shop near Chicago, IL",1
+Auto repair,"auto repair shop near Denver, CO",1
+Auto repair,"auto repair shop near Houston, TX",1
+Auto repair,"auto repair shop near Los Angeles, CA",1
+Auto repair,"auto repair shop near New York, NY",1
+Auto repair,"auto repair shop near Philadelphia, PA",1
+Auto repair,"auto repair shop near Phoenix, AZ",1
+Auto repair,"auto repair shop near Seattle, WA",1
+Auto repair,"best auto repair shop in Atlanta, GA",1
+Auto repair,"best auto repair shop in Austin, TX",1
+Auto repair,"best auto repair shop in Chicago, IL",1
+Auto repair,"best auto repair shop in Denver, CO",1
+Auto repair,"best auto repair shop in Houston, TX",1
+Auto repair,"best auto repair shop in New York, NY",1
+Auto repair,"best auto repair shop in Philadelphia, PA",1
+Auto repair,"best auto repair shop in Phoenix, AZ",1
+Auto repair,"best auto repair shop in Seattle, WA",1
+Chiropractor,"best chiropractor in Atlanta, GA",1
+Chiropractor,"best chiropractor in Austin, TX",1
+Chiropractor,"best chiropractor in Chicago, IL",1
+Chiropractor,"best chiropractor in Denver, CO",1
+Chiropractor,"best chiropractor in Houston, TX",1
+Chiropractor,"best chiropractor in Los Angeles, CA",1
+Chiropractor,"best chiropractor in New York, NY",1
+Chiropractor,"best chiropractor in Philadelphia, PA",1
+Chiropractor,"best chiropractor in Phoenix, AZ",1
+Chiropractor,"best chiropractor in Seattle, WA",1
+Chiropractor,"chiropractor near Atlanta, GA",1
+Chiropractor,"chiropractor near Austin, TX",1
+Chiropractor,"chiropractor near Chicago, IL",1
+Chiropractor,"chiropractor near Denver, CO",1
+Chiropractor,"chiropractor near Houston, TX",1
+Chiropractor,"chiropractor near Los Angeles, CA",1
+Chiropractor,"chiropractor near New York, NY",1
+Chiropractor,"chiropractor near Philadelphia, PA",1
+Chiropractor,"chiropractor near Seattle, WA",1
+Dentist,"best dentist in Atlanta, GA",1
+Dentist,"best dentist in Austin, TX",1
+Dentist,"best dentist in Chicago, IL",1
+Dentist,"best dentist in Denver, CO",0
+Dentist,"best dentist in Houston, TX",1
+Dentist,"best dentist in Los Angeles, CA",1
+Dentist,"best dentist in New York, NY",1
+Dentist,"best dentist in Philadelphia, PA",1
+Dentist,"best dentist in Phoenix, AZ",1
+Dentist,"best dentist in Seattle, WA",1
+Dentist,"dentist near Atlanta, GA",1
+Dentist,"dentist near Austin, TX",1
+Dentist,"dentist near Chicago, IL",1
+Dentist,"dentist near Denver, CO",1
+Dentist,"dentist near Houston, TX",1
+Dentist,"dentist near Los Angeles, CA",0
+Dentist,"dentist near New York, NY",1
+Dentist,"dentist near Philadelphia, PA",1
+Dentist,"dentist near Phoenix, AZ",1
+Dentist,"dentist near Seattle, WA",1
+Electrician,"best electrician in Atlanta, GA",1
+Electrician,"best electrician in Austin, TX",1
+Electrician,"best electrician in Chicago, IL",1
+Electrician,"best electrician in Denver, CO",1
+Electrician,"best electrician in Houston, TX",1
+Electrician,"best electrician in Los Angeles, CA",1
+Electrician,"best electrician in New York, NY",1
+Electrician,"best electrician in Philadelphia, PA",1
+Electrician,"best electrician in Phoenix, AZ",1
+Electrician,"best electrician in Seattle, WA",1
+Electrician,"electrician near Atlanta, GA",1
+Electrician,"electrician near Austin, TX",1
+Electrician,"electrician near Denver, CO",1
+Electrician,"electrician near Houston, TX",1
+Electrician,"electrician near Los Angeles, CA",1
+Electrician,"electrician near New York, NY",1
+Electrician,"electrician near Philadelphia, PA",1
+Electrician,"electrician near Phoenix, AZ",1
+Electrician,"electrician near Seattle, WA",1
+Hair salon,"best hair salon in Atlanta, GA",1
+Hair salon,"best hair salon in Austin, TX",0
+Hair salon,"best hair salon in Chicago, IL",1
+Hair salon,"best hair salon in Denver, CO",1
+Hair salon,"best hair salon in Houston, TX",1
+Hair salon,"best hair salon in Los Angeles, CA",1
+Hair salon,"best hair salon in New York, NY",1
+Hair salon,"best hair salon in Philadelphia, PA",1
+Hair salon,"best hair salon in Phoenix, AZ",1
+Hair salon,"best hair salon in Seattle, WA",1
+Hair salon,"hair salon near Atlanta, GA",1
+Hair salon,"hair salon near Austin, TX",1
+Hair salon,"hair salon near Chicago, IL",1
+Hair salon,"hair salon near Denver, CO",1
+Hair salon,"hair salon near Houston, TX",1
+Hair salon,"hair salon near Los Angeles, CA",1
+Hair salon,"hair salon near New York, NY",0
+Hair salon,"hair salon near Philadelphia, PA",1
+Hair salon,"hair salon near Phoenix, AZ",1
+Hair salon,"hair salon near Seattle, WA",1
+Personal injury lawyer,"best personal injury lawyer in Atlanta, GA",1
+Personal injury lawyer,"best personal injury lawyer in Austin, TX",1
+Personal injury lawyer,"best personal injury lawyer in Chicago, IL",1
+Personal injury lawyer,"best personal injury lawyer in Denver, CO",1
+Personal injury lawyer,"best personal injury lawyer in Houston, TX",1
+Personal injury lawyer,"best personal injury lawyer in Los Angeles, CA",1
+Personal injury lawyer,"best personal injury lawyer in New York, NY",1
+Personal injury lawyer,"best personal injury lawyer in Philadelphia, PA",1
+Personal injury lawyer,"best personal injury lawyer in Phoenix, AZ",1
+Personal injury lawyer,"best personal injury lawyer in Seattle, WA",1
+Personal injury lawyer,"personal injury lawyer near Atlanta, GA",1
+Personal injury lawyer,"personal injury lawyer near Austin, TX",1
+Personal injury lawyer,"personal injury lawyer near Chicago, IL",1
+Personal injury lawyer,"personal injury lawyer near Denver, CO",1
+Personal injury lawyer,"personal injury lawyer near Houston, TX",1
+Personal injury lawyer,"personal injury lawyer near Los Angeles, CA",1
+Personal injury lawyer,"personal injury lawyer near New York, NY",1
+Personal injury lawyer,"personal injury lawyer near Philadelphia, PA",1
+Personal injury lawyer,"personal injury lawyer near Phoenix, AZ",1
+Personal injury lawyer,"personal injury lawyer near Seattle, WA",1
+Plumber,"best plumber in Atlanta, GA",1
+Plumber,"best plumber in Austin, TX",1
+Plumber,"best plumber in Chicago, IL",1
+Plumber,"best plumber in Denver, CO",1
+Plumber,"best plumber in Houston, TX",1
+Plumber,"best plumber in Los Angeles, CA",1
+Plumber,"best plumber in New York, NY",1
+Plumber,"best plumber in Philadelphia, PA",1
+Plumber,"best plumber in Phoenix, AZ",1
+Plumber,"best plumber in Seattle, WA",1
+Plumber,"plumber near Atlanta, GA",1
+Plumber,"plumber near Austin, TX",1
+Plumber,"plumber near Chicago, IL",1
+Plumber,"plumber near Denver, CO",1
+Plumber,"plumber near Houston, TX",1
+Plumber,"plumber near Los Angeles, CA",1
+Plumber,"plumber near New York, NY",1
+Plumber,"plumber near Philadelphia, PA",1
+Plumber,"plumber near Phoenix, AZ",1
+Plumber,"plumber near Seattle, WA",1
+Real estate agent,"best real estate agent in Atlanta, GA",1
+Real estate agent,"best real estate agent in Austin, TX",1
+Real estate agent,"best real estate agent in Chicago, IL",1
+Real estate agent,"best real estate agent in Denver, CO",1
+Real estate agent,"best real estate agent in Houston, TX",1
+Real estate agent,"best real estate agent in Los Angeles, CA",1
+Real estate agent,"best real estate agent in New York, NY",1
+Real estate agent,"best real estate agent in Philadelphia, PA",1
+Real estate agent,"best real estate agent in Phoenix, AZ",1
+Real estate agent,"best real estate agent in Seattle, WA",1
+Real estate agent,"real estate agent near Atlanta, GA",1
+Real estate agent,"real estate agent near Austin, TX",1
+Real estate agent,"real estate agent near Chicago, IL",1
+Real estate agent,"real estate agent near Denver, CO",1
+Real estate agent,"real estate agent near Houston, TX",1
+Real estate agent,"real estate agent near Los Angeles, CA",1
+Real estate agent,"real estate agent near New York, NY",1
+Real estate agent,"real estate agent near Philadelphia, PA",1
+Real estate agent,"real estate agent near Phoenix, AZ",1
+Real estate agent,"real estate agent near Seattle, WA",1
+Roofing contractor,"best roofing contractor in Atlanta, GA",1
+Roofing contractor,"best roofing contractor in Austin, TX",1
+Roofing contractor,"best roofing contractor in Chicago, IL",1
+Roofing contractor,"best roofing contractor in Denver, CO",1
+Roofing contractor,"best roofing contractor in Houston, TX",1
+Roofing contractor,"best roofing contractor in Los Angeles, CA",1
+Roofing contractor,"best roofing contractor in New York, NY",1
+Roofing contractor,"best roofing contractor in Philadelphia, PA",1
+Roofing contractor,"best roofing contractor in Phoenix, AZ",1
+Roofing contractor,"best roofing contractor in Seattle, WA",1
+Roofing contractor,"roofing contractor near Atlanta, GA",1
+Roofing contractor,"roofing contractor near Austin, TX",1
+Roofing contractor,"roofing contractor near Chicago, IL",1
+Roofing contractor,"roofing contractor near Denver, CO",1
+Roofing contractor,"roofing contractor near Houston, TX",1
+Roofing contractor,"roofing contractor near Los Angeles, CA",1
+Roofing contractor,"roofing contractor near New York, NY",1
+Roofing contractor,"roofing contractor near Philadelphia, PA",1
+Roofing contractor,"roofing contractor near Seattle, WA",1
+Veterinarian,"best veterinarian in Atlanta, GA",1
+Veterinarian,"best veterinarian in Austin, TX",1
+Veterinarian,"best veterinarian in Chicago, IL",1
+Veterinarian,"best veterinarian in Denver, CO",1
+Veterinarian,"best veterinarian in Houston, TX",1
+Veterinarian,"best veterinarian in Los Angeles, CA",1
+Veterinarian,"best veterinarian in New York, NY",1
+Veterinarian,"best veterinarian in Philadelphia, PA",1
+Veterinarian,"best veterinarian in Phoenix, AZ",1
+Veterinarian,"best veterinarian in Seattle, WA",1
+Veterinarian,"veterinarian near Atlanta, GA",1
+Veterinarian,"veterinarian near Austin, TX",1
+Veterinarian,"veterinarian near Chicago, IL",1
+Veterinarian,"veterinarian near Denver, CO",1
+Veterinarian,"veterinarian near Houston, TX",1
+Veterinarian,"veterinarian near Los Angeles, CA",1
+Veterinarian,"veterinarian near New York, NY",1
+Veterinarian,"veterinarian near Philadelphia, PA",1
+Veterinarian,"veterinarian near Phoenix, AZ",1
+Veterinarian,"veterinarian near Seattle, WA",1

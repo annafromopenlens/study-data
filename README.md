@@ -1,1 +1,30 @@
-# study-data
+# OpenLens study data
+
+The data and queries behind the studies OpenLens publishes. Every figure in a published article can be re-run from this repository with SQL, using nothing but Python 3.
+
+Each study has its own folder with `README.md` (the question, the method, the definitions, the limits), the data as CSV, `queries.sql`, and `run.py`.
+
+| Study | Folder |
+|---|---|
+| Which sites appear beside Google AI Overviews (200 local searches, December 2026) | [`ai-overviews-study`](ai-overviews-study/) |
+
+## What may never be in this repo
+
+This repository is public. These rules are enforced by `scripts/check_guardrails.py`, which runs on every push and pull request.
+
+1. **No identifying data from OpenLens's product.** No user, customer, organization, workspace, team, project or account identifiers. No names, emails or domains of customers. No customer prompts or brands.
+2. **No counts of OpenLens users, customers, accounts or organizations.** Not as a figure, not in a sentence, not in a file name.
+3. **Only OpenLens's own study projects.** A study project is one the marketing team created to run a study, with prompts we wrote ourselves. Its rows may be published, because they describe what AI platforms answered, not who uses OpenLens.
+4. **Customer data only as an aggregate, and never here.** Aggregates over customer projects need at least thirty organizations or one hundred runs, exclude internal accounts and carry no names. They are published as a table in the article, not as rows in this repo.
+5. **Every column is a deliberate choice.** A CSV may only have the columns listed in its study's `README.md`. Adding a column means editing `README.md` in the same pull request, where a reviewer sees it.
+6. **No row-level identifiers.** No answer, run, prompt or response IDs, and no timestamps finer than a day.
+
+7. **Denominators and small groups count too.** A percentage can reveal how many customers or sites exist through its base (for example "x% of N sites checked in OpenLens"). Study figures may only use bases we created ourselves: our own prompts, searches and answers. A figure built on customer data is never published with a base or group smaller than thirty organizations, and its base is not stated.
+
+Each study lives in its own folder with a README that says what the data is for, how it was collected, what each file holds, and how to re-run it.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a study.
+
+## Licence
+
+See [LICENSE](LICENSE).
