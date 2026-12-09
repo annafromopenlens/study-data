@@ -23,7 +23,7 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 
 | # | Article section | Claim in the article (verbatim) | Where the figure comes from (`queries.sql`) |
 |---|---|---|---|
-| S1 | Coverage | Google showed no AI Overview for 4 of the 200 searches, and 4 more searches returned no stored answer | query 1: stored_but_no_overview 4, no_answer_stored 4 |
+| S1 | Coverage | OpenLens recorded no AI Overview for 4 of the 200 searches, and 4 more searches returned no stored answer | query 1: stored_but_no_overview 4, no_answer_stored 4 |
 | S2 | Coverage | OpenLens captured a usable answer for 192 of 200 searches | query 1: usable_answers 192 of 200 (96.0%) |
 | S3 | Coverage table | Answers stored | query 1: answers_stored 196 |
 | S4 | Link coverage | 81 of them (42%) had stored links, 315 links in all | query 5: answers_with_links 81 (42.2%), links 315 |
@@ -37,7 +37,7 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S12 | Source types | 116 of the 315 links (37%) pointed to one | query 3: directory_or_listing 116 of 315 (36.8%) |
 | S13 | Source types | Review sites appeared in 22 answers (11%) | query 2: review_site 22 (11.5%) |
 | S14 | Source types | News and media sites appeared in 16 of 192 answers (8.3%) and made up 18 of 315 links (5.7%) | query 2: news_media 16 (8.3%); query 3: news_media 18 (5.7%) |
-| S15 | Source types table | Business websites appeared in 49 answers (26%) and made up 114 links (36%) | query 2: 49 (25.5%); query 3: brand_or_business 114 (36.2%) |
+| S15 | Source types table | (table row) Business websites appeared in 49 answers (26%) and made up 114 links (36%) | query 2: 49 (25.5%); query 3: brand_or_business 114 (36.2%) |
 | S16 | Source types | Yelp | query 4: yelp.com 47 links, 34 answers; 34 / 192 = 17.7% |
 | S17 | Source types | Reddit (13 links, in 13 answers, 6.8%) | query 4: reddit.com 13 links, 13 answers; 13 / 192 = 6.8% |
 | S18 | Source types | Facebook (11 links, in 10 answers, 5.2%) | query 4: facebook.com 11, 10; 10 / 192 = 5.2% |
@@ -54,12 +54,12 @@ Checked December 9, 2026. Study figures: run `python3 run.py` in this folder and
 | S29 | Per service | Yelp led or tied among directories for 8 of the 10 services | query 7: Yelp top or tied top for every service except personal injury lawyer and real estate agent |
 | S30 | Per service | Dentists had the fewest stored links (2 of 18 answers) | query 6: Dentist 18 usable, 2 with links |
 | S31 | Per service table | Healthgrades, Yelp (1 each) | query 7: Dentist healthgrades.com 1, yelp.com 1 |
-| S32 | Coverage table | Searches run 200, 100% | query 1: searches planned 200 |
-| S33 | Coverage table | Answers stored 196, 98% | query 1: 196 / 200 = 98.0% |
-| S34 | Coverage table | Usable answers 192, 96% | query 1: 192 / 200 = 96.0% |
-| S35 | Coverage table | Usable answers with stored links 81, 42% of the 192 usable | query 5: 81 / 192 = 42.2% |
+| S32 | Coverage table | (table row) Searches run 200, 100% | query 1: searches planned 200 |
+| S33 | Coverage table | (table row) Answers stored 196, 98% | query 1: 196 / 200 = 98.0% |
+| S34 | Coverage table | (table row) Usable answers 192, 96% | query 1: 192 / 200 = 96.0% |
+| S35 | Coverage table | (table row) Usable answers with stored links 81, 42% of the 192 usable | query 5: 81 / 192 = 42.2% |
 | S36 | Headline | 58% had no stored links | 111 / 192 = 57.8% |
-| S37 | Source types table | Community 23, 12%, 26 links, 8.3%; Review site 22, 11%, 25, 7.9%; Ranked list 10, 5.2%, 12, 3.8%; Reference 2, 1.0%, 2, 0.6%; Other 2, 1.0%, 2, 0.6% | queries 2 and 3 |
+| S37 | Source types table | (table row) Community 23, 12%, 26 links, 8.3%; Review site 22, 11%, 25, 7.9%; Ranked list 10, 5.2%, 12, 3.8%; Reference 2, 1.0%, 2, 0.6%; Other 2, 1.0%, 2, 0.6% | queries 2 and 3 |
 
 ## What this record does not cover
 
