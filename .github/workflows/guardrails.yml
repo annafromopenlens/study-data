@@ -6,4 +6,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/check_guardrails.py
-      - run: python3 google-ai-overviews-local-2026/run.py > /dev/null
+      - run: python3 ai-overviews-study/run.py > /dev/null

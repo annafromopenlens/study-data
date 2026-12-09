@@ -2,8 +2,8 @@
 """Guardrail check for this repository. Fails (exit 1) when a file could expose identifying data.
 
 Rules (see README.md, "What may never be in this repo"):
-  1. Every study folder has STUDY.md with front matter: source: own-study-project, customer_data: none.
-  2. Every CSV column is on the allowed list in the study's STUDY.md (`columns:`), so a new column is a deliberate choice.
+  1. Every study folder has README.md with front matter: source: own-study-project, customer_data: none.
+  2. Every CSV column is on the allowed list in the study's README.md (`columns:`), so a new column is a deliberate choice.
   3. No UUIDs, email addresses, or long hex identifiers anywhere in the repo.
   4. No sentence that counts OpenLens users, customers, accounts, organizations, workspaces or teams.
 Run:  python3 scripts/check_guardrails.py
@@ -45,16 +45,16 @@ for p in files():
             errors.append(f"{rel}: counts users, customers or accounts: '{m.group(0).strip()}'")
 
 for study in sorted(d for d in root.iterdir() if d.is_dir() and not d.name.startswith(".") and d.name not in SKIP_DIRS):
-    manifest = study / "STUDY.md"
+    manifest = study / "README.md"
     if not manifest.exists():
-        errors.append(f"{study.name}: missing STUDY.md")
+        errors.append(f"{study.name}: missing README.md")
         continue
     head = manifest.read_text(encoding="utf-8").split("---")
     fm = head[1] if len(head) > 2 else ""
     if not re.search(r"^source:\s*own-study-project\s*$", fm, re.M):
-        errors.append(f"{study.name}/STUDY.md: front matter must say 'source: own-study-project'")
+        errors.append(f"{study.name}/README.md: front matter must say 'source: own-study-project'")
     if not re.search(r"^customer_data:\s*none\s*$", fm, re.M):
-        errors.append(f"{study.name}/STUDY.md: front matter must say 'customer_data: none'")
+        errors.append(f"{study.name}/README.md: front matter must say 'customer_data: none'")
     allowed = {}
     for m in re.finditer(r"^\s{2}([\w.-]+\.csv):\s*\[(.*?)\]\s*$", fm, re.M):
         allowed[m.group(1)] = [c.strip() for c in m.group(2).split(",")]
@@ -62,7 +62,7 @@ for study in sorted(d for d in root.iterdir() if d.is_dir() and not d.name.start
         with open(csv_path, newline="", encoding="utf-8") as f:
             header = next(csv.reader(f), [])
         if csv_path.name not in allowed:
-            errors.append(f"{study.name}/{csv_path.name}: columns not listed in STUDY.md")
+            errors.append(f"{study.name}/{csv_path.name}: columns not listed in README.md")
         elif header != allowed[csv_path.name]:
             errors.append(f"{study.name}/{csv_path.name}: columns {header} differ from the allowed {allowed[csv_path.name]}")
 

@@ -1,9 +1,9 @@
 # Adding a study
 
-1. Create a folder `<topic>-<year>/`.
+1. Create a folder named for the study, for example `ai-overviews-study/`, with a `README.md` that says what the data is for.
 2. Export the rows from the study project only. Check that the project was created for the study (not a customer project) and name it in your pull request.
 3. Keep only the columns you need. Drop every ID. Round dates to the day.
-4. Write `STUDY.md`. Its front matter must say `source: own-study-project`, `customer_data: none`, and list each CSV with its allowed columns.
+4. Write `README.md`. Its front matter must say `source: own-study-project`, `customer_data: none`, and list each CSV with its allowed columns.
 5. Write `queries.sql` and `run.py` so every published figure comes out of a query. Run `python3 run.py` and compare against the article.
 6. Run `python3 scripts/check_guardrails.py`. It must pass.
 7. Open a pull request. A second person checks the project, the columns and the figures before it merges.
