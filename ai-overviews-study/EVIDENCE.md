@@ -21,6 +21,9 @@ Checked December 9, 2026. Study figures: the full SQL and its output are at the 
 | 14 | The OpenLens agent | the 13 platforms OpenLens tracks | One of the thirteen AI systems OpenLens measures | https://docs.openlens.com/glossary | Checked by a reviewer Dec 9 | Counts may change |
 | 15 | TL;DR | Google Business Profile: Google says it can help your business be visible in AI responses | can help your products and services to be visible in both AI responses and other Google Search results | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified | Paraphrase of row 1 |
 | 16 | TL;DR | Schema: Google says no special markup is needed, so it is an optional check | there's no special schema.org markup you need to add | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Verified | Paraphrase of row 4; "so it is an optional check" is the article's inference |
+| 17 | FAQ | Google doesn’t name a most important signal for AI features | The page doesn't name a single top factor or list ranking signals for AI features (fetch summary; absence of a claim) | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Checked via fetch summary Dec 9 | Absence claim: the guide names no ranking factor |
+| 18 | FAQ | continue to be relevant | continue to be relevant | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | Checked via fetch summary Dec 9 | Quoted fragment; full phrase is "The best practices for SEO continue to be relevant" |
+| 19 | FAQ | up to 10 minutes to review, but sometimes it can take up to 30 days | Edits usually take up to 10 minutes to review, but sometimes it can take up to 30 days. | https://support.google.com/business/answer/3038311 | Checked via fetch summary Dec 9 (stored copy Nov 27) | Describes review of an edit, not when a change shows in an AI Overview |
 
 ## OpenLens study figures
 
