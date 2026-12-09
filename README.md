@@ -21,6 +21,8 @@ This repository is public. These rules are enforced by `scripts/check_guardrails
 
 7. **Denominators and small groups count too.** A percentage can reveal how many customers or sites exist through its base (for example "x% of N sites checked in OpenLens"). Study figures may only use bases we created ourselves: our own prompts, searches and answers. A figure built on customer data is never published with a base or group smaller than thirty organizations, and its base is not stated.
 
+8. **Only OpenLens team members open pull requests.** Everyone else is welcome to open an issue. A pull request from anyone outside the OpenLens team is closed without review.
+
 Each study lives in its own folder with a README that says what the data is for, how it was collected, what each file holds, and how to re-run it.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a study.

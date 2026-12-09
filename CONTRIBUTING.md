@@ -1,5 +1,7 @@
 # Adding a study
 
+Only OpenLens team members open pull requests. Others can open an issue.
+
 1. Create a folder named for the study, for example `ai-overviews-study/`, with a `README.md` that says what the data is for.
 2. Export the rows from the study project only. Check that the project was created for the study (not a customer project) and name it in your pull request.
 3. Keep only the columns you need. Drop every ID. Round dates to the day.
