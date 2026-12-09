@@ -1,0 +1,168 @@
+domain,url_contains,category,note
+google.com,/maps,directory_or_listing,Google Maps listings; other google.com links fall to other
+maps.google.com,,directory_or_listing,Google Maps
+goo.gl,/maps,directory_or_listing,Google Maps short links
+gstatic.com,,not_a_source,Image and asset host; left out of every count
+googleusercontent.com,,not_a_source,Image and asset host; left out of every count
+nytimes.com,/wirecutter,review_site,Wirecutter product reviews
+yelp.com,,directory_or_listing,
+zocdoc.com,,directory_or_listing,Booking directory
+healthgrades.com,,directory_or_listing,Doctor directory with reviews
+angi.com,,directory_or_listing,
+thumbtack.com,,directory_or_listing,
+houzz.com,,directory_or_listing,
+homeadvisor.com,,directory_or_listing,
+homeguide.com,,directory_or_listing,
+tripadvisor.com,,directory_or_listing,
+opentable.com,,directory_or_listing,Restaurant booking directory
+resy.com,,directory_or_listing,Restaurant booking directory
+zillow.com,,directory_or_listing,
+realtor.com,,directory_or_listing,
+homes.com,,directory_or_listing,
+bbb.org,,directory_or_listing,
+yellowpages.com,,directory_or_listing,
+mapquest.com,,directory_or_listing,
+medifind.com,,directory_or_listing,
+opencare.com,,directory_or_listing,
+mydentalsearch.com,,directory_or_listing,
+mindbodyonline.com,,directory_or_listing,
+happycow.net,,directory_or_listing,
+findmeglutenfree.com,,directory_or_listing,
+veganeatsmap.com,,directory_or_listing,
+sparefoot.com,,directory_or_listing,
+napfa.org,,directory_or_listing,Adviser association directory
+xyplanningnetwork.com,,directory_or_listing,Adviser network directory
+feeonlynetwork.com,,directory_or_listing,
+feeonlyfinder.com,,directory_or_listing,
+wealthtender.com,,directory_or_listing,
+agentpronto.com,,directory_or_listing,Agent matching
+homelight.com,,directory_or_listing,Agent matching
+fastexpert.com,,directory_or_listing,Agent matching
+listwithclever.com,,directory_or_listing,Agent matching
+omnireferrals.com,,directory_or_listing,Agent matching
+bestinhood.com,,ranked_list,
+dentistsranked.com,,ranked_list,
+toprateddentist.com,,ranked_list,
+dentistshortlist.com,,ranked_list,
+contractorsranked.com,,ranked_list,
+threebestrated.com,,ranked_list,
+expertise.com,,ranked_list,
+cityvetted.com,,ranked_list,
+5starhomeservicepros.com,,ranked_list,
+bestpickreports.com,,ranked_list,
+bestprosintown.com,,ranked_list,
+bestin-philadelphia.com,,ranked_list,
+philadelphiapicks.com,,ranked_list,
+mybestseattle.com,,ranked_list,
+localpicks.ai,,ranked_list,
+effectiveagents.com,,ranked_list,
+realtrends.com,,ranked_list,
+realestateagentaiindex.com,,ranked_list,
+pawgrades.com,,ranked_list,
+castleconnolly.com,,ranked_list,Top doctors lists
+health.usnews.com,,ranked_list,U.S. News health rankings
+realestate.usnews.com,,ranked_list,U.S. News real estate rankings
+rtings.com,,review_site,
+g2.com,,review_site,
+capterra.com,,review_site,
+softwareadvice.com,,review_site,
+trustradius.com,,review_site,
+consumerreports.org,,review_site,
+consumeraffairs.com,,review_site,
+runrepeat.com,,review_site,
+trustpilot.com,,review_site,
+wallethub.com,,review_site,
+spotsaas.com,,review_site,
+saascrmreview.com,,review_site,
+toolradar.com,,review_site,
+softwarecompare.net,,review_site,
+technologyadvice.com,,review_site,
+reviews.birdeye.com,,review_site,Business reviews pages
+reviews.vet,,review_site,
+ratemyagent.com,,review_site,
+rate-my-agent.com,,review_site,
+experience.com,,review_site,
+amazon.com,,retailer_or_booking,
+walmart.com,,retailer_or_booking,
+target.com,,retailer_or_booking,
+bestbuy.com,,retailer_or_booking,
+ebay.com,,retailer_or_booking,
+etsy.com,,retailer_or_booking,
+booking.com,,retailer_or_booking,
+expedia.com,,retailer_or_booking,
+hotels.com,,retailer_or_booking,
+kayak.com,,retailer_or_booking,
+classpass.com,,retailer_or_booking,
+cozymeal.com,,retailer_or_booking,
+reddit.com,,community,
+quora.com,,community,
+facebook.com,,community,
+instagram.com,,community,
+linkedin.com,,community,
+youtube.com,,community,Video platform
+tiktok.com,,community,
+x.com,,community,
+twitter.com,,community,
+pinterest.com,,community,
+medium.com,,community,
+stackoverflow.com,,community,
+forbes.com,,news_media,
+nytimes.com,,news_media,Wirecutter is a review_site rule above
+cnn.com,,news_media,
+cnbc.com,,news_media,
+yahoo.com,,news_media,
+usnews.com,,news_media,Rankings subdomains are ranked_list above
+timeout.com,,news_media,
+eater.com,,news_media,
+theinfatuation.com,,news_media,
+phillymag.com,,news_media,
+atlantamagazine.com,,news_media,
+statesman.com,,news_media,
+cntraveler.com,,news_media,
+thisoldhouse.com,,news_media,
+goodhousekeeping.com,,news_media,
+runnersworld.com,,news_media,
+tomsguide.com,,news_media,
+techradar.com,,news_media,
+pcmag.com,,news_media,
+nerdwallet.com,,news_media,
+smartasset.com,,news_media,
+fitsmallbusiness.com,,news_media,
+healthline.com,,news_media,
+wikipedia.org,,reference,
+mayoclinic.org,,reference,
+clevelandclinic.org,,reference,
+hopkinsmedicine.org,,reference,
+webmd.com,,reference,
+medlineplus.gov,,reference,
+cdc.gov,,reference,
+nih.gov,,reference,
+nhs.uk,,reference,
+harvardhealth.org,,reference,
+sleepfoundation.org,,reference,
+sec.gov,,reference,
+hubspot.com,,brand_or_business,
+salesforce.com,,brand_or_business,
+zoho.com,,brand_or_business,
+pipedrive.com,,brand_or_business,
+attio.com,,brand_or_business,
+freshworks.com,,brand_or_business,
+nutshell.com,,brand_or_business,
+zapier.com,,brand_or_business,
+rotorooter.com,,brand_or_business,
+deltadental.com,,brand_or_business,
+greatclips.com,,brand_or_business,
+smilegeneration.com,,brand_or_business,
+emergencydental.com,,brand_or_business,
+affordabledentures.com,,brand_or_business,
+marriott.com,,brand_or_business,
+fleetfeet.com,,brand_or_business,
+medvet.com,,brand_or_business,
+humblevet.com,,brand_or_business,
+birdeye.com,,brand_or_business,Software company; its review pages are review_site above
+justia.com,,directory_or_listing,Lawyer directory; 10 citations in the Google AI local sources study (2026-12-09)
+superlawyers.com,,directory_or_listing,Lawyer directory (covers attorneys.superlawyers.com); Google AI local sources study
+findlaw.com,,directory_or_listing,Lawyer directory (covers lawyers.findlaw.com); Google AI local sources study
+ontoplist.com,,ranked_list,Best-of lists; Google AI local sources study
+elitelitigators.com,,directory_or_listing,Lawyer directory; Google AI local sources study
+serviceagent.ai,,brand_or_business,Company selling its own product (AI back-office for home services); Google AI local sources study

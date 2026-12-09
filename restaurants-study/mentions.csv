@@ -1,0 +1,76 @@
+platform,prompt,brand,position
+ChatGPT,"best restaurant for a date night in Austin, TX",The Infatuation,1
+ChatGPT,"best restaurant for a date night in Austin, TX",Eater,2
+ChatGPT,"best restaurant for a date night in Chicago, IL",The Infatuation,7
+ChatGPT,"best restaurant for a date night in New York, NY",The Infatuation,2
+ChatGPT,"where should I eat dinner in Los Angeles, CA tonight",Eater,1
+ChatGPT,"best gluten-free restaurant in Atlanta, GA",OpenTable,6
+ChatGPT,"best gluten-free restaurant in Austin, TX",OpenTable,1
+ChatGPT,"best gluten-free restaurant in New York, NY",OpenTable,1
+ChatGPT,"best restaurant for a group birthday dinner in Los Angeles, CA",The Infatuation,8
+ChatGPT,"best vegan-friendly restaurant in Denver, CO",Tripadvisor,1
+ChatGPT,"best vegan-friendly restaurant in Philadelphia, PA",Eater,1
+ChatGPT,"best vegan-friendly restaurant in Philadelphia, PA",The Infatuation,2
+Gemini,"best restaurant for a date night in Austin, TX",OpenTable,8
+Gemini,"best restaurant for a date night in New York, NY",OpenTable,1
+Gemini,"where should I eat dinner in Denver, CO tonight",OpenTable,1
+Gemini,"where should I eat dinner in Phoenix, AZ tonight",OpenTable,1
+Gemini,"best restaurant for a group birthday dinner in Austin, TX",OpenTable,15
+Gemini,"best restaurant for a group birthday dinner in Chicago, IL",OpenTable,12
+Gemini,"best restaurant for a group birthday dinner in Houston, TX",OpenTable,1
+Gemini,"best restaurant for a group birthday dinner in Phoenix, AZ",OpenTable,11
+Google AI,"best restaurant for a date night in Los Angeles, CA",Eater,4
+Google AI,"best restaurant for a date night in New York, NY",The Infatuation,5
+Google AI,"best restaurant for a date night in Philadelphia, PA",OpenTable,4
+Google AI,"best restaurant for a date night in Seattle, WA",Eater,4
+Google AI,"where should I eat dinner in Denver, CO tonight",OpenTable,1
+Google AI,"where should I eat dinner in Philadelphia, PA tonight",Tripadvisor,1
+Google AI,"where should I eat dinner in Phoenix, AZ tonight",OpenTable,1
+Google AI,"best gluten-free restaurant in Atlanta, GA",Eater,9
+Google AI,"best gluten-free restaurant in Denver, CO",Tripadvisor,8
+Google AI,"best gluten-free restaurant in Philadelphia, PA",OpenTable,5
+Google AI,"best gluten-free restaurant in Seattle, WA",Google Maps,4
+Google AI,"best restaurant for a group birthday dinner in Austin, TX",OpenTable,1
+Google AI,"best restaurant for a group birthday dinner in Austin, TX",Google Maps,2
+Google AI,"best restaurant for a group birthday dinner in Denver, CO",OpenTable,1
+Google AI,"best restaurant for a group birthday dinner in Houston, TX",OpenTable,1
+Google AI,"best restaurant for a group birthday dinner in Houston, TX",Yelp,2
+Google AI,"best restaurant for a group birthday dinner in Philadelphia, PA",OpenTable,4
+Perplexity,"best restaurant for a date night in Atlanta, GA",The Infatuation,1
+Perplexity,"best restaurant for a date night in Denver, CO",Tripadvisor,1
+Perplexity,"best restaurant for a date night in Denver, CO",OpenTable,2
+Perplexity,"best restaurant for a date night in Denver, CO",The Infatuation,3
+Perplexity,"best restaurant for a date night in Los Angeles, CA",OpenTable,1
+Perplexity,"best restaurant for a date night in Philadelphia, PA",OpenTable,1
+Perplexity,"best restaurant for a date night in Seattle, WA",Tripadvisor,2
+Perplexity,"best restaurant for a date night in Seattle, WA",OpenTable,4
+Perplexity,"where should I eat dinner in Atlanta, GA tonight",OpenTable,13
+Perplexity,"where should I eat dinner in Chicago, IL tonight",OpenTable,2
+Perplexity,"where should I eat dinner in Chicago, IL tonight",Tripadvisor,3
+Perplexity,"where should I eat dinner in Denver, CO tonight",Tripadvisor,1
+Perplexity,"where should I eat dinner in Denver, CO tonight",OpenTable,2
+Perplexity,"where should I eat dinner in Houston, TX tonight",OpenTable,13
+Perplexity,"where should I eat dinner in New York, NY tonight",OpenTable,2
+Perplexity,"where should I eat dinner in New York, NY tonight",The Infatuation,3
+Perplexity,"where should I eat dinner in Philadelphia, PA tonight",The Infatuation,1
+Perplexity,"where should I eat dinner in Philadelphia, PA tonight",OpenTable,2
+Perplexity,"where should I eat dinner in Phoenix, AZ tonight",Eater,3
+Perplexity,"where should I eat dinner in Seattle, WA tonight",Eater,5
+Perplexity,"where should I eat dinner in Seattle, WA tonight",The Infatuation,7
+Perplexity,"best gluten-free restaurant in Austin, TX",OpenTable,1
+Perplexity,"best gluten-free restaurant in Denver, CO",OpenTable,6
+Perplexity,"best gluten-free restaurant in New York, NY",OpenTable,2
+Perplexity,"best gluten-free restaurant in Seattle, WA",OpenTable,12
+Perplexity,"best restaurant for a group birthday dinner in Austin, TX",OpenTable,2
+Perplexity,"best restaurant for a group birthday dinner in Chicago, IL",The Infatuation,2
+Perplexity,"best restaurant for a group birthday dinner in Houston, TX",The Infatuation,1
+Perplexity,"best restaurant for a group birthday dinner in Houston, TX",OpenTable,2
+Perplexity,"best restaurant for a group birthday dinner in Los Angeles, CA",OpenTable,2
+Perplexity,"best restaurant for a group birthday dinner in New York, NY",OpenTable,2
+Perplexity,"best vegan-friendly restaurant in Atlanta, GA",The Infatuation,2
+Perplexity,"best vegan-friendly restaurant in Austin, TX",OpenTable,3
+Perplexity,"best vegan-friendly restaurant in Denver, CO",OpenTable,9
+Perplexity,"best vegan-friendly restaurant in Los Angeles, CA",OpenTable,2
+Perplexity,"best vegan-friendly restaurant in New York, NY",OpenTable,10
+Perplexity,"best vegan-friendly restaurant in Philadelphia, PA",OpenTable,1
+Perplexity,"best vegan-friendly restaurant in Seattle, WA",OpenTable,2

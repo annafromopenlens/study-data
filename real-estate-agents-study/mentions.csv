@@ -1,0 +1,96 @@
+platform,prompt,brand,position
+ChatGPT,"best real estate agent in Atlanta, GA",Zillow,10
+ChatGPT,"best real estate agent in Austin, TX",Zillow,5
+ChatGPT,"best real estate agent in Chicago, IL",Zillow,1
+ChatGPT,"best real estate agent in Denver, CO",Zillow,1
+ChatGPT,"best real estate agent in Houston, TX",Zillow,1
+ChatGPT,"best real estate agent in New York, NY",Zillow,5
+ChatGPT,"best real estate agent in Philadelphia, PA",Zillow,1
+ChatGPT,"best real estate agent in Phoenix, AZ",Zillow,1
+ChatGPT,"top buyer's agent for first-time buyers in Austin, TX",Realtor.com,1
+ChatGPT,"top buyer's agent for first-time buyers in Seattle, WA",Zillow,3
+ChatGPT,"best listing agent to sell a house fast in Austin, TX",Zillow,3
+ChatGPT,"best listing agent to sell a house fast in Chicago, IL",Zillow,1
+ChatGPT,"best listing agent to sell a house fast in Philadelphia, PA",Zillow,4
+ChatGPT,"who is the most trusted realtor in Atlanta, GA",Zillow,7
+ChatGPT,"who is the most trusted realtor in Austin, TX",Zillow,2
+ChatGPT,"who is the most trusted realtor in Austin, TX",Homes.com,3
+ChatGPT,"who is the most trusted realtor in Chicago, IL",Zillow,2
+ChatGPT,"who is the most trusted realtor in Denver, CO",Zillow,5
+ChatGPT,"who is the most trusted realtor in Houston, TX",Zillow,8
+ChatGPT,"who is the most trusted realtor in Seattle, WA",Zillow,1
+ChatGPT,"real estate agent who knows Atlanta, GA neighborhoods for relocating families",Realtor.com,1
+ChatGPT,"real estate agent who knows Los Angeles, CA neighborhoods for relocating families",Realtor.com,2
+ChatGPT,"real estate agent who knows Los Angeles, CA neighborhoods for relocating families",Yelp,4
+ChatGPT,"real estate agent who knows Phoenix, AZ neighborhoods for relocating families",Realtor.com,1
+Gemini,"best real estate agent in Houston, TX",Realtor.com,1
+Gemini,"best real estate agent in Houston, TX",Zillow,2
+Gemini,"best real estate agent in Los Angeles, CA",Zillow,7
+Gemini,"best real estate agent in New York, NY",Zillow,6
+Gemini,"top buyer's agent for first-time buyers in Austin, TX",Zillow,2
+Gemini,"top buyer's agent for first-time buyers in Chicago, IL",Zillow,1
+Gemini,"top buyer's agent for first-time buyers in Houston, TX",Zillow,1
+Gemini,"top buyer's agent for first-time buyers in New York, NY",Zillow,3
+Gemini,"best listing agent to sell a house fast in Chicago, IL",Zillow,6
+Gemini,"best listing agent to sell a house fast in Chicago, IL",Redfin,7
+Gemini,"best listing agent to sell a house fast in Seattle, WA",Redfin,1
+Gemini,"who is the most trusted realtor in Atlanta, GA",Zillow,1
+Gemini,"who is the most trusted realtor in Atlanta, GA",Yelp,2
+Gemini,"who is the most trusted realtor in Austin, TX",Zillow,1
+Gemini,"who is the most trusted realtor in Austin, TX",Realtor.com,7
+Gemini,"who is the most trusted realtor in Chicago, IL",Zillow,3
+Gemini,"who is the most trusted realtor in Los Angeles, CA",Zillow,1
+Gemini,"who is the most trusted realtor in New York, NY",Zillow,5
+Google AI,"best real estate agent in Houston, TX",Zillow,1
+Google AI,"best real estate agent in Seattle, WA",Zillow,1
+Google AI,"best real estate agent in Seattle, WA",Realtor.com,2
+Google AI,"top buyer's agent for first-time buyers in Los Angeles, CA",Yelp,1
+Google AI,"top buyer's agent for first-time buyers in Phoenix, AZ",Zillow,6
+Google AI,"best listing agent to sell a house fast in Los Angeles, CA",Yelp,13
+Google AI,"best listing agent to sell a house fast in New York, NY",Yelp,10
+Google AI,"who is the most trusted realtor in Austin, TX",Zillow,7
+Google AI,"who is the most trusted realtor in Denver, CO",Yelp,11
+Google AI,"who is the most trusted realtor in Houston, TX",Yelp,1
+Google AI,"who is the most trusted realtor in New York, NY",Zillow,7
+Google AI,"who is the most trusted realtor in New York, NY",Realtor.com,12
+Google AI,"who is the most trusted realtor in Philadelphia, PA",Yelp,9
+Google AI,"who is the most trusted realtor in Seattle, WA",Realtor.com,1
+Google AI,"real estate agent who knows Atlanta, GA neighborhoods for relocating families",Yelp,11
+Google AI,"real estate agent who knows Austin, TX neighborhoods for relocating families",Yelp,7
+Google AI,"real estate agent who knows Denver, CO neighborhoods for relocating families",Yelp,8
+Google AI,"real estate agent who knows New York, NY neighborhoods for relocating families",Yelp,1
+Perplexity,"best real estate agent in Atlanta, GA",Zillow,1
+Perplexity,"best real estate agent in Austin, TX",Zillow,1
+Perplexity,"best real estate agent in Chicago, IL",Zillow,19
+Perplexity,"best real estate agent in Denver, CO",Zillow,1
+Perplexity,"best real estate agent in Houston, TX",Zillow,12
+Perplexity,"best real estate agent in Los Angeles, CA",Zillow,7
+Perplexity,"best real estate agent in New York, NY",Zillow,12
+Perplexity,"best real estate agent in Philadelphia, PA",Zillow,1
+Perplexity,"best real estate agent in Phoenix, AZ",Homes.com,1
+Perplexity,"best real estate agent in Seattle, WA",Zillow,3
+Perplexity,"top buyer's agent for first-time buyers in Atlanta, GA",Zillow,1
+Perplexity,"top buyer's agent for first-time buyers in Atlanta, GA",Realtor.com,2
+Perplexity,"top buyer's agent for first-time buyers in Atlanta, GA",Redfin,3
+Perplexity,"top buyer's agent for first-time buyers in Los Angeles, CA",Zillow,1
+Perplexity,"top buyer's agent for first-time buyers in Los Angeles, CA",Redfin,2
+Perplexity,"top buyer's agent for first-time buyers in Phoenix, AZ",Zillow,3
+Perplexity,"top buyer's agent for first-time buyers in Seattle, WA",Zillow,1
+Perplexity,"best listing agent to sell a house fast in Atlanta, GA",Zillow,1
+Perplexity,"best listing agent to sell a house fast in Chicago, IL",Zillow,8
+Perplexity,"best listing agent to sell a house fast in Los Angeles, CA",Zillow,3
+Perplexity,"best listing agent to sell a house fast in Philadelphia, PA",Zillow,2
+Perplexity,"best listing agent to sell a house fast in Phoenix, AZ",Zillow,1
+Perplexity,"best listing agent to sell a house fast in Seattle, WA",Zillow,7
+Perplexity,"who is the most trusted realtor in Atlanta, GA",Zillow,13
+Perplexity,"who is the most trusted realtor in Austin, TX",Zillow,4
+Perplexity,"who is the most trusted realtor in Chicago, IL",Zillow,6
+Perplexity,"who is the most trusted realtor in Denver, CO",Zillow,1
+Perplexity,"who is the most trusted realtor in Denver, CO",Realtor.com,2
+Perplexity,"who is the most trusted realtor in Los Angeles, CA",Zillow,1
+Perplexity,"who is the most trusted realtor in New York, NY",Zillow,12
+Perplexity,"who is the most trusted realtor in Philadelphia, PA",Zillow,1
+Perplexity,"who is the most trusted realtor in Seattle, WA",Zillow,1
+Perplexity,"real estate agent who knows Atlanta, GA neighborhoods for relocating families",Realtor.com,1
+Perplexity,"real estate agent who knows Houston, TX neighborhoods for relocating families",Zillow,11
+Perplexity,"real estate agent who knows Phoenix, AZ neighborhoods for relocating families",Realtor.com,5

@@ -1,0 +1,47 @@
+platform,prompt,brand,position
+ChatGPT,"dentist in Los Angeles, CA accepting new patients",Zocdoc,7
+ChatGPT,"best dentist in Los Angeles, CA",WebMD,7
+ChatGPT,"best dentist in Los Angeles, CA",Zocdoc,9
+ChatGPT,"best dentist in Phoenix, AZ",WebMD,1
+ChatGPT,"most trusted family dentist in Atlanta, GA",Zocdoc,4
+ChatGPT,"most trusted family dentist in Chicago, IL",Zocdoc,1
+ChatGPT,"most trusted family dentist in Seattle, WA",Zocdoc,1
+Gemini,"dentist in Denver, CO accepting new patients",Zocdoc,1
+Gemini,"dentist in New York, NY accepting new patients",Zocdoc,1
+Gemini,"dentist in Seattle, WA accepting new patients",Zocdoc,1
+Google AI,"dentist in Phoenix, AZ accepting new patients",Zocdoc,2
+Google AI,"dentist in Seattle, WA accepting new patients",Zocdoc,1
+Google AI,"affordable dental implants in Chicago, IL",Yelp,1
+Google AI,"best dentist in Los Angeles, CA",Zocdoc,2
+Google AI,"best dentist in New York, NY",Yelp,4
+Google AI,"most trusted family dentist in Atlanta, GA",Yelp,7
+Perplexity,"dentist in Atlanta, GA accepting new patients",Zocdoc,8
+Perplexity,"dentist in Atlanta, GA accepting new patients",WebMD,9
+Perplexity,"dentist in Austin, TX accepting new patients",Zocdoc,9
+Perplexity,"dentist in Austin, TX accepting new patients",WebMD,10
+Perplexity,"dentist in Chicago, IL accepting new patients",Zocdoc,1
+Perplexity,"dentist in Denver, CO accepting new patients",Zocdoc,1
+Perplexity,"dentist in Denver, CO accepting new patients",WebMD,2
+Perplexity,"dentist in Houston, TX accepting new patients",Zocdoc,1
+Perplexity,"dentist in Houston, TX accepting new patients",WebMD,9
+Perplexity,"dentist in Los Angeles, CA accepting new patients",Zocdoc,7
+Perplexity,"dentist in Los Angeles, CA accepting new patients",WebMD,8
+Perplexity,"dentist in New York, NY accepting new patients",WebMD,1
+Perplexity,"dentist in New York, NY accepting new patients",Zocdoc,2
+Perplexity,"dentist in Philadelphia, PA accepting new patients",Zocdoc,1
+Perplexity,"dentist in Philadelphia, PA accepting new patients",WebMD,2
+Perplexity,"dentist in Phoenix, AZ accepting new patients",Zocdoc,11
+Perplexity,"dentist in Seattle, WA accepting new patients",Zocdoc,1
+Perplexity,"best dentist in Atlanta, GA",WebMD,10
+Perplexity,"best dentist in Atlanta, GA",Zocdoc,15
+Perplexity,"best dentist in Chicago, IL",Zocdoc,18
+Perplexity,"best dentist in Houston, TX",WebMD,1
+Perplexity,"best dentist in Houston, TX",Zocdoc,2
+Perplexity,"best dentist in Los Angeles, CA",Zocdoc,1
+Perplexity,"best dentist in New York, NY",Zocdoc,6
+Perplexity,"best dentist in Philadelphia, PA",Zocdoc,10
+Perplexity,"best dentist in Seattle, WA",Zocdoc,8
+Perplexity,"most trusted family dentist in Chicago, IL",Google Maps,1
+Perplexity,"most trusted family dentist in Chicago, IL",Zocdoc,2
+Perplexity,"most trusted family dentist in Houston, TX",Zocdoc,11
+Perplexity,"most trusted family dentist in Phoenix, AZ",Zocdoc,12

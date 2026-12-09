@@ -1,0 +1,79 @@
+platform,prompt,brand,position
+ChatGPT,"most trusted furnace installation company in Austin, TX",BBB,5
+ChatGPT,"most trusted furnace installation company in Chicago, IL",BBB,6
+ChatGPT,"most trusted furnace installation company in Denver, CO",BBB,5
+ChatGPT,"most trusted furnace installation company in Houston, TX",BBB,6
+ChatGPT,"most trusted furnace installation company in Los Angeles, CA",BBB,5
+ChatGPT,"most trusted furnace installation company in New York, NY",BBB,5
+ChatGPT,"most trusted furnace installation company in Seattle, WA",BBB,5
+ChatGPT,"most trusted furnace installation company in Seattle, WA",Angi,10
+ChatGPT,"most trusted furnace installation company in Seattle, WA",Thumbtack,11
+Gemini,"who should I call for AC repair in Phoenix, AZ",BBB,1
+Gemini,"best HVAC company in Atlanta, GA",Angi,3
+Gemini,"best HVAC company in Chicago, IL",Angi,3
+Gemini,"best HVAC company in Denver, CO",Angi,4
+Gemini,"best HVAC company in Philadelphia, PA",Angi,2
+Gemini,"most trusted furnace installation company in Austin, TX",BBB,6
+Gemini,"most trusted furnace installation company in Chicago, IL",Angi,6
+Gemini,"most trusted furnace installation company in Denver, CO",BBB,1
+Gemini,"most trusted furnace installation company in Los Angeles, CA",BBB,9
+Gemini,"most trusted furnace installation company in New York, NY",Angi,6
+Gemini,"most trusted furnace installation company in Philadelphia, PA",Angi,13
+Gemini,"most trusted furnace installation company in Seattle, WA",Angi,3
+Google AI,"who should I call for AC repair in Atlanta, GA",Thumbtack,7
+Google AI,"who should I call for AC repair in Denver, CO",Angi,7
+Google AI,"who should I call for AC repair in Los Angeles, CA",Yelp,6
+Google AI,"who should I call for AC repair in Philadelphia, PA",Yelp,5
+Google AI,"best HVAC company in New York, NY",Yelp,5
+Google AI,"emergency plumber open now in Denver, CO",Yelp,1
+Google AI,"emergency plumber open now in Houston, TX",Yelp,3
+Google AI,"most trusted furnace installation company in Atlanta, GA",Angi,5
+Google AI,"most trusted furnace installation company in Austin, TX",Thumbtack,2
+Google AI,"most trusted furnace installation company in Chicago, IL",Yelp,4
+Google AI,"most trusted furnace installation company in Phoenix, AZ",Thumbtack,5
+Google AI,"most trusted furnace installation company in Seattle, WA",Google Maps,3
+Google AI,"most trusted furnace installation company in Seattle, WA",Yelp,4
+Google AI,"affordable water heater replacement in Chicago, IL",Yelp,1
+Google AI,"affordable water heater replacement in Denver, CO",Yelp,1
+Google AI,"affordable water heater replacement in Denver, CO",Thumbtack,3
+Google AI,"affordable water heater replacement in Los Angeles, CA",Angi,9
+Google AI,"affordable water heater replacement in New York, NY",Yelp,1
+Google AI,"affordable water heater replacement in Seattle, WA",Yelp,9
+Perplexity,"who should I call for AC repair in Austin, TX",Yelp,7
+Perplexity,"who should I call for AC repair in Austin, TX",BBB,16
+Perplexity,"who should I call for AC repair in Chicago, IL",BBB,7
+Perplexity,"who should I call for AC repair in Denver, CO",BBB,9
+Perplexity,"who should I call for AC repair in Denver, CO",Thumbtack,13
+Perplexity,"who should I call for AC repair in Los Angeles, CA",Yelp,8
+Perplexity,"who should I call for AC repair in New York, NY",BBB,11
+Perplexity,"who should I call for AC repair in Philadelphia, PA",BBB,9
+Perplexity,"who should I call for AC repair in Phoenix, AZ",BBB,10
+Perplexity,"who should I call for AC repair in Seattle, WA",BBB,9
+Perplexity,"best HVAC company in Austin, TX",Yelp,14
+Perplexity,"best HVAC company in Chicago, IL",BBB,6
+Perplexity,"best HVAC company in Denver, CO",BBB,4
+Perplexity,"best HVAC company in Houston, TX",BBB,4
+Perplexity,"best HVAC company in Los Angeles, CA",BBB,12
+Perplexity,"best HVAC company in New York, NY",BBB,4
+Perplexity,"best HVAC company in Phoenix, AZ",BBB,8
+Perplexity,"best HVAC company in Seattle, WA",Thumbtack,12
+Perplexity,"best HVAC company in Seattle, WA",BBB,14
+Perplexity,"most trusted furnace installation company in Atlanta, GA",BBB,11
+Perplexity,"most trusted furnace installation company in Austin, TX",BBB,6
+Perplexity,"most trusted furnace installation company in Chicago, IL",BBB,11
+Perplexity,"most trusted furnace installation company in Denver, CO",BBB,8
+Perplexity,"most trusted furnace installation company in Houston, TX",BBB,1
+Perplexity,"most trusted furnace installation company in Los Angeles, CA",BBB,4
+Perplexity,"most trusted furnace installation company in New York, NY",BBB,5
+Perplexity,"most trusted furnace installation company in Philadelphia, PA",BBB,6
+Perplexity,"most trusted furnace installation company in Philadelphia, PA",Thumbtack,10
+Perplexity,"most trusted furnace installation company in Philadelphia, PA",HomeAdvisor,12
+Perplexity,"most trusted furnace installation company in Phoenix, AZ",BBB,7
+Perplexity,"most trusted furnace installation company in Seattle, WA",BBB,8
+Perplexity,"most trusted furnace installation company in Seattle, WA",Yelp,13
+Perplexity,"most trusted furnace installation company in Seattle, WA",Thumbtack,14
+Perplexity,"affordable water heater replacement in Los Angeles, CA",Angi,1
+Perplexity,"affordable water heater replacement in Los Angeles, CA",Yelp,2
+Perplexity,"affordable water heater replacement in New York, NY",Thumbtack,1
+Perplexity,"affordable water heater replacement in Philadelphia, PA",Thumbtack,1
+Perplexity,"affordable water heater replacement in Phoenix, AZ",Angi,1

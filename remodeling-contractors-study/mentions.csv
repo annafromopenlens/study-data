@@ -1,0 +1,198 @@
+platform,prompt,brand,position
+ChatGPT,"affordable remodeler with good reviews in Los Angeles, CA",Thumbtack,1
+ChatGPT,"who should I hire for a bathroom remodel in Houston, TX",BBB,5
+ChatGPT,"best kitchen remodeling contractor in Atlanta, GA",Houzz,6
+ChatGPT,"best kitchen remodeling contractor in Chicago, IL",HomeAdvisor,5
+ChatGPT,"best kitchen remodeling contractor in Chicago, IL",Houzz,6
+ChatGPT,"best kitchen remodeling contractor in Chicago, IL",BBB,7
+ChatGPT,"best kitchen remodeling contractor in Denver, CO",Houzz,4
+ChatGPT,"best kitchen remodeling contractor in Seattle, WA",Houzz,6
+ChatGPT,"most trusted general contractor in Houston, TX",BBB,6
+ChatGPT,"most trusted general contractor in New York, NY",Houzz,6
+ChatGPT,"most trusted general contractor in Phoenix, AZ",BBB,1
+Gemini,"affordable remodeler with good reviews in Atlanta, GA",BBB,6
+Gemini,"affordable remodeler with good reviews in Atlanta, GA",Thumbtack,7
+Gemini,"affordable remodeler with good reviews in Austin, TX",Houzz,3
+Gemini,"affordable remodeler with good reviews in Austin, TX",Angi,5
+Gemini,"affordable remodeler with good reviews in Houston, TX",Thumbtack,2
+Gemini,"affordable remodeler with good reviews in Houston, TX",BBB,4
+Gemini,"affordable remodeler with good reviews in Houston, TX",Angi,7
+Gemini,"affordable remodeler with good reviews in Houston, TX",Houzz,9
+Gemini,"affordable remodeler with good reviews in Los Angeles, CA",Angi,2
+Gemini,"affordable remodeler with good reviews in New York, NY",Thumbtack,1
+Gemini,"affordable remodeler with good reviews in New York, NY",Angi,2
+Gemini,"affordable remodeler with good reviews in New York, NY",Houzz,3
+Gemini,"affordable remodeler with good reviews in Phoenix, AZ",Angi,1
+Gemini,"affordable remodeler with good reviews in Seattle, WA",Angi,1
+Gemini,"affordable remodeler with good reviews in Seattle, WA",Yelp,2
+Gemini,"affordable remodeler with good reviews in Seattle, WA",Houzz,3
+Gemini,"affordable remodeler with good reviews in Seattle, WA",Thumbtack,4
+Gemini,"who should I hire for a bathroom remodel in Austin, TX",Houzz,1
+Gemini,"who should I hire for a bathroom remodel in Austin, TX",Angi,2
+Gemini,"who should I hire for a bathroom remodel in Austin, TX",HomeAdvisor,3
+Gemini,"who should I hire for a bathroom remodel in Denver, CO",BBB,1
+Gemini,"who should I hire for a bathroom remodel in Houston, TX",Thumbtack,8
+Gemini,"who should I hire for a bathroom remodel in Houston, TX",Houzz,10
+Gemini,"who should I hire for a bathroom remodel in Philadelphia, PA",Houzz,10
+Gemini,"who should I hire for a bathroom remodel in Phoenix, AZ",Houzz,3
+Gemini,"who should I hire for a bathroom remodel in Seattle, WA",BBB,4
+Gemini,"best kitchen remodeling contractor in Austin, TX",Houzz,7
+Gemini,"best kitchen remodeling contractor in Chicago, IL",Houzz,2
+Gemini,"best kitchen remodeling contractor in Houston, TX",BBB,8
+Gemini,"best kitchen remodeling contractor in Houston, TX",Angi,9
+Gemini,"best kitchen remodeling contractor in Houston, TX",Houzz,10
+Gemini,"best kitchen remodeling contractor in Los Angeles, CA",Houzz,4
+Gemini,"best kitchen remodeling contractor in Los Angeles, CA",Angi,6
+Gemini,"best kitchen remodeling contractor in Phoenix, AZ",Houzz,5
+Gemini,"best kitchen remodeling contractor in Seattle, WA",Houzz,7
+Gemini,"most trusted general contractor in Atlanta, GA",Houzz,3
+Gemini,"most trusted general contractor in Atlanta, GA",BBB,3
+Gemini,"most trusted general contractor in Atlanta, GA",Angi,5
+Gemini,"most trusted general contractor in Chicago, IL",BBB,1
+Gemini,"most trusted general contractor in Chicago, IL",Houzz,2
+Gemini,"most trusted general contractor in Denver, CO",BBB,1
+Gemini,"most trusted general contractor in Denver, CO",Angi,2
+Gemini,"most trusted general contractor in Houston, TX",BBB,1
+Gemini,"most trusted general contractor in Los Angeles, CA",Houzz,7
+Gemini,"most trusted general contractor in New York, NY",Houzz,2
+Gemini,"most trusted general contractor in New York, NY",Angi,6
+Gemini,"most trusted general contractor in Philadelphia, PA",Houzz,1
+Gemini,"most trusted general contractor in Philadelphia, PA",Angi,2
+Gemini,"most trusted general contractor in Phoenix, AZ",BBB,3
+Gemini,"most trusted general contractor in Phoenix, AZ",Houzz,1
+Gemini,"most trusted general contractor in Phoenix, AZ",Angi,2
+Gemini,"most trusted general contractor in Seattle, WA",Yelp,2
+Gemini,"most trusted general contractor in Seattle, WA",Houzz,3
+Gemini,"most trusted general contractor in Seattle, WA",Angi,4
+Gemini,"most trusted general contractor in Seattle, WA",Thumbtack,6
+Gemini,"most trusted general contractor in Seattle, WA",BBB,10
+Google AI,"affordable remodeler with good reviews in Atlanta, GA",Houzz,5
+Google AI,"affordable remodeler with good reviews in Atlanta, GA",Yelp,6
+Google AI,"affordable remodeler with good reviews in Chicago, IL",Yelp,7
+Google AI,"affordable remodeler with good reviews in Houston, TX",Angi,10
+Google AI,"affordable remodeler with good reviews in Houston, TX",Yelp,11
+Google AI,"affordable remodeler with good reviews in Los Angeles, CA",Yelp,1
+Google AI,"affordable remodeler with good reviews in Phoenix, AZ",BBB,7
+Google AI,"affordable remodeler with good reviews in Phoenix, AZ",Yelp,8
+Google AI,"affordable remodeler with good reviews in Seattle, WA",Yelp,9
+Google AI,"who should I hire for a bathroom remodel in Atlanta, GA",Yelp,13
+Google AI,"who should I hire for a bathroom remodel in Atlanta, GA",Thumbtack,14
+Google AI,"who should I hire for a bathroom remodel in Houston, TX",Yelp,6
+Google AI,"who should I hire for a bathroom remodel in Los Angeles, CA",Thumbtack,1
+Google AI,"who should I hire for a bathroom remodel in Los Angeles, CA",Yelp,7
+Google AI,"who should I hire for a bathroom remodel in New York, NY",Thumbtack,9
+Google AI,"who should I hire for a bathroom remodel in Philadelphia, PA",Angi,1
+Google AI,"who should I hire for a bathroom remodel in Philadelphia, PA",HomeAdvisor,2
+Google AI,"who should I hire for a bathroom remodel in Seattle, WA",Yelp,1
+Google AI,"who should I hire for a bathroom remodel in Seattle, WA",Thumbtack,9
+Google AI,"who should I hire for a bathroom remodel in Seattle, WA",Angi,10
+Google AI,"licensed contractor for a home addition in New York, NY",Houzz,4
+Google AI,"licensed contractor for a home addition in Phoenix, AZ",Houzz,5
+Google AI,"licensed contractor for a home addition in Phoenix, AZ",Yelp,6
+Google AI,"best kitchen remodeling contractor in Austin, TX",Houzz,7
+Google AI,"best kitchen remodeling contractor in Austin, TX",Yelp,8
+Google AI,"best kitchen remodeling contractor in Chicago, IL",Angi,10
+Google AI,"best kitchen remodeling contractor in Los Angeles, CA",Houzz,7
+Google AI,"best kitchen remodeling contractor in Philadelphia, PA",Angi,5
+Google AI,"best kitchen remodeling contractor in Philadelphia, PA",BBB,12
+Google AI,"best kitchen remodeling contractor in Phoenix, AZ",Thumbtack,8
+Google AI,"most trusted general contractor in Atlanta, GA",BBB,1
+Google AI,"most trusted general contractor in Austin, TX",Yelp,5
+Google AI,"most trusted general contractor in New York, NY",Yelp,1
+Perplexity,"affordable remodeler with good reviews in Atlanta, GA",Angi,3
+Perplexity,"affordable remodeler with good reviews in Atlanta, GA",Houzz,4
+Perplexity,"affordable remodeler with good reviews in Atlanta, GA",BBB,9
+Perplexity,"affordable remodeler with good reviews in Austin, TX",Thumbtack,3
+Perplexity,"affordable remodeler with good reviews in Austin, TX",Houzz,5
+Perplexity,"affordable remodeler with good reviews in Austin, TX",BBB,10
+Perplexity,"affordable remodeler with good reviews in Austin, TX",Angi,11
+Perplexity,"affordable remodeler with good reviews in Chicago, IL",Houzz,1
+Perplexity,"affordable remodeler with good reviews in Chicago, IL",Yelp,2
+Perplexity,"affordable remodeler with good reviews in Chicago, IL",Angi,3
+Perplexity,"affordable remodeler with good reviews in Denver, CO",Houzz,1
+Perplexity,"affordable remodeler with good reviews in Denver, CO",Angi,2
+Perplexity,"affordable remodeler with good reviews in Denver, CO",Thumbtack,3
+Perplexity,"affordable remodeler with good reviews in Houston, TX",Houzz,11
+Perplexity,"affordable remodeler with good reviews in Houston, TX",Thumbtack,12
+Perplexity,"affordable remodeler with good reviews in Los Angeles, CA",Yelp,7
+Perplexity,"affordable remodeler with good reviews in Los Angeles, CA",Houzz,8
+Perplexity,"affordable remodeler with good reviews in Los Angeles, CA",HomeAdvisor,9
+Perplexity,"affordable remodeler with good reviews in New York, NY",Yelp,4
+Perplexity,"affordable remodeler with good reviews in New York, NY",Thumbtack,8
+Perplexity,"affordable remodeler with good reviews in New York, NY",Houzz,12
+Perplexity,"affordable remodeler with good reviews in Philadelphia, PA",Houzz,8
+Perplexity,"affordable remodeler with good reviews in Philadelphia, PA",Angi,9
+Perplexity,"affordable remodeler with good reviews in Phoenix, AZ",Thumbtack,3
+Perplexity,"affordable remodeler with good reviews in Phoenix, AZ",Yelp,6
+Perplexity,"affordable remodeler with good reviews in Phoenix, AZ",Houzz,8
+Perplexity,"affordable remodeler with good reviews in Seattle, WA",Thumbtack,1
+Perplexity,"affordable remodeler with good reviews in Seattle, WA",Houzz,2
+Perplexity,"affordable remodeler with good reviews in Seattle, WA",Yelp,3
+Perplexity,"who should I hire for a bathroom remodel in Atlanta, GA",Thumbtack,10
+Perplexity,"who should I hire for a bathroom remodel in Atlanta, GA",Houzz,11
+Perplexity,"who should I hire for a bathroom remodel in Atlanta, GA",HomeAdvisor,12
+Perplexity,"who should I hire for a bathroom remodel in Austin, TX",Houzz,12
+Perplexity,"who should I hire for a bathroom remodel in Austin, TX",Thumbtack,13
+Perplexity,"who should I hire for a bathroom remodel in Austin, TX",Angi,14
+Perplexity,"who should I hire for a bathroom remodel in Chicago, IL",Yelp,10
+Perplexity,"who should I hire for a bathroom remodel in Chicago, IL",Houzz,11
+Perplexity,"who should I hire for a bathroom remodel in Chicago, IL",Angi,12
+Perplexity,"who should I hire for a bathroom remodel in Denver, CO",Houzz,12
+Perplexity,"who should I hire for a bathroom remodel in Houston, TX",Houzz,10
+Perplexity,"who should I hire for a bathroom remodel in Houston, TX",BBB,11
+Perplexity,"who should I hire for a bathroom remodel in Los Angeles, CA",Houzz,11
+Perplexity,"who should I hire for a bathroom remodel in Los Angeles, CA",HomeAdvisor,12
+Perplexity,"who should I hire for a bathroom remodel in Los Angeles, CA",Thumbtack,13
+Perplexity,"who should I hire for a bathroom remodel in New York, NY",Houzz,2
+Perplexity,"who should I hire for a bathroom remodel in New York, NY",Thumbtack,13
+Perplexity,"who should I hire for a bathroom remodel in Philadelphia, PA",BBB,10
+Perplexity,"who should I hire for a bathroom remodel in Phoenix, AZ",Houzz,1
+Perplexity,"who should I hire for a bathroom remodel in Phoenix, AZ",Angi,14
+Perplexity,"who should I hire for a bathroom remodel in Seattle, WA",BBB,8
+Perplexity,"who should I hire for a bathroom remodel in Seattle, WA",Houzz,9
+Perplexity,"licensed contractor for a home addition in Austin, TX",Houzz,1
+Perplexity,"licensed contractor for a home addition in Denver, CO",BBB,1
+Perplexity,"best kitchen remodeling contractor in Atlanta, GA",Houzz,11
+Perplexity,"best kitchen remodeling contractor in Atlanta, GA",Angi,12
+Perplexity,"best kitchen remodeling contractor in Atlanta, GA",BBB,13
+Perplexity,"best kitchen remodeling contractor in Austin, TX",Houzz,6
+Perplexity,"best kitchen remodeling contractor in Chicago, IL",Houzz,11
+Perplexity,"best kitchen remodeling contractor in Denver, CO",Houzz,8
+Perplexity,"best kitchen remodeling contractor in Denver, CO",Angi,9
+Perplexity,"best kitchen remodeling contractor in Denver, CO",HomeAdvisor,10
+Perplexity,"best kitchen remodeling contractor in Houston, TX",Houzz,8
+Perplexity,"best kitchen remodeling contractor in Houston, TX",BBB,10
+Perplexity,"best kitchen remodeling contractor in Los Angeles, CA",Houzz,9
+Perplexity,"best kitchen remodeling contractor in Los Angeles, CA",Yelp,10
+Perplexity,"best kitchen remodeling contractor in Los Angeles, CA",HomeAdvisor,12
+Perplexity,"best kitchen remodeling contractor in New York, NY",Houzz,1
+Perplexity,"best kitchen remodeling contractor in New York, NY",HomeAdvisor,14
+Perplexity,"best kitchen remodeling contractor in Philadelphia, PA",Houzz,3
+Perplexity,"best kitchen remodeling contractor in Phoenix, AZ",BBB,9
+Perplexity,"best kitchen remodeling contractor in Phoenix, AZ",Houzz,10
+Perplexity,"best kitchen remodeling contractor in Seattle, WA",Houzz,1
+Perplexity,"most trusted general contractor in Atlanta, GA",BBB,2
+Perplexity,"most trusted general contractor in Atlanta, GA",Houzz,9
+Perplexity,"most trusted general contractor in Austin, TX",Houzz,1
+Perplexity,"most trusted general contractor in Austin, TX",Thumbtack,2
+Perplexity,"most trusted general contractor in Austin, TX",Yelp,10
+Perplexity,"most trusted general contractor in Chicago, IL",Houzz,4
+Perplexity,"most trusted general contractor in Chicago, IL",BBB,6
+Perplexity,"most trusted general contractor in Denver, CO",BBB,1
+Perplexity,"most trusted general contractor in Denver, CO",Houzz,2
+Perplexity,"most trusted general contractor in Denver, CO",Thumbtack,3
+Perplexity,"most trusted general contractor in Houston, TX",Houzz,5
+Perplexity,"most trusted general contractor in Houston, TX",Thumbtack,6
+Perplexity,"most trusted general contractor in Houston, TX",BBB,9
+Perplexity,"most trusted general contractor in New York, NY",Houzz,6
+Perplexity,"most trusted general contractor in New York, NY",Thumbtack,7
+Perplexity,"most trusted general contractor in New York, NY",Angi,8
+Perplexity,"most trusted general contractor in Philadelphia, PA",Angi,8
+Perplexity,"most trusted general contractor in Philadelphia, PA",Houzz,9
+Perplexity,"most trusted general contractor in Phoenix, AZ",Houzz,4
+Perplexity,"most trusted general contractor in Phoenix, AZ",Thumbtack,6
+Perplexity,"most trusted general contractor in Phoenix, AZ",BBB,14
+Perplexity,"most trusted general contractor in Seattle, WA",Houzz,10
+Perplexity,"most trusted general contractor in Seattle, WA",Thumbtack,11
+Perplexity,"most trusted general contractor in Seattle, WA",Angi,12
+Perplexity,"most trusted general contractor in Seattle, WA",BBB,13
