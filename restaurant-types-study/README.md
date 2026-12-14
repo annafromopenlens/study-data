@@ -7,7 +7,7 @@ platforms: ChatGPT, Google AI, Perplexity (API), Gemini (US, English)
 columns:
   prompts.csv: [category, service, city, phrasing, prompt]
   answers.csv: [platform, collected_via, run, date, category, prompt, outcome, usable]
-  links.csv: [platform, run, prompt, url, domain]
+  links.csv: [platform, run, prompt, url, domain, typed_domain]
   domain-map.csv: [domain, url_contains, category, note]
   domain-types.csv: [domain, category, note]
 ---
@@ -30,13 +30,13 @@ columns:
 |---|---|---|
 | `prompts.csv` | prompt we wrote (192) | `category` (Cuisine, Dietary need, Occasion, Everyday and walk-in), `service` (the kind of restaurant), `city`, `phrasing` (`best` or `with good reviews`), `prompt` |
 | `answers.csv` | prompt, assistant and run (2,304) | `platform`, `collected_via` (consumer website, Perplexity API, or consumer website (same-day retry)), `run` (A, B or C), `date` (day only), `category`, `prompt`, `outcome`, `usable` (1 = counted in the figures) |
-| `links.csv` | link stored with a usable answer (9,511) | `platform`, `run`, `prompt`, `url` (as cited), `domain` (the link's domain, lowercased, without a leading `www.` or `m.`) |
+| `links.csv` | link stored with a usable answer (9,511) | `platform`, `run`, `prompt`, `url` (as cited), `domain` (the link's domain, lowercased, without a leading `www.` or `m.`), `typed_domain` (the domain OpenLens stored and typed the link under; the source type is looked up by this column. It equals `domain` in 9,325 rows; in the other 186 it is a parent domain, such as `eater.com` for `philly.eater.com`, or once a differently spelled domain, `nutfreenyork.com` for a `nutfreenewyork.com` link) |
 | `domain-map.csv` | row of the final OpenLens domain map that these links can reach (141) | `domain`, `url_contains` (a URL rule when filled), `category`, `note` |
-| `domain-types.csv` | link domain that is not itself a `domain-map.csv` row (1,005) | `domain`, `category` (from its registrable domain's map row, or OpenLens's own type for the domain), `note` (which of the two) |
+| `domain-types.csv` | `typed_domain` that is not itself a `domain-map.csv` row (1,005) | `domain`, `category` (from its registrable domain's map row, or OpenLens's own type for the domain), `note` (which of the two) |
 | `queries.sql` | | the counting queries (SQLite) |
 | `run.py` | | loads the files, runs the queries, re-computes and checks the figures |
 
-In 43 links, an identifier in the URL (a UUID or long hexadecimal string) is replaced with `[id removed]`, as this repository requires. No figure depends on those characters.
+In 44 links, an identifier in the URL (a UUID or long hexadecimal string) is replaced with `[id removed]`, as this repository requires. No figure depends on those characters.
 
 `outcome` values: `answer` (usable); `answer_not_read_for_intent` (usable in version (i), see Limits); `no_ai_overview` (Google showed no AI Overview; never counted); `off_intent` (the answer did not name a fitting restaurant or directory; never counted); `no_answer` (no usable answer stored).
 
@@ -44,7 +44,7 @@ In 43 links, an identifier in the URL (a UUID or long hexadecimal string) is rep
 
 - **Usable answer.** One answer per prompt, assistant and run: parsed, on Google AI with an AI Overview shown, and naming a fitting restaurant or directory. For 16 Google AI prompts in run B with no usable answer, a same-day Google AI retry supplied it (`collected_via` says so).
 - **Link.** One distinct URL in one usable answer (URLs compared lowercased). Links to image and asset hosts (`not_a_source`) are not links.
-- **Source type of a link.** Decided in this order: a URL rule in `domain-map.csv` (for example Google Maps and Apple Maps links count as directories; other Google links count as other), then the link's domain in `domain-map.csv`, then `domain-types.csv`, else unclassified. A type belongs to a domain, not to a page.
+- **Source type of a link.** Decided in this order: a URL rule in `domain-map.csv` (for example Google Maps and Apple Maps links count as directories; other Google links count as other), then the link's `typed_domain` in `domain-map.csv`, then `domain-types.csv`, else unclassified. A type belongs to a domain, not to a page. Types are looked up by `typed_domain`, as they were when the figures were computed, so a few links on the same site can carry different types (for example `na.310nutrition.com` typed as a business, `310nutrition.com` as media).
 - **Answer linking a directory.** A usable answer with at least one link of type `directory_or_listing`. Booking-only sites (`retailer_or_booking`) and ranked "best of" lists (`ranked_list`) are not directories. **Answer linking a business or brand site**: at least one `brand_or_business` link. **Answer with a link**: at least one link.
 - **Share.** Answers with the outcome ÷ usable answers, three runs pooled. A category share averages the four assistants' shares, so each assistant weighs the same.
 - **Same prompts, two assistants (paired).** Only prompt-runs with a usable answer on both assistants; the gap is (only the first links one − only the second links one) ÷ pairs.

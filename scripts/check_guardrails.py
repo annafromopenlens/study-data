@@ -13,9 +13,10 @@ import csv, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 errors = []
 
-UUID = re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b", re.I)
+# Lookarounds, not \b: an identifier glued to a word character (e.g. "item-paleo_<uuid>") must still be caught.
+UUID = re.compile(r"(?<![0-9a-f])[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}(?![0-9a-f])", re.I)
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
-HEX = re.compile(r"\b[0-9a-f]{24,}\b", re.I)
+HEX = re.compile(r"(?<![0-9a-f])[0-9a-f]{24,}(?![0-9a-f])", re.I)
 COUNT = re.compile(
     r"\b\d[\d,.]*\s*(k|m|thousand|million)?\s+(active\s+|paying\s+|total\s+|registered\s+)?"
     r"(users?|customers?|accounts?|organi[sz]ations?|workspaces?|teams?|clients?|seats?|subscribers?)\b"

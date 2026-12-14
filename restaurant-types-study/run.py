@@ -24,7 +24,7 @@ def load(table, file, cols):
 load("prompts", "prompts.csv", ["category", "service", "city", "phrasing", "prompt"])
 load("answers", "answers.csv", ["platform", "collected_via", "run", "date", "category", "prompt", "outcome", "usable"])
 db.execute("UPDATE answers SET usable = CAST(usable AS INTEGER)")
-load("links", "links.csv", ["platform", "run", "prompt", "url", "domain"])
+load("links", "links.csv", ["platform", "run", "prompt", "url", "domain", "typed_domain"])
 load("domain_map", "domain-map.csv", ["domain", "url_contains", "category", "note"])
 load("domain_types", "domain-types.csv", ["domain", "category", "note"])
 
