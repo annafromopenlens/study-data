@@ -13,8 +13,9 @@ import csv, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 errors = []
 
-# Lookarounds, not \b: an identifier glued to a word character (e.g. "item-paleo_<uuid>") must still be caught.
-UUID = re.compile(r"(?<![0-9a-f])[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}(?![0-9a-f])", re.I)
+# No lookarounds and no \b: the 8-4-4-4-12 shape is specific enough on its own, and an identifier glued to a word or hex
+# character (e.g. "item-paleo_<uuid>" or "...-7<uuid>-overview") must still be caught.
+UUID = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", re.I)
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
 HEX = re.compile(r"(?<![0-9a-f])[0-9a-f]{24,}(?![0-9a-f])", re.I)
 COUNT = re.compile(
