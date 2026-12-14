@@ -1,0 +1,152 @@
+domain,url_contains,category,note
+google.com,/maps,directory_or_listing,Google Maps listings; other google.com links fall to other
+gstatic.com,,not_a_source,Image and asset host; left out of every count
+yelp.com,,directory_or_listing,
+angi.com,,directory_or_listing,
+thumbtack.com,,directory_or_listing,
+houzz.com,,directory_or_listing,
+homeadvisor.com,,directory_or_listing,
+homeguide.com,,directory_or_listing,
+zillow.com,,directory_or_listing,
+bbb.org,,directory_or_listing,
+yellowpages.com,,directory_or_listing,
+mapquest.com,,directory_or_listing,
+bestinhood.com,,ranked_list,
+contractorsranked.com,,ranked_list,
+threebestrated.com,,ranked_list,
+expertise.com,,ranked_list,
+cityvetted.com,,ranked_list,
+5starhomeservicepros.com,,ranked_list,
+bestpickreports.com,,ranked_list,
+bestprosintown.com,,ranked_list,
+mybestseattle.com,,ranked_list,
+consumeraffairs.com,,review_site,
+trustpilot.com,,review_site,
+reviews.birdeye.com,,review_site,Business reviews pages
+experience.com,,review_site,
+reddit.com,,community,
+facebook.com,,community,
+instagram.com,,community,
+linkedin.com,,community,
+youtube.com,,community,Video platform
+medium.com,,community,
+forbes.com,,news_media,
+yahoo.com,,news_media,
+phillymag.com,,news_media,
+thisoldhouse.com,,news_media,
+rotorooter.com,,brand_or_business,
+birdeye.com,/blog,brand_or_business,Software company blog; relabelled 2026-12-14 in review (host row below)
+birdeye.com,,review_site,"relabelled 2026-12-14 in review: cited pages are businesses' review profiles, as on reviews.birdeye.com (was brand_or_business)"
+justia.com,,directory_or_listing,Lawyer directory; 10 citations in the Google AI local sources study (2026-12-09)
+ontoplist.com,,ranked_list,Best-of lists; Google AI local sources study
+serviceagent.ai,,brand_or_business,Company selling its own product (AI back-office for home services); Google AI local sources study
+biggerpockets.com,/agents,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+thehomemag.com,/business/,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+thehomemag.com,/subcategory/,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+procore.com,network.procore.com,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+todayshomeowner.com,/near-me,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+cslb.ca.gov,checklicense,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+lni.wa.gov,/verify,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+roc.az.gov,/contractor-search,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+abeamsteel.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+airtasker.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+aisyndicate.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+alignable.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+arizonacontractor.org,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+arizonacountertopcontractors.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+assemblyserviceil.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+avocolab.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+baethkeplumbing.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+bark.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+bathroomremodelersnearme.net,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+biggerpockets.com,,community,added 2026-12-14 after the runs (vertical studies; two labellers)
+buildwithaplan.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+buildzoom.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+business.google.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+ca.gov,,reference,added 2026-12-14 after the runs (vertical studies; two labellers)
+checkbook.org,,review_site,added 2026-12-14 after the runs (vertical studies; two labellers)
+chicagolandreviews.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+clutch.co,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+concretenetwork.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+contractors.fyi,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+countertopscontractors.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+crawllocal.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+dashpages.io,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+diamondcertified.org,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+dirttrades.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+dispatchcore.io,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+downtobid.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+eco-service.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+ecoserviceswa.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+experts.reviews,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+facadecolorizer.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+foundationrepairstexas.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+foundationselect.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+framingfanbase.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+freshchalk.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+gen-contractors.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+getfencefind.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+google.com,,other,added 2026-12-14 after the runs (vertical studies; two labellers)
+guildquality.com,,review_site,added 2026-12-14 after the runs (vertical studies; two labellers)
+gutterlist.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+handymannearmee.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+headsplumbing.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+hirecontractor.net,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+hirecontractorfinder.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+homeadvisor.pro,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+homeownerhenry.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+housecallpro.com,,retailer_or_booking,added 2026-12-14 after the runs (vertical studies; two labellers)
+industryoversight.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+johnmooreservices.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+kennarealestate.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+loc8nearme.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+local.yahoo.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+masonryplanet.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+modernize.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+mrrooter.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+myfoundationrepairpros.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+nationwidebuilders.us,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+newhomesource.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+nextdoor.com,,community,added 2026-12-14 after the runs (vertical studies; two labellers)
+omniestimate.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers); relabelled 2026-12-14 in review (from directory_or_listing: its pages are top-10 lists)
+onedaypro.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+outdoorliving-contractor.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+painterguide.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+poolpad.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+porch.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+poyst.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+procore.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+proflooringdepot.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+prosgrade.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+remodelyourhome.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+renovatepros.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+renovexus.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+retirementliving.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+revenuebase.ai,,other,added 2026-12-14 after the runs (vertical studies; two labellers)
+reverbico.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+roofrated.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+scrapetable.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+siftpros.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+superpages.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+sweeten.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+taskrabbit.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+teamdavelogan.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+texasfoundationcompass.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+thaconstruction.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+thebluebook.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+thehomemag.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+themanifest.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+theopros.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+todayshomeowner.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+topratedlocal.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+toprenovationexperts.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+trustdale.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+trustedpros.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+trustindex.io,,review_site,added 2026-12-14 after the runs (vertical studies; two labellers)
+twupro.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+wa.gov,,reference,added 2026-12-14 after the runs (vertical studies; two labellers)
+washingtoncontractors.org,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+wheree.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+windowsreplacementandinstallation.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+wolfpackhomeservices.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+yably.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
