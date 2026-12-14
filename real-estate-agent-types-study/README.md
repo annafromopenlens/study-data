@@ -7,7 +7,7 @@ platforms: ChatGPT, Perplexity (through its Agent API), Gemini (US, English)
 columns:
   prompts.csv: [category, service, phrasing, city, prompt]
   answers.csv: [platform, collected_via, run, date, category, prompt, outcome, usable]
-  links.csv: [platform, run, prompt, url, domain]
+  links.csv: [platform, run, prompt, url, domain, openlens_domain]
   domain-map.csv: [domain, url_contains, category, note]
   domain-types.csv: [domain, category, note]
 ---
@@ -28,9 +28,9 @@ The study plan was written and approved before the first run. This folder is a r
 |---|---|---|
 | `prompts.csv` | prompt we wrote (384) | `category` (one of the four agent categories), `service` (the kind of agent), `phrasing` (`best` or `with good reviews`), `city`, `prompt` |
 | `answers.csv` | prompt, assistant and run (3,456) | `platform`, `collected_via` (how OpenLens collected the answer), `run` (`A`, `B` or `C`), `date` (day of the answer, UTC; the run's day when there is no usable answer), `category`, `prompt`, `outcome` (see below), `usable` (1 = a usable answer) |
-| `links.csv` | link OpenLens stored with a usable answer (22,906) | `platform`, `run`, `prompt`, `url` (as cited, with long ID strings replaced by `[id removed]`), `domain` (the domain as OpenLens stored it, lower case, without a leading `www.` or `m.`) |
+| `links.csv` | link OpenLens stored with a usable answer (22,906) | `platform`, `run`, `prompt`, `url` (as cited, with long ID strings replaced by `[id removed]`), `domain` (the URL's host, lower case, without a leading `www.` or `m.`), `openlens_domain` (the domain OpenLens stored for the link, often the registrable domain; used only to look up OpenLens's own domain type) |
 | `domain-map.csv` | row of the shared OpenLens domain map that a link in this study can reach (202) | `domain`, `url_contains` (a URL rule when filled), `category`, `note` |
-| `domain-types.csv` | linked domain the map doesn't cover | `domain`, `category` (OpenLens's own type for the domain, translated to the map's categories), `note` |
+| `domain-types.csv` | stored domain (`links.openlens_domain`) of a link whose host the map doesn't cover | `domain`, `category` (OpenLens's own type for the domain, translated to the map's categories), `note` |
 
 `outcome` is one of:
 - `success`: a usable answer, checked for the intent rule.
@@ -44,7 +44,7 @@ The study plan was written and approved before the first run. This folder is a r
 
 - **Usable answer.** OpenLens parsed the answer, and it named at least one fitting agent, team, brokerage or agent directory in its text or its links. When a run had a usable answer from its original pass and from a same-day repeat, the original is used.
 - **Link.** One distinct URL in one usable answer (compared in lower case).
-- **Source type.** Decided in this order: a URL rule in `domain-map.csv` (for example Google Maps links), then the map row for the link's domain, then the row for its parent domain, then `domain-types.csv`, else `unclassified`. Image and asset hosts (`not_a_source`) are left out. A type belongs to a domain, not to a page.
+- **Source type.** Decided from the link's own host, in this order: a URL rule in `domain-map.csv` (the host is the rule's domain or a subdomain of it, and the URL contains `url_contains`, for example Google Maps links; case is ignored), then the map row for the host itself (so a subdomain row such as `reviews.birdeye.com` or `realestate.usnews.com` applies), then the row for the host's parent domain, then OpenLens's own type of the domain it stored for the link (`domain-types.csv`, matched on `openlens_domain`), else `unclassified`. Image and asset hosts (`not_a_source`) are left out. A type belongs to a domain, not to a page.
 - **Answer linking a directory.** A usable answer with at least one link of type `directory_or_listing`. **Answer linking a business or brand site:** at least one link of type `brand_or_business` (brokerages, agent teams and other companies, not only the agent's own website). **Answer with at least one link:** any link that is not `not_a_source`.
 - **Platform share.** Answers with the outcome ÷ usable answers of that platform, three runs pooled.
 - **Category share.** The average of the three platforms' shares, so each platform weighs the same.
@@ -62,5 +62,5 @@ The study plan was written and approved before the first run. This folder is a r
 - **Unread answers.** 72 usable answers (Gemini 18, 28 and 14 in runs A, B and C; ChatGPT 12 in run C) could not be read for the intent rule. Run C and the Gemini repeats were screened on links only. `run.py` shows every figure with these answers kept (version i) and left out (version ii).
 - **Perplexity** answers came through Perplexity's Agent API, not the Perplexity website (`collected_via`). Wording and links can differ from what the website shows.
 - **Google AI** (AI Overviews in Google Search) is in no figure and not in these files.
-- Links were extracted by OpenLens's parser. Some may be missing or added. A domain's type comes from the map or from OpenLens's own type for the domain, not from reading each page.
+- Links were extracted by OpenLens's parser. Some may be missing or added. A domain's type comes from the map or from OpenLens's own type for the domain, not from reading each page. Sites are classified by host.
 - In `links.csv`, strings of 24 or more hexadecimal characters, UUIDs and email addresses inside URLs are replaced, so two such URLs in one answer can look identical. No source type depends on the replaced part.

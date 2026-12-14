@@ -4,9 +4,10 @@
 --   prompts(category, service, phrasing, city, prompt)      the 384 prompts we wrote
 --   answers(platform, collected_via, run, date, category, prompt, outcome, usable)
 --                                                           one row per prompt, platform and run (3,456 rows)
---   links(platform, run, prompt, url, domain)               every link stored with a usable answer
+--   links(platform, run, prompt, url, domain, openlens_domain)
+--                                                           every link stored with a usable answer; domain = the URL's host
 --   domain_map(domain, url_contains, category, note)        the rows of the shared OpenLens domain map these links reach
---   domain_types(domain, category, note)                    OpenLens's own type for linked domains the map doesn't cover
+--   domain_types(domain, category, note)                    OpenLens's own type of a stored domain (links.openlens_domain)
 -- run.py adds one SQL function, parent_domain(host): the registrable domain ("reviews.example.com" -> "example.com";
 -- "a.example.co.uk" -> "example.co.uk"), so a subdomain falls back to its parent's row in the map.
 -- Definitions are in README.md ("Definitions used"). run.py takes the per_answer view below and computes the
@@ -19,11 +20,14 @@ SELECT * FROM answers WHERE usable = 1;
 
 -- One row per distinct link per answer (the URL compared in lower case)
 CREATE TABLE cited AS
-SELECT DISTINCT l.platform, l.run, l.prompt, lower(l.url) AS url, lower(l.domain) AS host
+SELECT DISTINCT l.platform, l.run, l.prompt, lower(l.url) AS url, lower(l.domain) AS host, lower(l.openlens_domain) AS openlens_domain
 FROM links l
 JOIN usable a ON a.platform = l.platform AND a.run = l.run AND a.prompt = l.prompt;
 
--- Source type: a URL rule, then the map row for the domain, then for its parent domain, then OpenLens's own type
+-- Source type of each link, decided from the link's own host in this order: a URL rule (in domain_map order; the host or a
+-- subdomain of it matches and the URL contains url_contains, case ignored), then the host itself in domain_map (so a
+-- subdomain row such as reviews.birdeye.com applies), then the host's registrable domain in domain_map, then OpenLens's own
+-- type of the domain OpenLens stored for the link (domain_types, matched on openlens_domain), else unclassified
 CREATE INDEX map_domain ON domain_map(domain);
 CREATE INDEX types_domain ON domain_types(domain);
 CREATE TABLE classified AS
@@ -35,7 +39,7 @@ SELECT c.*,
       ORDER BY m.rowid LIMIT 1),
     (SELECT m.category FROM domain_map m WHERE m.url_contains = '' AND m.domain = c.host),
     (SELECT m.category FROM domain_map m WHERE m.url_contains = '' AND m.domain = parent_domain(c.host)),
-    (SELECT t.category FROM domain_types t WHERE t.domain = c.host),
+    (SELECT t.category FROM domain_types t WHERE t.domain = c.openlens_domain),
     'unclassified') AS category
 FROM cited c;
 
