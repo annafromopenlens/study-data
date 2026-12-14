@@ -115,7 +115,14 @@ def binom_two_sided(k, n):
 def kappa(x, y):
     n = len(x); po = sum(a == b for a, b in zip(x, y)) / n; pa, pb = sum(x) / n, sum(y) / n
     pe = pa * pb + (1 - pa) * (1 - pb)
-    return (po - pe) / (1 - pe) if pe < 1 else 1.0
+    return (po - pe) / (1 - pe) if pe < 1 else None  # None: 100% (or 0%) in both runs, kappa not computable
+
+
+def kappa_text(ks):
+    if all(k is None for k in ks):
+        return "not computable: 100% in every run (fully consistent)"
+    assert all(k is not None for k in ks), "kappa computable for some run pairs only"
+    return f"{sum(ks) / len(ks):.3f}"
 
 
 sign = lambda g: (g > 0) - (g < 0)
@@ -212,9 +219,9 @@ def figures():
             for o in "dbl":
                 u = [(S.data[x][pl][i][o], S.data[y][pl][i][o]) for i in range(N) if S.data[x][pl][i] is not None and S.data[y][pl][i] is not None]
                 ag[(x, y, pl, o)] = kappa([a for a, _ in u], [b for _, b in u])
-    km = {(pl, o): sum(ag[(x, y, pl, o)] for x, y in combinations(RUNS, 2)) / 3 for pl in PLATFORMS for o in "dbl"}
+    km = {(pl, o): kappa_text([ag[(x, y, pl, o)] for x, y in combinations(RUNS, 2)]) for pl in PLATFORMS for o in "dbl"}
     for pl in PLATFORMS:
-        e[f"mean run-to-run kappa, {pl}"] = f"directory {km[(pl, 'd')]:.3f}, business {km[(pl, 'b')]:.3f}, link {km[(pl, 'l')]:.3f}"
+        e[f"mean run-to-run kappa, {pl}"] = f"directory {km[(pl, 'd')]}, business {km[(pl, 'b')]}, link {km[(pl, 'l')]}"
         e[f"kappa per run pair (A-B, A-C, B-C), {pl}, directory"] = ", ".join(f"{ag[(x, y, pl, 'd')]:.3f}" for x, y in combinations(RUNS, 2))
     shares = [sum(c["l"] for c in S.data[r]["Perplexity"] if c) / sum(1 for c in S.data[r]["Perplexity"] if c) for r in RUNS]
     e["Perplexity: with-link share 100% in every run"] = str(all(s == 1 for s in shares) or all(s == 0 for s in shares))
@@ -300,7 +307,7 @@ EXPECTED = {
  "Plumbing vs HVAC, second side (HVAC repair + HVAC installation): answers directory": "1137 answers = 45.7% (95% 40.6 to 50.8; design effect 3.13)",
  "mean run-to-run kappa, ChatGPT": "directory 0.227, business 0.370, link 0.338",
  "kappa per run pair (A-B, A-C, B-C), ChatGPT, directory": "0.212, 0.262, 0.208",
- "mean run-to-run kappa, Perplexity": "directory 0.394, business -0.008, link 1.000",
+ "mean run-to-run kappa, Perplexity": "directory 0.394, business -0.008, link not computable: 100% in every run (fully consistent)",
  "kappa per run pair (A-B, A-C, B-C), Perplexity, directory": "0.405, 0.421, 0.356",
  "mean run-to-run kappa, Google AI": "directory 0.074, business 0.105, link 0.216",
  "kappa per run pair (A-B, A-C, B-C), Google AI, directory": "0.090, 0.048, 0.085",

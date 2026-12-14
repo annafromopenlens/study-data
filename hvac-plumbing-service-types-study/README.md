@@ -48,7 +48,7 @@ In 3 links, an identifier in the URL (a UUID or long hexadecimal string) is repl
 - **Answer linking a directory.** A usable answer with at least one link of type `directory_or_listing`. Ranked "best of" lists (`ranked_list`) and review sites (`review_site`) are not directories. **Answer linking a business website**: at least one `brand_or_business` link. **Answer with a link**: at least one link.
 - **Share.** Answers with the outcome ÷ usable answers, three runs pooled. A category share averages the four assistants' shares, so each assistant weighs the same.
 - **Same prompts, two assistants (paired).** Only prompt-runs with a usable answer on both assistants; the gap is (only the first links one − only the second links one) ÷ pairs.
-- **Run-to-run agreement.** Cohen's kappa between two runs of the same assistant on the same prompts, averaged over the three pairs of runs (A-B, A-C, B-C).
+- **Run-to-run agreement.** Cohen's kappa between two runs of the same assistant on the same prompts, averaged over the three pairs of runs (A-B, A-C, B-C). When an assistant's share is 100% (or 0%) in both runs, kappa can't be computed; `run.py` prints "not computable: 100% in every run (fully consistent)" (Perplexity's answers with a link).
 
 ## Statistics (what `run.py` does)
 
@@ -65,6 +65,9 @@ In 3 links, an identifier in the URL (a UUID or long hexadecimal string) is repl
 - Perplexity linked a directory more often than ChatGPT on the same prompts: +50.2 points over 576 prompt-run pairs (95% interval +43.6 to +56.7), in every run. Planned, supported.
 - Found in the data, not planned: Perplexity over Google AI +47.3 points, Perplexity over Gemini +39.2, ChatGPT under Gemini −11.1; HVAC repair under plumbing installation −18.2 points, HVAC installation under plumbing installation −12.9.
 - Perplexity gave at least one link in 100% of its 576 answers (95% interval 99.3% to 100%).
+
+## Results that don't pass
+
 - The planned plumbing-versus-HVAC gap (+11.6 points) is exploratory: plumbing answers linked a directory more often in every run, but by under 15 points. Repair versus installation is too small to tell. No assistant's own directory share passes the agreement bar (Perplexity's mean kappa is 0.39).
 
 ## Limits
