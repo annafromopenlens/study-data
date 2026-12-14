@@ -32,7 +32,7 @@ def load(table, file, cols):
 load("prompts", "prompts.csv", ["topic", "category", "phrasing", "city", "prompt"])
 load("answers", "answers.csv", ["platform", "collected_via", "run", "date", "topic", "category", "prompt", "outcome", "usable"])
 db.execute("UPDATE answers SET usable = CAST(usable AS INTEGER)")
-load("links", "links.csv", ["platform", "run", "prompt", "url", "domain"])
+load("links", "links.csv", ["platform", "run", "prompt", "url", "domain", "openlens_domain"])
 load("domain_map", "domain-map.csv", ["domain", "url_contains", "category", "note"])
 load("domain_types", "domain-types.csv", ["domain", "category", "note"])
 
@@ -159,17 +159,17 @@ pc = lambda x: f"{100 * x:.1f}"
 print("\n== Figures that pass the guide test, recomputed (version i: unread run C answers kept, as in the data files).\n"
       "   The three that use ChatGPT wait for its run C verdict (see README, What the data can't show).")
 g, lo, hi, d, p, both, oa, ob, nei = paired("Perplexity", "ChatGPT", RUNS)
-check("Perplexity vs ChatGPT, same prompts, directory gap (points, 95% interval)", f"{100 * g:+.1f} ({100 * lo:+.1f} to {100 * hi:+.1f})", "+53.6 (+48.3 to +59.0)")
-check("  design effect", f"{d:.2f}", "3.07")
-check("  both / Perplexity only / ChatGPT only / neither", f"{both} / {oa} / {ob} / {nei}", "469 / 648 / 20 / 34")
+check("Perplexity vs ChatGPT, same prompts, directory gap (points, 95% interval)", f"{100 * g:+.1f} ({100 * lo:+.1f} to {100 * hi:+.1f})", "+53.5 (+48.1 to +58.8)")
+check("  design effect", f"{d:.2f}", "3.06")
+check("  both / Perplexity only / ChatGPT only / neither", f"{both} / {oa} / {ob} / {nei}", "471 / 646 / 20 / 34")
 rg = []
 for r in RUNS:
     gr, *_, pr, _, _, _, _ = paired("Perplexity", "ChatGPT", [r])
     rg.append(f"{100 * gr:+.1f}")
     check(f"  run {r}: exact p below 0.0001 (so below 0.05 after Benjamini-Hochberg over the run's 3 planned tests)", pr < 0.0001 / 3, True)
-check("  run gaps A / B / C (each at least 15 points, same direction: 'supported')", " / ".join(rg), "+51.4 / +53.8 / +55.6")
+check("  run gaps A / B / C (each at least 15 points, same direction: 'supported')", " / ".join(rg), "+51.1 / +53.8 / +55.4")
 for a, b, want, wruns in (("Perplexity", "Gemini", "+26.7 (+22.2 to +31.2)", "+31.6 / +21.9 / +26.6"),
-                          ("ChatGPT", "Gemini", "-27.0 (-32.6 to -21.3)", "-20.2 / -31.2 / -29.4")):
+                          ("ChatGPT", "Gemini", "-26.8 (-32.5 to -21.1)", "-20.0 / -31.2 / -29.1")):
     g, lo, hi, d, p, *_ = paired(a, b, RUNS)
     check(f"{a} vs {b}, same prompts, directory gap (points, 95% interval)", f"{100 * g:+.1f} ({100 * lo:+.1f} to {100 * hi:+.1f})", want)
     check(f"  below 5% after Benjamini-Hochberg across the study's 21 comparisons (21 x p < 0.05)", 21 * p < 0.05, True)

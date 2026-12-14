@@ -4,9 +4,9 @@
 --   prompts(topic, category, phrasing, city, prompt)          the 400 prompts we wrote
 --   answers(platform, collected_via, run, date, topic, category, prompt, outcome, usable)
 --                                                              one row per run x assistant x prompt: the answer every figure uses
---   links(platform, run, prompt, url, domain)                  every link stored with a usable answer
+--   links(platform, run, prompt, url, domain, openlens_domain) every link stored with a usable answer; domain = the URL's host
 --   domain_map(domain, url_contains, category, note)          rows of the shared OpenLens domain map (final, 14 Dec 2026)
---   domain_types(domain, category, note)                       OpenLens's own type for cited domains the map doesn't cover
+--   domain_types(domain, category, note)                       OpenLens's own type of a stored domain (links.openlens_domain)
 -- run.py adds one SQL function: parent(host), the registrable domain ("first significant subdomain": the last two labels,
 -- or the last three when the second-to-last is com, net, org or co).
 -- Definitions are in README.md ("Definitions used").
@@ -15,16 +15,21 @@
 CREATE VIEW usable AS
 SELECT a.*, p.city, p.phrasing FROM answers a JOIN prompts p ON p.prompt = a.prompt WHERE a.usable = 1;
 
--- One row per distinct link per answer (URL compared lowercased); host = the stored domain, lowercased, without a leading www. or m.
+-- One row per distinct link per answer (URL compared lowercased); host = the URL's own host (links.domain), lowercased, without
+-- a leading www. or m.; openlens_domain = the domain OpenLens stored for the link, the same way (used only for OpenLens's type)
 CREATE VIEW cited AS
 SELECT DISTINCT l.platform, l.run, l.prompt, lower(l.url) AS url,
        CASE WHEN lower(l.domain) LIKE 'www.%' THEN substr(lower(l.domain), 5)
             WHEN lower(l.domain) LIKE 'm.%' THEN substr(lower(l.domain), 3)
-            ELSE lower(l.domain) END AS host
+            ELSE lower(l.domain) END AS host,
+       CASE WHEN lower(l.openlens_domain) LIKE 'www.%' THEN substr(lower(l.openlens_domain), 5)
+            WHEN lower(l.openlens_domain) LIKE 'm.%' THEN substr(lower(l.openlens_domain), 3)
+            ELSE lower(l.openlens_domain) END AS openlens_domain
 FROM links l
 JOIN usable a ON a.platform = l.platform AND a.run = l.run AND a.prompt = l.prompt;
 
--- Source type: the first matching URL rule (map order), then the map (the host, then its parent domain), then OpenLens's type, else unclassified
+-- Source type, from the link's own host: the first matching URL rule (map order; the host or a parent of it matches, case ignored),
+-- then the map (the host, then its parent domain), then OpenLens's type of the stored domain (openlens_domain), else unclassified
 CREATE VIEW classified AS
 SELECT c.*,
   COALESCE(
@@ -34,7 +39,7 @@ SELECT c.*,
       ORDER BY m.rowid LIMIT 1),
     (SELECT m.category FROM domain_map m WHERE m.url_contains = '' AND m.domain = c.host ORDER BY m.rowid DESC LIMIT 1),
     (SELECT m.category FROM domain_map m WHERE m.url_contains = '' AND m.domain = parent(c.host) ORDER BY m.rowid DESC LIMIT 1),
-    (SELECT t.category FROM domain_types t WHERE t.domain = c.host),
+    (SELECT t.category FROM domain_types t WHERE t.domain = c.openlens_domain),
     'unclassified') AS category
 FROM cited c;
 
