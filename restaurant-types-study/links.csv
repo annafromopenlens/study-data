@@ -1,4 +1,4 @@
-platform,run,prompt,url,domain,typed_domain
+platform,run,prompt,url,domain,openlens_domain
 ChatGPT,A,"best Chinese restaurant in New York, NY",https://guide.michelin.com/us/en/best-of/the-best-michelin-guide-spots-for-chinese-food?utm_source=chatgpt.com,guide.michelin.com,guide.michelin.com
 ChatGPT,A,"best Chinese restaurant in New York, NY",https://guide.michelin.com/us/en/new-york-state/new-york/restaurants/chinese?utm_source=chatgpt.com,guide.michelin.com,guide.michelin.com
 ChatGPT,A,"best Chinese restaurant in New York, NY",https://www.timeout.com/newyork/restaurants/best-chinese-restaurants?utm_source=chatgpt.com,timeout.com,timeout.com

@@ -4,9 +4,9 @@
 --   prompts(category, service, city, phrasing, prompt)            the 192 prompts we wrote
 --   answers(platform, collected_via, run, date, category, prompt, outcome, usable)
 --                                                                  one row per prompt, assistant and run (2,304)
---   links(platform, run, prompt, url, domain, typed_domain)         every link stored with a usable answer
+--   links(platform, run, prompt, url, domain, openlens_domain)      every link stored with a usable answer; domain = the URL's host
 --   domain_map(domain, url_contains, category, note)                the rows of the final OpenLens domain map these links can reach
---   domain_types(domain, category, note)                            the type of every typed_domain that is not itself a domain_map row
+--   domain_types(domain, category, kind, note)                      a host's registrable-domain map row, or OpenLens's own domain type
 -- Definitions are in README.md ("Definitions used").
 
 -- name: setup
@@ -15,22 +15,24 @@ SELECT * FROM answers WHERE usable = 1;
 
 -- One row per distinct link per answer (the same URL twice in one answer counts once; URLs compared lowercased)
 CREATE VIEW cited AS
-SELECT DISTINCT l.platform, l.run, l.prompt, lower(l.url) AS url, l.domain, l.typed_domain
+SELECT DISTINCT l.platform, l.run, l.prompt, lower(l.url) AS url, l.domain, l.openlens_domain
 FROM links l
 JOIN usable a ON a.platform = l.platform AND a.run = l.run AND a.prompt = l.prompt;
 
--- Source type of each link, looked up by typed_domain (the domain OpenLens stored and typed the link under):
--- a URL rule (in domain_map order), then typed_domain itself in domain_map,
--- then domain_types (its registrable domain's map row, or OpenLens's own type), else unclassified
+-- Source type of each link, in this order: a URL rule (in domain_map order; the host or a subdomain of it matches and the
+-- URL contains url_contains, case ignored), then the host itself in domain_map, then the host's registrable domain in
+-- domain_map (domain_types kind "registrable domain's map row"), then OpenLens's own type of the domain OpenLens stored
+-- for the link (domain_types kind "OpenLens domain type", matched on openlens_domain), else unclassified
 CREATE VIEW classified AS
 SELECT c.*,
   COALESCE(
     (SELECT m.category FROM domain_map m
-      WHERE m.url_contains != '' AND (c.typed_domain = m.domain OR c.typed_domain LIKE '%.' || m.domain)
+      WHERE m.url_contains != '' AND (c.domain = m.domain OR c.domain LIKE '%.' || m.domain)
         AND instr(c.url, lower(m.url_contains)) > 0
       ORDER BY m.rowid LIMIT 1),
-    (SELECT m.category FROM domain_map m WHERE m.url_contains = '' AND m.domain = c.typed_domain),
-    (SELECT t.category FROM domain_types t WHERE t.domain = c.typed_domain),
+    (SELECT m.category FROM domain_map m WHERE m.url_contains = '' AND m.domain = c.domain),
+    (SELECT t.category FROM domain_types t WHERE t.kind = 'registrable domain''s map row' AND t.domain = c.domain),
+    (SELECT t.category FROM domain_types t WHERE t.kind = 'OpenLens domain type' AND t.domain = c.openlens_domain),
     'unclassified') AS category
 FROM cited c;
 
