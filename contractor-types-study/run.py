@@ -136,8 +136,14 @@ def kappa(pl, o):
         n = len(xs); po = sum(x == y for x, y in xs) / n
         pa, pb = sum(x for x, _ in xs) / n, sum(y for _, y in xs) / n
         pe = pa * pb + (1 - pa) * (1 - pb)
-        out.append((po - pe) / (1 - pe) if pe < 1 else 1.0)
+        out.append((po - pe) / (1 - pe) if pe < 1 else None)  # None: 100% (or 0%) in both runs, kappa not computable
     return out
+
+
+def kappa_text(ks):
+    if all(k is None for k in ks):
+        return "not computable: 100% in every run (fully consistent)"
+    return f"{sum(ks) / 3:.2f} ({' / '.join(f'{x:.2f}' for x in ks)})"
 
 
 results = []
@@ -150,7 +156,8 @@ def check(label, got, want):
 
 
 pc = lambda x: f"{100 * x:.1f}"
-print("\n== Figures the guides may print, recomputed (version i: unread run C answers kept, as in the data files)")
+print("\n== Figures that pass the guide test, recomputed (version i: unread run C answers kept, as in the data files).\n"
+      "   The three that use ChatGPT wait for its run C verdict (see README, What the data can't show).")
 g, lo, hi, d, p, both, oa, ob, nei = paired("Perplexity", "ChatGPT", RUNS)
 check("Perplexity vs ChatGPT, same prompts, directory gap (points, 95% interval)", f"{100 * g:+.1f} ({100 * lo:+.1f} to {100 * hi:+.1f})", "+53.6 (+48.3 to +59.0)")
 check("  design effect", f"{d:.2f}", "3.07")
@@ -167,13 +174,13 @@ for a, b, want, wruns in (("Perplexity", "Gemini", "+26.7 (+22.2 to +31.2)", "+3
     check(f"{a} vs {b}, same prompts, directory gap (points, 95% interval)", f"{100 * g:+.1f} ({100 * lo:+.1f} to {100 * hi:+.1f})", want)
     check(f"  below 5% after Benjamini-Hochberg across the study's 21 comparisons (21 x p < 0.05)", 21 * p < 0.05, True)
     check(f"  run gaps A / B / C (same direction in every run)", " / ".join(f"{100 * paired(a, b, [r])[0]:+.1f}" for r in RUNS), wruns)
-for pl, o, lab, want, wk in (("Perplexity", "l", "answers with at least one link", "1172 of 1172 = 100.0% (99.7% to 100.0%)", "1.00 (1.00 / 1.00 / 1.00)"),
+for pl, o, lab, want, wk in (("Perplexity", "l", "answers with at least one link", "1172 of 1172 = 100.0% (99.7% to 100.0%)", "not computable: 100% in every run (fully consistent)"),
                              ("ChatGPT", "b", "answers linking a business or brand site", "423 of 1199 = 35.3% (30.5% to 40.4%)", "0.42 (0.36 / 0.48 / 0.43)"),
                              ("Perplexity", "b", "answers linking a business or brand site", "1068 of 1172 = 91.1% (87.2% to 93.9%)", "0.41 (0.33 / 0.52 / 0.39)")):
     k, n, s, lo, hi, d = share(pl, o)
     check(f"{pl}: {lab}", f"{k} of {n} = {pc(s)}% ({pc(lo)}% to {pc(hi)}%)", want)
     ks = kappa(pl, o)
-    check(f"  run-to-run agreement on this outcome, mean kappa (A-B / A-C / B-C)", f"{sum(ks) / 3:.2f} ({' / '.join(f'{x:.2f}' for x in ks)})", wk)
+    check(f"  run-to-run agreement on this outcome, mean kappa (A-B / A-C / B-C)", kappa_text(ks), wk)
 for pl, want in (("ChatGPT", "0.31"), ("Perplexity", "0.30"), ("Gemini", "0.10")):
     check(f"{pl}: mean kappa on the directory outcome (under 0.40, so its gaps carry the method note)", f"{sum(kappa(pl, 'd')) / 3:.2f}", want)
 print(f"\n{sum(results)} of {len(results)} figures match.")
