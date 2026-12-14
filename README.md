@@ -12,6 +12,7 @@ Each study has its own folder with `README.md` (the question, the method, the de
 | Which sources AI assistants cite when asked for a restaurant (50 prompts, 4 assistants, December 2026) | [`restaurants-study`](restaurants-study/) |
 | Which sources AI assistants cite when asked for a remodeling contractor (50 prompts, 4 assistants, December 2026) | [`remodeling-contractors-study`](remodeling-contractors-study/) |
 | Which sources AI assistants cite when asked for an HVAC company or plumber (50 prompts, 4 assistants, December 2026) | [`hvac-plumbing-study`](hvac-plumbing-study/) |
+| Which sources AI assistants link when asked for a vet, by type of vet care (240 prompts, 4 assistants, 3 runs, December 2026) | [`veterinary-service-types-study`](veterinary-service-types-study/) |
 
 ## What may never be in this repo
 
