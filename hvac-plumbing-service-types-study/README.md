@@ -7,9 +7,9 @@ platforms: ChatGPT, Google AI, Perplexity (API), Gemini (US, English)
 columns:
   prompts.csv: [category, service, city, phrasing, prompt]
   answers.csv: [platform, collected_via, run, date, category, prompt, outcome, usable]
-  links.csv: [platform, run, prompt, url, domain]
+  links.csv: [platform, run, prompt, url, domain, openlens_domain]
   domain-map.csv: [domain, url_contains, category, note]
-  domain-types.csv: [domain, category, note]
+  domain-types.csv: [domain, category, kind, note]
 ---
 
 # Study: which sources AI assistants link when asked for an HVAC company or plumber, by type of job
@@ -30,9 +30,9 @@ columns:
 |---|---|---|
 | `prompts.csv` | prompt we wrote (192) | `category` (HVAC repair, HVAC installation, Plumbing repair, Plumbing installation), `service` (the job), `city`, `phrasing` (`best` or `with good reviews`), `prompt` |
 | `answers.csv` | prompt, assistant and run (2,304) | `platform`, `collected_via` (consumer website, Perplexity API, or consumer website (same-day retry)), `run` (A, B or C), `date` (day only), `category`, `prompt`, `outcome`, `usable` (1 = counted in the figures) |
-| `links.csv` | link stored with a usable answer (10,785) | `platform`, `run`, `prompt`, `url` (as cited), `domain` (the domain OpenLens stored and typed the link under; the source type is looked up by this column. It equals the URL's host, lowercased and without a leading `www.` or `m.`, in 10,661 rows; in the other 124 it is a parent domain, such as `birdeye.com` for `reviews.birdeye.com` or `angi.com` for `request.angi.com`. Two links carry the domain exactly as stored, with stray spaces) |
+| `links.csv` | link stored with a usable answer (10,785) | `platform`, `run`, `prompt`, `url` (as cited), `domain` (the URL's host, lowercased, without a leading `www.` or `m.`; the source type is looked up by this column), `openlens_domain` (the domain OpenLens stored for the link, used only to look up OpenLens's own domain type; it differs from `domain` in 125 rows, mostly a parent domain such as `birdeye.com` for `reviews.birdeye.com`, and in two rows it carries stray spaces as stored) |
 | `domain-map.csv` | row of the final OpenLens domain map that these links can reach (171) | `domain`, `url_contains` (a URL rule when filled), `category`, `note` |
-| `domain-types.csv` | `domain` in `links.csv` that is not itself a `domain-map.csv` row (1,198) | `domain`, `category` (from its registrable domain's map row, or OpenLens's own type for the domain), `note` (which of the two) |
+| `domain-types.csv` | type used when no row of `domain-map.csv` matches the host (1,201) | `domain`, `category`, `kind` (`registrable domain's map row`: a host whose registrable domain is a map row, matched on `links.domain`; `OpenLens domain type`: OpenLens's own type of a stored domain, matched on `links.openlens_domain`), `note` |
 | `queries.sql` | | the counting queries (SQLite) |
 | `run.py` | | loads the files, runs the queries, re-computes and checks the figures |
 
@@ -44,7 +44,7 @@ In 3 links, an identifier in the URL (a UUID or long hexadecimal string) is repl
 
 - **Usable answer.** One answer per prompt, assistant and run: parsed, on Google AI with an AI Overview shown, and naming a fitting business or directory. For 56 Google AI prompts in runs A and B with no usable answer in the run, a same-day Google AI retry supplied it (`collected_via` says so).
 - **Link.** One distinct URL in one usable answer (URLs compared lowercased). Links to image and asset hosts (`not_a_source`) are not links.
-- **Source type of a link.** Decided in this order: a URL rule in `domain-map.csv` (for example Google Maps links count as directories, other Google links count as other, and `birdeye.com` blog pages count as a business site), then the link's `domain` in `domain-map.csv`, then `domain-types.csv`, else unclassified. A type belongs to a domain, not to a page.
+- **Source type of a link.** Decided in this order: a URL rule in `domain-map.csv` (for example Google Maps links count as directories, other Google links count as other, and `birdeye.com` blog pages count as a business site), then the host itself in `domain-map.csv` (so a subdomain row such as `reviews.birdeye.com` or `local.yahoo.com` applies), then the host's registrable domain in `domain-map.csv`, then OpenLens's own type of the domain it stored for the link, else unclassified. Each step reads the link's own host (`domain`); URL rules ignore case. A type belongs to a site, not to a page.
 - **Answer linking a directory.** A usable answer with at least one link of type `directory_or_listing`. Ranked "best of" lists (`ranked_list`) and review sites (`review_site`) are not directories. **Answer linking a business website**: at least one `brand_or_business` link. **Answer with a link**: at least one link.
 - **Share.** Answers with the outcome ÷ usable answers, three runs pooled. A category share averages the four assistants' shares, so each assistant weighs the same.
 - **Same prompts, two assistants (paired).** Only prompt-runs with a usable answer on both assistants; the gap is (only the first links one − only the second links one) ÷ pairs.
