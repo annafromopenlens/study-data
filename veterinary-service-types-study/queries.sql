@@ -4,17 +4,19 @@
 --   prompts(category, service, city, phrasing, prompt)            the 240 prompts we wrote
 --   answers(platform, collected_via, run, date, category, prompt, outcome, usable)
 --                                                                  one row per prompt, assistant and run (2,880)
---   links(platform, run, prompt, url, domain)                       every link stored with a usable answer
+--   links(platform, run, prompt, url, domain, openlens_domain)      every link stored with a usable answer; domain = the URL's host
 --   domain_map(domain, url_contains, category, note)                the rows of the final OpenLens domain map these links can reach
---   domain_types(domain, category, note)                            the type of every link domain that is not itself a domain_map row
+--   domain_types(domain, category, kind, note)                      a host's registrable-domain map row, or OpenLens's own domain type
 -- Definitions are in README.md ("Definitions used").
 
 -- name: setup
 CREATE VIEW usable AS
 SELECT * FROM answers WHERE usable = 1;
 
--- Source type of each link: a URL rule (in domain_map order), then the domain itself in domain_map,
--- then domain_types (its registrable domain's map row, or OpenLens's own type), else unclassified
+-- Source type of each link, in this order: a URL rule (in domain_map order; the host or a subdomain of it matches and the
+-- URL contains url_contains, case ignored), then the host itself in domain_map, then the host's registrable domain in
+-- domain_map (domain_types kind "registrable domain's map row"), then OpenLens's own type of the domain OpenLens stored
+-- for the link (domain_types kind "OpenLens domain type", matched on openlens_domain), else unclassified
 CREATE VIEW classified AS
 SELECT l.platform, l.run, l.prompt, l.url, l.domain,
   COALESCE(
@@ -23,7 +25,8 @@ SELECT l.platform, l.run, l.prompt, l.url, l.domain,
         AND instr(lower(l.url), lower(m.url_contains)) > 0
       ORDER BY m.rowid LIMIT 1),
     (SELECT m.category FROM domain_map m WHERE m.url_contains = '' AND m.domain = l.domain),
-    (SELECT t.category FROM domain_types t WHERE t.domain = l.domain),
+    (SELECT t.category FROM domain_types t WHERE t.kind = 'registrable domain''s map row' AND t.domain = l.domain),
+    (SELECT t.category FROM domain_types t WHERE t.kind = 'OpenLens domain type' AND t.domain = l.openlens_domain),
     'unclassified') AS category
 FROM links l
 JOIN usable a ON a.platform = l.platform AND a.run = l.run AND a.prompt = l.prompt;

@@ -7,9 +7,9 @@ platforms: ChatGPT, Perplexity (Agent API), Google AI, Gemini (US, English)
 columns:
   prompts.csv: [category, service, city, phrasing, prompt]
   answers.csv: [platform, collected_via, run, date, category, prompt, outcome, usable]
-  links.csv: [platform, run, prompt, url, domain]
+  links.csv: [platform, run, prompt, url, domain, openlens_domain]
   domain-map.csv: [domain, url_contains, category, note]
-  domain-types.csv: [domain, category, note]
+  domain-types.csv: [domain, category, kind, note]
 ---
 
 # Study: which sources AI assistants link when asked for a vet
@@ -30,9 +30,9 @@ The study plan (questions, sample size, decision rule) was written and approved 
 |---|---|---|
 | `prompts.csv` | prompt we wrote (240) | `category` (care category), `service`, `city`, `phrasing` ("best" or "with good reviews"), `prompt` |
 | `answers.csv` | prompt, assistant and run (2,880) | `platform`, `collected_via` (how OpenLens collected it), `run` (A, B or C), `date` (day of the run), `category`, `prompt`, `outcome` (see below), `usable` (1 = counts as an answer in version (i)) |
-| `links.csv` | link stored with a usable answer (15,726) | `platform`, `run`, `prompt`, `url` (as cited), `domain` (the link's host, lowercased, without a leading `www.` or `m.`) |
+| `links.csv` | link stored with a usable answer (15,726) | `platform`, `run`, `prompt`, `url` (as cited), `domain` (the URL's host, lowercased, without a leading `www.` or `m.`), `openlens_domain` (the domain OpenLens stored for the link, often the registrable domain; used only to look up OpenLens's own domain type) |
 | `domain-map.csv` | row of the final OpenLens domain map (14 December 2026) that a link in this study can reach (219) | `domain`, `url_contains` (a URL rule when filled), `category`, `note` |
-| `domain-types.csv` | link domain that is not itself a row of `domain-map.csv` (1,105) | `domain`, `category`, `note` (whether the type comes from the map row of its registrable domain or from OpenLens's own domain type) |
+| `domain-types.csv` | type used when no row of `domain-map.csv` matches the host (1,087) | `domain`, `category`, `kind` (`registrable domain's map row`: a host whose registrable domain is a map row, matched on `links.domain`; `OpenLens domain type`: OpenLens's own type of a stored domain, matched on `links.openlens_domain`), `note` |
 
 `outcome` values: `answer` (a usable answer), `answer_not_read_for_intent` (usable in version (i), left out in version (ii); see Limits), `off_intent` (the only answers were read and did not name a vet, clinic or vet directory), `no_ai_overview` (Google showed no AI Overview; counts against Google AI), `no_answer` (no usable answer was stored).
 
@@ -42,7 +42,7 @@ In 100 links, an identifier in the URL (a long hexadecimal or UUID string) is re
 
 - **Usable answer.** An answer that was parsed and names a vet, clinic or vet directory, in its text or its links. On Google AI, a prompt with no AI Overview has no usable answer. When an assistant fell under 90% usable answers in a run, its prompts were re-run the same day; a re-run only fills prompts with no usable answer, and the original answer always counts.
 - **Link.** One distinct URL stored with a usable answer. Links typed `not_a_source` (image and asset hosts) are left out.
-- **Source type.** Decided in this order: a URL rule in `domain-map.csv` (the domain matches and the URL contains `url_contains`), then the link's domain in `domain-map.csv`, then `domain-types.csv`, else `unclassified`. A type belongs to a site, not a page.
+- **Source type.** Decided from the link's own host, in this order: a URL rule in `domain-map.csv` (the host is the rule's domain or a subdomain of it, and the URL contains `url_contains`; case is ignored), then the host itself in `domain-map.csv` (so a subdomain row such as `reviews.birdeye.com` or `local.yahoo.com` applies), then the host's registrable domain in `domain-map.csv`, then OpenLens's own type of the domain it stored for the link, else `unclassified`. A type belongs to a site, not a page.
 - **Answer linking a directory.** A usable answer with at least one link typed `directory_or_listing`. This is the study's main outcome. **Answer linking a business or brand site**: at least one link typed `brand_or_business` (a clinic's own site, a chain or a brand). **Answer with a link**: at least one counted link.
 - **Share for one assistant.** Answers with the outcome ÷ that assistant's usable answers, three runs pooled.
 - **Share for a care category or wording.** The average of the four assistants' shares, each over its own usable answers, so each assistant weighs the same.
@@ -67,11 +67,11 @@ The 2,851 usable answers come from 240 prompts repeated over 4 assistants and 3 
 
 ## What the data can't show
 
-- **Domain labels were added after the runs.** On 14 December 2026, after collection, sites found in the vertical studies' answers were added to the shared domain map, each labelled by two independent labellers. This folder uses that final map. With the map as it stood when the answers were collected, some figures differ: the gaps between species-specific care and emergency or everyday care were 2.4 and 3.3 points and not significant, against 19.3 and 13.5 points with the final map. The Perplexity vs ChatGPT gap (50.5 points) and the wording gap (6.6 points) hold both ways.
+- **Domain labels were added after the runs.** On 14 December 2026, after collection, sites found in the vertical studies' answers were added to the shared domain map, each labelled by two independent labellers. This folder uses that final map. With the map as it stood when the answers were collected, some figures differ: the gaps between species-specific care and emergency or everyday care were 2.4 and 3.3 points and not significant, against 19.1 and 13.3 points with the final map. The Perplexity vs ChatGPT gap (50.5 points) and the wording gap (6.6 points) hold both ways.
 - **Unread answers.** 84 run C answers with no link to a vet, clinic or vet directory were not read for intent (Google AI 73, Gemini 8, ChatGPT 3), and neither were 22 run B Gemini answers. They count as usable in version (i).
 - **Perplexity was collected through its Agent API**, not the Perplexity website, in all three runs (`collected_via`). Wording and links can differ from what the website shows.
 - **Google AI.** Whether Google AI meets the 90% rule in run C depends on the unread answers (158 to 231 usable of 240). 83 of its answers carry `google.com/goto` redirect links whose destination is not stored, so its directory share may be low. Guide figures that hold only with Google AI counted are not used.
-- **Answers vary between runs.** Run-to-run kappa on the directory outcome is 0.07 to 0.31, so the exact size of a gap is less certain than its direction.
+- **Answers vary between runs.** Run-to-run kappa on the directory outcome is 0.07 to 0.32, so the exact size of a gap is less certain than its direction.
 - Answers to prompts we wrote, in 10 US cities, in English, over two days. It doesn't show how many people ask AI assistants for vets, why an assistant links a site, or what pet owners do with the answers.
 - Links were extracted by OpenLens's collector and parser. Some may be missing or added.
-- Sites are classified by domain. A directory domain counts as a directory whatever page was linked.
+- Sites are classified by host. A directory site counts as a directory whatever page was linked.
