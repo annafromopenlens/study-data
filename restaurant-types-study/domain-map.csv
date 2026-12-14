@@ -1,0 +1,142 @@
+domain,url_contains,category,note
+google.com,/maps,directory_or_listing,Google Maps listings; other google.com links fall to other
+gstatic.com,,not_a_source,Image and asset host; left out of every count
+nytimes.com,/wirecutter,review_site,Wirecutter product reviews
+yelp.com,,directory_or_listing,
+tripadvisor.com,,directory_or_listing,
+opentable.com,,directory_or_listing,Restaurant booking directory
+resy.com,,directory_or_listing,Restaurant booking directory
+yellowpages.com,,directory_or_listing,
+mapquest.com,,directory_or_listing,
+happycow.net,,directory_or_listing,
+findmeglutenfree.com,,directory_or_listing,
+veganeatsmap.com,,directory_or_listing,
+bestinhood.com,,ranked_list,
+threebestrated.com,,ranked_list,
+philadelphiapicks.com,,ranked_list,
+mybestseattle.com,,ranked_list,
+reviews.birdeye.com,,review_site,Business reviews pages
+expedia.com,,retailer_or_booking,
+hotels.com,,retailer_or_booking,
+cozymeal.com,,retailer_or_booking,
+reddit.com,,community,
+facebook.com,,community,
+instagram.com,,community,
+linkedin.com,,community,
+youtube.com,,community,Video platform
+tiktok.com,,community,
+medium.com,,community,
+nytimes.com,,news_media,Wirecutter is a review_site rule above
+yahoo.com,,news_media,
+timeout.com,,news_media,
+eater.com,,news_media,
+theinfatuation.com,,news_media,
+phillymag.com,,news_media,
+atlantamagazine.com,,news_media,
+statesman.com,,news_media,
+cntraveler.com,,news_media,
+wikipedia.org,,reference,
+medlineplus.gov,,reference,
+birdeye.com,/blog,brand_or_business,Software company blog; relabelled 2026-12-14 in review (host row below)
+birdeye.com,,review_site,"relabelled 2026-12-14 in review: cited pages are businesses' review profiles, as on reviews.birdeye.com (was brand_or_business)"
+theknot.com,/marketplace/,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+apple.com,maps.apple.com,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+seattlemet.com,/dentists/,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+patch.com,/business/listing,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+5280.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+allergyeats.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+apple.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+atlantaeats.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+atly.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+austinfoodadventures.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+austintexas.org,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+avocolab.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+bestphl.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+bismi.app,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+blackdoctor.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+buffetcheck.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+business.google.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+choosemy.food,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+chowhound.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+dimhour.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+diningout.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+doordash.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+emeraldpalate.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+foursquare.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+gayot.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+gfbros.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+glufind.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+google.com,,other,added 2026-12-14 after the runs (vertical studies; two labellers)
+grubhub.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+guide.michelin.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+habeshastudio.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+halalfoodnearme.online,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+halallookup.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+halaltrip.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+hauteliving.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+houston.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+houstonchronicle.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+houstonpress.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+inquirer.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+jellyfork.app,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+latimes.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+loc8nearme.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+local.yahoo.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+maps.apple.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+movoto.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+muslimbuilt.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+nogluten.app,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+nutfreenewyork.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+opentable.ae,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+opentable.ca,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+opentable.co.th,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+opentable.co.uk,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+opentable.hk,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+opentable.ie,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+partyslate.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+patch.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+phoenixnewtimes.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+postcard.inc,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+postmates.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+pricelisto.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+restaurantguru.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+restaurantji.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+restaurantsforkings.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+safeplate.company,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+sansglu.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+scouthealthapp.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+scrapetable.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+seattlemag.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+seattlemet.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+seattletimes.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+spinach.guide,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+spokin.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+spotprivate.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+superpages.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+tagvenue.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+tastingtable.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+theknot.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+toplistla.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+toprestaurants.pricelisto.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+trip.com,,retailer_or_booking,added 2026-12-14 after the runs (vertical studies; two labellers)
+tripadvisor.ca,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+tripadvisor.co.nz,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+tripadvisor.co.uk,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+tripadvisor.com.au,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+tripadvisor.com.sg,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+tripadvisor.ie,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+tripadvisor.in,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+tripexpert.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+truefoodkitchen.com,,brand_or_business,added 2026-12-14 after the runs (vertical studies; two labellers)
+ubereats.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+visitdenver.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+visithoustontexas.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+visitphilly.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+visitphoenix.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+vota.org,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+wanderlog.com,,ranked_list,added 2026-12-14 after the runs (vertical studies; two labellers)
+westword.com,,news_media,added 2026-12-14 after the runs (vertical studies; two labellers)
+wetrato.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+wheree.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+yably.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
+yupup.com,,directory_or_listing,added 2026-12-14 after the runs (vertical studies; two labellers)
