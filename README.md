@@ -18,6 +18,7 @@ Each study has its own folder with `README.md` (the question, the method, the de
 | How often AI answers link a directory when asked for a remodeling contractor, by type of project and by assistant (400 prompts, 4 assistants, 3 runs, December 2026) | [`contractor-types-study`](contractor-types-study/) |
 | Which sources AI assistants link when asked for a financial advisor, CPA or tax professional, by type of advice (400 prompts, 4 assistants, 3 runs, December 2026) | [`financial-advisor-types-study`](financial-advisor-types-study/) |
 | How often AI answers link a directory or a business site when asked for a dentist, by type of dental need and by assistant (336 prompts, 4 assistants, 3 runs, December 2026) | [`dental-service-types-study`](dental-service-types-study/) |
+| Which sources AI assistants link when asked for an HVAC company or plumber, by type of job (192 prompts, 4 assistants, 3 runs, December 2026) | [`hvac-plumbing-service-types-study`](hvac-plumbing-service-types-study/) |
 
 ## What may never be in this repo
 
