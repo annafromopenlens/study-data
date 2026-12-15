@@ -1,8 +1,8 @@
 # Evidence for the two medical guides
 
-Every OpenLens study figure in "ChatGPT Visibility Audit for Medical Practices: 5 Checks to Run in 2027" and "Which Sites AI Answers Link When Patients Ask for Specialists". Claims are copied from the guides. Each figure is printed by `python3 run.py` in this folder; the line it prints is named in the last column. Outside sources are checked in each guide's evidence document, not here.
+Every OpenLens study figure in "ChatGPT Visibility Audit for Medical Practices: 5 Checks to Run in 2027" and "Which Sites Do AI Assistants Link to When Asked for Medical Specialists?". Claims are copied from the guides. Each figure is printed by `python3 run.py` in this folder; the line it prints is named in the last column. Outside sources are checked in each guide's evidence document, not here.
 
-Checked December 15, 2026: `run.py` prints 109 of 109 MATCH.
+Checked December 15, 2026: `run.py` prints 109 of 109 MATCH. This is a reproducibility kit: it reruns each figure from the recorded outcome of every answer, but the citations behind those outcomes are not public, so they can't be independently verified from this folder.
 
 ## Medical practice audit guide
 

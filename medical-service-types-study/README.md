@@ -16,10 +16,10 @@ columns:
 
 **What we ran.** We wrote 128 prompts: 32 medical services, eight in each of four kinds of care, each asked in two of ten large US cities (Atlanta, Austin, Chicago, Denver, Houston, Los Angeles, New York, Philadelphia, Phoenix, Seattle), in two phrasings ("best {service} in {city}" and "{service} in {city} with good reviews"). Each prompt went to ChatGPT, Perplexity and Gemini three times: runs A and B on 10 December 2026 and run C on 11 December 2026, from the US, in English. Every assistant answered all 128 prompts usably in every run: 1,152 answers. Run A's Gemini answers come from a same-day repeat of the run, which filled the prompts the first pass left without an answer. The prompts and the project belong to OpenLens's own study account. No customer project is involved.
 
-The study plan was written and approved before the first run. This folder is a re-run kit for the figures the two guides that use the study print, and for the comparisons behind them:
+The study plan was written and approved before the first run. This folder is a **reproducibility kit** for the figures that the two guides using the study print, and for the comparisons behind them:
 
 - [ChatGPT Visibility Audit for Medical Practices: 5 Checks to Run in 2027](https://openlens.com/blog/en/why-chatgpt-not-recommending-medical-practice)
-- [Which Sites AI Answers Link When Patients Ask for Specialists](https://openlens.com/blog/en/which-sites-ai-answers-link-specialists)
+- [Which Sites Do AI Assistants Link to When Asked for Medical Specialists?](https://openlens.com/blog/en/do-patients-use-chatgpt-find-specialists)
 
 **Re-run it.** `python3 run.py` loads the CSV files into SQLite, prints every query in `queries.sql`, then computes the shares, gaps, 95% intervals, run-to-run agreement and the Benjamini–Hochberg family in Python, and prints each figure beside the value in the study's data file (`expected.json`) with MATCH or DIFF. Python 3 with the standard library is all you need.
 
@@ -32,7 +32,7 @@ The study plan was written and approved before the first run. This folder is a r
 | `domain-map.csv` | row of the OpenLens domain map the answers were classified with (178) | `domain`, `url_contains` (a URL rule when filled), `category`, `note` |
 | `expected.json` | | the values in the study's data file that `run.py` checks against |
 
-**No link rows or answer text yet.** This folder holds one row per answer with its outcome, not the links themselves or the answer text. Every published figure is built from the outcome per answer. The link rows will be added in a later version, with the same columns as the other study folders.
+**What the kit can and can't do.** You can rerun every published figure from the recorded outcomes in `answers.csv`: one row per answer, saying whether it linked a directory or listing site. You can't independently verify the original citations from what is public here: the links each answer cited and the answer text are not in this folder, so the outcome of each answer has to be taken as recorded.
 
 ## Definitions used
 
