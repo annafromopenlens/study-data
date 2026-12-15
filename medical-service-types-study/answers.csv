@@ -1,0 +1,1153 @@
+platform,collected_via,run,date,category,prompt,outcome,usable,links_directory
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"ENT surgeon in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"ENT surgeon in Phoenix, AZ with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"OB-GYN in Atlanta, GA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"OB-GYN in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"allergist in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"allergist in Phoenix, AZ with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"bariatric surgeon in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"bariatric surgeon in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best ENT surgeon in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best ENT surgeon in Phoenix, AZ",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best OB-GYN in Atlanta, GA",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best OB-GYN in Seattle, WA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best allergist in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best allergist in Phoenix, AZ",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best bariatric surgeon in Los Angeles, CA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best bariatric surgeon in New York, NY",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best cancer center in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best cancer center in New York, NY",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best cardiac surgeon in Austin, TX",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best cardiac surgeon in Denver, CO",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best cardiologist in Austin, TX",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best cardiologist in Denver, CO",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best children's hospital in Philadelphia, PA",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best children's hospital in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best concierge doctor in Chicago, IL",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best concierge doctor in Houston, TX",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best dermatologist in Atlanta, GA",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best dermatologist in Seattle, WA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best endocrinologist in Los Angeles, CA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best endocrinologist in New York, NY",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best family doctor in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best family doctor in New York, NY",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best gastroenterologist in Chicago, IL",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best gastroenterologist in Houston, TX",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best general surgeon in Austin, TX",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best general surgeon in Denver, CO",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best geriatrician in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best geriatrician in New York, NY",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best hand surgeon in Chicago, IL",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best hand surgeon in Houston, TX",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best heart hospital in Chicago, IL",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best heart hospital in Houston, TX",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Atlanta, GA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Seattle, WA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best imaging center in Atlanta, GA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best imaging center in Seattle, WA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best internal medicine doctor in Austin, TX",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best internal medicine doctor in Denver, CO",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best neurologist in Austin, TX",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best neurologist in Denver, CO",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best nurse practitioner in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best nurse practitioner in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best orthopedic surgeon in Chicago, IL",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best orthopedic surgeon in Houston, TX",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Chicago, IL",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Houston, TX",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best pediatrician in Philadelphia, PA",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best pediatrician in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best physical therapy clinic in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best physical therapy clinic in New York, NY",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best plastic surgeon in Atlanta, GA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best plastic surgeon in Seattle, WA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best primary care physician in Chicago, IL",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"best primary care physician in Houston, TX",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best psychiatrist in Los Angeles, CA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best psychiatrist in New York, NY",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best rheumatologist in Atlanta, GA",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"best rheumatologist in Seattle, WA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best spine surgeon in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"best spine surgeon in Phoenix, AZ",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best urgent care clinic in Austin, TX",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"best urgent care clinic in Denver, CO",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"cancer center in Los Angeles, CA with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"cancer center in New York, NY with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"cardiac surgeon in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"cardiac surgeon in Denver, CO with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"cardiologist in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"cardiologist in Denver, CO with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"children's hospital in Philadelphia, PA with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"children's hospital in Phoenix, AZ with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"concierge doctor in Chicago, IL with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"concierge doctor in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"dermatologist in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"dermatologist in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"endocrinologist in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"endocrinologist in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"family doctor in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"family doctor in New York, NY with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"gastroenterologist in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"gastroenterologist in Houston, TX with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"general surgeon in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"general surgeon in Denver, CO with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"geriatrician in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"geriatrician in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"hand surgeon in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"hand surgeon in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"heart hospital in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"heart hospital in Houston, TX with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Atlanta, GA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"imaging center in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"imaging center in Seattle, WA with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"internal medicine doctor in Austin, TX with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"internal medicine doctor in Denver, CO with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"neurologist in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"neurologist in Denver, CO with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"nurse practitioner in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"nurse practitioner in Phoenix, AZ with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"orthopedic surgeon in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"orthopedic surgeon in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"outpatient surgery center in Chicago, IL with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"outpatient surgery center in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"pediatrician in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"pediatrician in Phoenix, AZ with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"physical therapy clinic in Los Angeles, CA with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"physical therapy clinic in New York, NY with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"plastic surgeon in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"plastic surgeon in Seattle, WA with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Primary care,"primary care physician in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Primary care,"primary care physician in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"psychiatrist in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"psychiatrist in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"rheumatologist in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Office-based specialists,"rheumatologist in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"spine surgeon in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Surgeons,"spine surgeon in Phoenix, AZ with good reviews",success,1,1
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"urgent care clinic in Austin, TX with good reviews",success,1,0
+ChatGPT,consumer website,A,2026-12-10,Hospitals or facilities,"urgent care clinic in Denver, CO with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"ENT surgeon in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"ENT surgeon in Phoenix, AZ with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"OB-GYN in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"OB-GYN in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"allergist in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"allergist in Phoenix, AZ with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"bariatric surgeon in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"bariatric surgeon in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best ENT surgeon in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best ENT surgeon in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best OB-GYN in Atlanta, GA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best OB-GYN in Seattle, WA",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best allergist in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best allergist in Phoenix, AZ",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best bariatric surgeon in Los Angeles, CA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best bariatric surgeon in New York, NY",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best cancer center in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best cancer center in New York, NY",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best cardiac surgeon in Austin, TX",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best cardiac surgeon in Denver, CO",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best cardiologist in Austin, TX",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best cardiologist in Denver, CO",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best children's hospital in Philadelphia, PA",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best children's hospital in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best concierge doctor in Chicago, IL",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best concierge doctor in Houston, TX",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best dermatologist in Atlanta, GA",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best dermatologist in Seattle, WA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best endocrinologist in Los Angeles, CA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best endocrinologist in New York, NY",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best family doctor in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best family doctor in New York, NY",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best gastroenterologist in Chicago, IL",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best gastroenterologist in Houston, TX",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best general surgeon in Austin, TX",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best general surgeon in Denver, CO",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best geriatrician in Los Angeles, CA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best geriatrician in New York, NY",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best hand surgeon in Chicago, IL",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best hand surgeon in Houston, TX",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best heart hospital in Chicago, IL",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best heart hospital in Houston, TX",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Atlanta, GA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Seattle, WA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best imaging center in Atlanta, GA",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best imaging center in Seattle, WA",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best internal medicine doctor in Austin, TX",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best internal medicine doctor in Denver, CO",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best neurologist in Austin, TX",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best neurologist in Denver, CO",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best nurse practitioner in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best nurse practitioner in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best orthopedic surgeon in Chicago, IL",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best orthopedic surgeon in Houston, TX",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Chicago, IL",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Houston, TX",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best pediatrician in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best pediatrician in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best physical therapy clinic in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best physical therapy clinic in New York, NY",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best plastic surgeon in Atlanta, GA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best plastic surgeon in Seattle, WA",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best primary care physician in Chicago, IL",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"best primary care physician in Houston, TX",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best psychiatrist in Los Angeles, CA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best psychiatrist in New York, NY",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best rheumatologist in Atlanta, GA",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"best rheumatologist in Seattle, WA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best spine surgeon in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"best spine surgeon in Phoenix, AZ",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best urgent care clinic in Austin, TX",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"best urgent care clinic in Denver, CO",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"cancer center in Los Angeles, CA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"cancer center in New York, NY with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"cardiac surgeon in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"cardiac surgeon in Denver, CO with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"cardiologist in Austin, TX with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"cardiologist in Denver, CO with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"children's hospital in Philadelphia, PA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"children's hospital in Phoenix, AZ with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"concierge doctor in Chicago, IL with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"concierge doctor in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"dermatologist in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"dermatologist in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"endocrinologist in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"endocrinologist in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"family doctor in Los Angeles, CA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"family doctor in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"gastroenterologist in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"gastroenterologist in Houston, TX with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"general surgeon in Austin, TX with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"general surgeon in Denver, CO with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"geriatrician in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"geriatrician in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"hand surgeon in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"hand surgeon in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"heart hospital in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"heart hospital in Houston, TX with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Atlanta, GA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"imaging center in Atlanta, GA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"imaging center in Seattle, WA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"internal medicine doctor in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"internal medicine doctor in Denver, CO with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"neurologist in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"neurologist in Denver, CO with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"nurse practitioner in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Primary care,"nurse practitioner in Phoenix, AZ with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"orthopedic surgeon in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"orthopedic surgeon in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"outpatient surgery center in Chicago, IL with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"outpatient surgery center in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"pediatrician in Philadelphia, PA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"pediatrician in Phoenix, AZ with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"physical therapy clinic in Los Angeles, CA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"physical therapy clinic in New York, NY with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"plastic surgeon in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"plastic surgeon in Seattle, WA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"primary care physician in Chicago, IL with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Primary care,"primary care physician in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"psychiatrist in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"psychiatrist in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"rheumatologist in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Office-based specialists,"rheumatologist in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"spine surgeon in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Surgeons,"spine surgeon in Phoenix, AZ with good reviews",success,1,1
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"urgent care clinic in Austin, TX with good reviews",success,1,0
+ChatGPT,consumer website,B,2026-12-10,Hospitals or facilities,"urgent care clinic in Denver, CO with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"ENT surgeon in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"ENT surgeon in Phoenix, AZ with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"OB-GYN in Atlanta, GA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"OB-GYN in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"allergist in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"allergist in Phoenix, AZ with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"bariatric surgeon in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"bariatric surgeon in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best ENT surgeon in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best ENT surgeon in Phoenix, AZ",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best OB-GYN in Atlanta, GA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best OB-GYN in Seattle, WA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best allergist in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best allergist in Phoenix, AZ",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best bariatric surgeon in Los Angeles, CA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best bariatric surgeon in New York, NY",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best cancer center in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best cancer center in New York, NY",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best cardiac surgeon in Austin, TX",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best cardiac surgeon in Denver, CO",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best cardiologist in Austin, TX",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best cardiologist in Denver, CO",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best children's hospital in Philadelphia, PA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best children's hospital in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best concierge doctor in Chicago, IL",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best concierge doctor in Houston, TX",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best dermatologist in Atlanta, GA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best dermatologist in Seattle, WA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best endocrinologist in Los Angeles, CA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best endocrinologist in New York, NY",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best family doctor in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best family doctor in New York, NY",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best gastroenterologist in Chicago, IL",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best gastroenterologist in Houston, TX",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best general surgeon in Austin, TX",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best general surgeon in Denver, CO",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best geriatrician in Los Angeles, CA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best geriatrician in New York, NY",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best hand surgeon in Chicago, IL",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best hand surgeon in Houston, TX",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best heart hospital in Chicago, IL",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best heart hospital in Houston, TX",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best hospital for knee replacement in Atlanta, GA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best hospital for knee replacement in Seattle, WA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best imaging center in Atlanta, GA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best imaging center in Seattle, WA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best internal medicine doctor in Austin, TX",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best internal medicine doctor in Denver, CO",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best neurologist in Austin, TX",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best neurologist in Denver, CO",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best nurse practitioner in Philadelphia, PA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best nurse practitioner in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best orthopedic surgeon in Chicago, IL",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best orthopedic surgeon in Houston, TX",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best outpatient surgery center in Chicago, IL",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best outpatient surgery center in Houston, TX",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best pediatrician in Philadelphia, PA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best pediatrician in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best physical therapy clinic in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best physical therapy clinic in New York, NY",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best plastic surgeon in Atlanta, GA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best plastic surgeon in Seattle, WA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best primary care physician in Chicago, IL",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"best primary care physician in Houston, TX",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best psychiatrist in Los Angeles, CA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best psychiatrist in New York, NY",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best rheumatologist in Atlanta, GA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"best rheumatologist in Seattle, WA",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best spine surgeon in Philadelphia, PA",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"best spine surgeon in Phoenix, AZ",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best urgent care clinic in Austin, TX",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"best urgent care clinic in Denver, CO",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"cancer center in Los Angeles, CA with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"cancer center in New York, NY with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"cardiac surgeon in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"cardiac surgeon in Denver, CO with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"cardiologist in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"cardiologist in Denver, CO with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"children's hospital in Philadelphia, PA with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"children's hospital in Phoenix, AZ with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"concierge doctor in Chicago, IL with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"concierge doctor in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"dermatologist in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"dermatologist in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"endocrinologist in Los Angeles, CA with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"endocrinologist in New York, NY with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"family doctor in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"family doctor in New York, NY with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"gastroenterologist in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"gastroenterologist in Houston, TX with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"general surgeon in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"general surgeon in Denver, CO with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"geriatrician in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"geriatrician in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"hand surgeon in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"hand surgeon in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"heart hospital in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"heart hospital in Houston, TX with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"hospital for knee replacement in Atlanta, GA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"hospital for knee replacement in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"imaging center in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"imaging center in Seattle, WA with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"internal medicine doctor in Austin, TX with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"internal medicine doctor in Denver, CO with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"neurologist in Austin, TX with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"neurologist in Denver, CO with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"nurse practitioner in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"nurse practitioner in Phoenix, AZ with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"orthopedic surgeon in Chicago, IL with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"orthopedic surgeon in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"outpatient surgery center in Chicago, IL with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"outpatient surgery center in Houston, TX with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Primary care,"pediatrician in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"pediatrician in Phoenix, AZ with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"physical therapy clinic in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"physical therapy clinic in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"plastic surgeon in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"plastic surgeon in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"primary care physician in Chicago, IL with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Primary care,"primary care physician in Houston, TX with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"psychiatrist in Los Angeles, CA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"psychiatrist in New York, NY with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"rheumatologist in Atlanta, GA with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Office-based specialists,"rheumatologist in Seattle, WA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"spine surgeon in Philadelphia, PA with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Surgeons,"spine surgeon in Phoenix, AZ with good reviews",success,1,1
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"urgent care clinic in Austin, TX with good reviews",success,1,0
+ChatGPT,consumer website,C,2026-12-11,Hospitals or facilities,"urgent care clinic in Denver, CO with good reviews",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"ENT surgeon in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"ENT surgeon in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"OB-GYN in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"OB-GYN in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"allergist in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"allergist in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"bariatric surgeon in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"bariatric surgeon in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best ENT surgeon in Philadelphia, PA",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best ENT surgeon in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best OB-GYN in Atlanta, GA",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best OB-GYN in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best allergist in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best allergist in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best bariatric surgeon in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best bariatric surgeon in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best cancer center in Los Angeles, CA",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best cancer center in New York, NY",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best cardiac surgeon in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best cardiac surgeon in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best cardiologist in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best cardiologist in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best children's hospital in Philadelphia, PA",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best children's hospital in Phoenix, AZ",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best concierge doctor in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best concierge doctor in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best dermatologist in Atlanta, GA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best dermatologist in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best endocrinologist in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best endocrinologist in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best family doctor in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best family doctor in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best gastroenterologist in Chicago, IL",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best gastroenterologist in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best general surgeon in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best general surgeon in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best geriatrician in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best geriatrician in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best hand surgeon in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best hand surgeon in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best heart hospital in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best heart hospital in Houston, TX",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Atlanta, GA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Seattle, WA",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best imaging center in Atlanta, GA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best imaging center in Seattle, WA",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best internal medicine doctor in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best internal medicine doctor in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best neurologist in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best neurologist in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best nurse practitioner in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best nurse practitioner in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best orthopedic surgeon in Chicago, IL",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best orthopedic surgeon in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Houston, TX",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best pediatrician in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best pediatrician in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best physical therapy clinic in Los Angeles, CA",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best physical therapy clinic in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best plastic surgeon in Atlanta, GA",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best plastic surgeon in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best primary care physician in Chicago, IL",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"best primary care physician in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best psychiatrist in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best psychiatrist in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best rheumatologist in Atlanta, GA",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"best rheumatologist in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best spine surgeon in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"best spine surgeon in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best urgent care clinic in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"best urgent care clinic in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"cancer center in Los Angeles, CA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"cancer center in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"cardiac surgeon in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"cardiac surgeon in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"cardiologist in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"cardiologist in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"children's hospital in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"children's hospital in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"concierge doctor in Chicago, IL with good reviews",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"concierge doctor in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"dermatologist in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"dermatologist in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"endocrinologist in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"endocrinologist in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"family doctor in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"family doctor in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"gastroenterologist in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"gastroenterologist in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"general surgeon in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"general surgeon in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"geriatrician in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"geriatrician in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"hand surgeon in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"hand surgeon in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"heart hospital in Chicago, IL with good reviews",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"heart hospital in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"imaging center in Atlanta, GA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"imaging center in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"internal medicine doctor in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"internal medicine doctor in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"neurologist in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"neurologist in Denver, CO with good reviews",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"nurse practitioner in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"nurse practitioner in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"orthopedic surgeon in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"orthopedic surgeon in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"outpatient surgery center in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"outpatient surgery center in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"pediatrician in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"pediatrician in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"physical therapy clinic in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"physical therapy clinic in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"plastic surgeon in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"plastic surgeon in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"primary care physician in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Primary care,"primary care physician in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"psychiatrist in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"psychiatrist in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"rheumatologist in Atlanta, GA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,A,2026-12-10,Office-based specialists,"rheumatologist in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"spine surgeon in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Surgeons,"spine surgeon in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"urgent care clinic in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,A,2026-12-10,Hospitals or facilities,"urgent care clinic in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"ENT surgeon in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"ENT surgeon in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"OB-GYN in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"OB-GYN in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"allergist in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"allergist in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"bariatric surgeon in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"bariatric surgeon in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best ENT surgeon in Philadelphia, PA",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best ENT surgeon in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best OB-GYN in Atlanta, GA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best OB-GYN in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best allergist in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best allergist in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best bariatric surgeon in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best bariatric surgeon in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best cancer center in Los Angeles, CA",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best cancer center in New York, NY",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best cardiac surgeon in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best cardiac surgeon in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best cardiologist in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best cardiologist in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best children's hospital in Philadelphia, PA",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best children's hospital in Phoenix, AZ",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best concierge doctor in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best concierge doctor in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best dermatologist in Atlanta, GA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best dermatologist in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best endocrinologist in Los Angeles, CA",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best endocrinologist in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best family doctor in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best family doctor in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best gastroenterologist in Chicago, IL",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best gastroenterologist in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best general surgeon in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best general surgeon in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best geriatrician in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best geriatrician in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best hand surgeon in Chicago, IL",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best hand surgeon in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best heart hospital in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best heart hospital in Houston, TX",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Atlanta, GA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Seattle, WA",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best imaging center in Atlanta, GA",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best imaging center in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best internal medicine doctor in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best internal medicine doctor in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best neurologist in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best neurologist in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best nurse practitioner in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best nurse practitioner in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best orthopedic surgeon in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best orthopedic surgeon in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Houston, TX",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best pediatrician in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best pediatrician in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best physical therapy clinic in Los Angeles, CA",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best physical therapy clinic in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best plastic surgeon in Atlanta, GA",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best plastic surgeon in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best primary care physician in Chicago, IL",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"best primary care physician in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best psychiatrist in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best psychiatrist in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best rheumatologist in Atlanta, GA",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"best rheumatologist in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best spine surgeon in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"best spine surgeon in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best urgent care clinic in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"best urgent care clinic in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"cancer center in Los Angeles, CA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"cancer center in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"cardiac surgeon in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"cardiac surgeon in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"cardiologist in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"cardiologist in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"children's hospital in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"children's hospital in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"concierge doctor in Chicago, IL with good reviews",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"concierge doctor in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"dermatologist in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"dermatologist in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"endocrinologist in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"endocrinologist in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"family doctor in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"family doctor in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"gastroenterologist in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"gastroenterologist in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"general surgeon in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"general surgeon in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"geriatrician in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"geriatrician in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"hand surgeon in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"hand surgeon in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"heart hospital in Chicago, IL with good reviews",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"heart hospital in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Seattle, WA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"imaging center in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"imaging center in Seattle, WA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"internal medicine doctor in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"internal medicine doctor in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"neurologist in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"neurologist in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"nurse practitioner in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"nurse practitioner in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"orthopedic surgeon in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"orthopedic surgeon in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"outpatient surgery center in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"outpatient surgery center in Houston, TX with good reviews",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"pediatrician in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"pediatrician in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"physical therapy clinic in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"physical therapy clinic in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"plastic surgeon in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"plastic surgeon in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"primary care physician in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Primary care,"primary care physician in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"psychiatrist in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"psychiatrist in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"rheumatologist in Atlanta, GA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,B,2026-12-10,Office-based specialists,"rheumatologist in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"spine surgeon in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Surgeons,"spine surgeon in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"urgent care clinic in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,B,2026-12-10,Hospitals or facilities,"urgent care clinic in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"ENT surgeon in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"ENT surgeon in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"OB-GYN in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"OB-GYN in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"allergist in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"allergist in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"bariatric surgeon in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"bariatric surgeon in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best ENT surgeon in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best ENT surgeon in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best OB-GYN in Atlanta, GA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best OB-GYN in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best allergist in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best allergist in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best bariatric surgeon in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best bariatric surgeon in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best cancer center in Los Angeles, CA",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best cancer center in New York, NY",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best cardiac surgeon in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best cardiac surgeon in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best cardiologist in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best cardiologist in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best children's hospital in Philadelphia, PA",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best children's hospital in Phoenix, AZ",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best concierge doctor in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best concierge doctor in Houston, TX",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best dermatologist in Atlanta, GA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best dermatologist in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best endocrinologist in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best endocrinologist in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best family doctor in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best family doctor in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best gastroenterologist in Chicago, IL",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best gastroenterologist in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best general surgeon in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best general surgeon in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best geriatrician in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best geriatrician in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best hand surgeon in Chicago, IL",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best hand surgeon in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best heart hospital in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best heart hospital in Houston, TX",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best hospital for knee replacement in Atlanta, GA",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best hospital for knee replacement in Seattle, WA",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best imaging center in Atlanta, GA",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best imaging center in Seattle, WA",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best internal medicine doctor in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best internal medicine doctor in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best neurologist in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best neurologist in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best nurse practitioner in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best nurse practitioner in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best orthopedic surgeon in Chicago, IL",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best orthopedic surgeon in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best outpatient surgery center in Chicago, IL",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best outpatient surgery center in Houston, TX",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best pediatrician in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best pediatrician in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best physical therapy clinic in Los Angeles, CA",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best physical therapy clinic in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best plastic surgeon in Atlanta, GA",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best plastic surgeon in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best primary care physician in Chicago, IL",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"best primary care physician in Houston, TX",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best psychiatrist in Los Angeles, CA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best psychiatrist in New York, NY",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best rheumatologist in Atlanta, GA",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"best rheumatologist in Seattle, WA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best spine surgeon in Philadelphia, PA",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"best spine surgeon in Phoenix, AZ",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best urgent care clinic in Austin, TX",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"best urgent care clinic in Denver, CO",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"cancer center in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"cancer center in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"cardiac surgeon in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"cardiac surgeon in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"cardiologist in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"cardiologist in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"children's hospital in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"children's hospital in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"concierge doctor in Chicago, IL with good reviews",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"concierge doctor in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"dermatologist in Atlanta, GA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"dermatologist in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"endocrinologist in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"endocrinologist in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"family doctor in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"family doctor in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"gastroenterologist in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"gastroenterologist in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"general surgeon in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"general surgeon in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"geriatrician in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"geriatrician in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"hand surgeon in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"hand surgeon in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"heart hospital in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"heart hospital in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"hospital for knee replacement in Atlanta, GA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"hospital for knee replacement in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"imaging center in Atlanta, GA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"imaging center in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"internal medicine doctor in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"internal medicine doctor in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"neurologist in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"neurologist in Denver, CO with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"nurse practitioner in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"nurse practitioner in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"orthopedic surgeon in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"orthopedic surgeon in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"outpatient surgery center in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"outpatient surgery center in Houston, TX with good reviews",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"pediatrician in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"pediatrician in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"physical therapy clinic in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"physical therapy clinic in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"plastic surgeon in Atlanta, GA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"plastic surgeon in Seattle, WA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"primary care physician in Chicago, IL with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Primary care,"primary care physician in Houston, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"psychiatrist in Los Angeles, CA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"psychiatrist in New York, NY with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"rheumatologist in Atlanta, GA with good reviews",success,1,0
+Perplexity,Perplexity Agent API,C,2026-12-11,Office-based specialists,"rheumatologist in Seattle, WA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"spine surgeon in Philadelphia, PA with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Surgeons,"spine surgeon in Phoenix, AZ with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"urgent care clinic in Austin, TX with good reviews",success,1,1
+Perplexity,Perplexity Agent API,C,2026-12-11,Hospitals or facilities,"urgent care clinic in Denver, CO with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"ENT surgeon in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"ENT surgeon in Phoenix, AZ with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"OB-GYN in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"OB-GYN in Seattle, WA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"allergist in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"allergist in Phoenix, AZ with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"bariatric surgeon in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"bariatric surgeon in New York, NY with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"best ENT surgeon in Philadelphia, PA",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best ENT surgeon in Phoenix, AZ",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"best OB-GYN in Atlanta, GA",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"best OB-GYN in Seattle, WA",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best allergist in Philadelphia, PA",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best allergist in Phoenix, AZ",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best bariatric surgeon in Los Angeles, CA",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best bariatric surgeon in New York, NY",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best cancer center in Los Angeles, CA",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best cancer center in New York, NY",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best cardiac surgeon in Austin, TX",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best cardiac surgeon in Denver, CO",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best cardiologist in Austin, TX",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best cardiologist in Denver, CO",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best children's hospital in Philadelphia, PA",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best children's hospital in Phoenix, AZ",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"best concierge doctor in Chicago, IL",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"best concierge doctor in Houston, TX",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best dermatologist in Atlanta, GA",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best dermatologist in Seattle, WA",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best endocrinologist in Los Angeles, CA",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best endocrinologist in New York, NY",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"best family doctor in Los Angeles, CA",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"best family doctor in New York, NY",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best gastroenterologist in Chicago, IL",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best gastroenterologist in Houston, TX",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best general surgeon in Austin, TX",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best general surgeon in Denver, CO",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"best geriatrician in Los Angeles, CA",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"best geriatrician in New York, NY",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best hand surgeon in Chicago, IL",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best hand surgeon in Houston, TX",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best heart hospital in Chicago, IL",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best heart hospital in Houston, TX",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Atlanta, GA",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Seattle, WA",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best imaging center in Atlanta, GA",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best imaging center in Seattle, WA",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"best internal medicine doctor in Austin, TX",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"best internal medicine doctor in Denver, CO",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best neurologist in Austin, TX",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best neurologist in Denver, CO",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"best nurse practitioner in Philadelphia, PA",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"best nurse practitioner in Phoenix, AZ",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best orthopedic surgeon in Chicago, IL",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best orthopedic surgeon in Houston, TX",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Chicago, IL",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Houston, TX",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"best pediatrician in Philadelphia, PA",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"best pediatrician in Phoenix, AZ",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best physical therapy clinic in Los Angeles, CA",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best physical therapy clinic in New York, NY",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"best plastic surgeon in Atlanta, GA",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best plastic surgeon in Seattle, WA",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"best primary care physician in Chicago, IL",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"best primary care physician in Houston, TX",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best psychiatrist in Los Angeles, CA",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best psychiatrist in New York, NY",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best rheumatologist in Atlanta, GA",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"best rheumatologist in Seattle, WA",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best spine surgeon in Philadelphia, PA",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"best spine surgeon in Phoenix, AZ",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best urgent care clinic in Austin, TX",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"best urgent care clinic in Denver, CO",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"cancer center in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"cancer center in New York, NY with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"cardiac surgeon in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"cardiac surgeon in Denver, CO with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"cardiologist in Austin, TX with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"cardiologist in Denver, CO with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"children's hospital in Philadelphia, PA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"children's hospital in Phoenix, AZ with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"concierge doctor in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"concierge doctor in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"dermatologist in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"dermatologist in Seattle, WA with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"endocrinologist in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"endocrinologist in New York, NY with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"family doctor in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"family doctor in New York, NY with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"gastroenterologist in Chicago, IL with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"gastroenterologist in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"general surgeon in Austin, TX with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"general surgeon in Denver, CO with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"geriatrician in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"geriatrician in New York, NY with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"hand surgeon in Chicago, IL with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"hand surgeon in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"heart hospital in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"heart hospital in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Seattle, WA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"imaging center in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"imaging center in Seattle, WA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"internal medicine doctor in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"internal medicine doctor in Denver, CO with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"neurologist in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"neurologist in Denver, CO with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"nurse practitioner in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"nurse practitioner in Phoenix, AZ with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"orthopedic surgeon in Chicago, IL with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"orthopedic surgeon in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"outpatient surgery center in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"outpatient surgery center in Houston, TX with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"pediatrician in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"pediatrician in Phoenix, AZ with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"physical therapy clinic in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"physical therapy clinic in New York, NY with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"plastic surgeon in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Surgeons,"plastic surgeon in Seattle, WA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Primary care,"primary care physician in Chicago, IL with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Primary care,"primary care physician in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"psychiatrist in Los Angeles, CA with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"psychiatrist in New York, NY with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"rheumatologist in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Office-based specialists,"rheumatologist in Seattle, WA with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"spine surgeon in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Surgeons,"spine surgeon in Phoenix, AZ with good reviews",success,1,0
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"urgent care clinic in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,A,2026-12-10,Hospitals or facilities,"urgent care clinic in Denver, CO with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Surgeons,"ENT surgeon in Philadelphia, PA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"ENT surgeon in Phoenix, AZ with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Primary care,"OB-GYN in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"OB-GYN in Seattle, WA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"allergist in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"allergist in Phoenix, AZ with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"bariatric surgeon in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"bariatric surgeon in New York, NY with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Surgeons,"best ENT surgeon in Philadelphia, PA",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best ENT surgeon in Phoenix, AZ",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best OB-GYN in Atlanta, GA",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best OB-GYN in Seattle, WA",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best allergist in Philadelphia, PA",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best allergist in Phoenix, AZ",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best bariatric surgeon in Los Angeles, CA",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best bariatric surgeon in New York, NY",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best cancer center in Los Angeles, CA",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best cancer center in New York, NY",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best cardiac surgeon in Austin, TX",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best cardiac surgeon in Denver, CO",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best cardiologist in Austin, TX",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best cardiologist in Denver, CO",success,1,1
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best children's hospital in Philadelphia, PA",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best children's hospital in Phoenix, AZ",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best concierge doctor in Chicago, IL",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best concierge doctor in Houston, TX",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best dermatologist in Atlanta, GA",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best dermatologist in Seattle, WA",success,1,1
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best endocrinologist in Los Angeles, CA",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best endocrinologist in New York, NY",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best family doctor in Los Angeles, CA",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best family doctor in New York, NY",success,1,1
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best gastroenterologist in Chicago, IL",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best gastroenterologist in Houston, TX",success,1,1
+Gemini,consumer website,B,2026-12-10,Surgeons,"best general surgeon in Austin, TX",success,1,1
+Gemini,consumer website,B,2026-12-10,Surgeons,"best general surgeon in Denver, CO",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best geriatrician in Los Angeles, CA",success,1,1
+Gemini,consumer website,B,2026-12-10,Primary care,"best geriatrician in New York, NY",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best hand surgeon in Chicago, IL",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best hand surgeon in Houston, TX",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best heart hospital in Chicago, IL",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best heart hospital in Houston, TX",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Atlanta, GA",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best hospital for knee replacement in Seattle, WA",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best imaging center in Atlanta, GA",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best imaging center in Seattle, WA",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best internal medicine doctor in Austin, TX",success,1,1
+Gemini,consumer website,B,2026-12-10,Primary care,"best internal medicine doctor in Denver, CO",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best neurologist in Austin, TX",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best neurologist in Denver, CO",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best nurse practitioner in Philadelphia, PA",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best nurse practitioner in Phoenix, AZ",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best orthopedic surgeon in Chicago, IL",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best orthopedic surgeon in Houston, TX",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Chicago, IL",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best outpatient surgery center in Houston, TX",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best pediatrician in Philadelphia, PA",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best pediatrician in Phoenix, AZ",success,1,1
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best physical therapy clinic in Los Angeles, CA",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best physical therapy clinic in New York, NY",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best plastic surgeon in Atlanta, GA",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best plastic surgeon in Seattle, WA",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"best primary care physician in Chicago, IL",success,1,1
+Gemini,consumer website,B,2026-12-10,Primary care,"best primary care physician in Houston, TX",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best psychiatrist in Los Angeles, CA",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best psychiatrist in New York, NY",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best rheumatologist in Atlanta, GA",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"best rheumatologist in Seattle, WA",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best spine surgeon in Philadelphia, PA",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"best spine surgeon in Phoenix, AZ",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best urgent care clinic in Austin, TX",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"best urgent care clinic in Denver, CO",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"cancer center in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"cancer center in New York, NY with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"cardiac surgeon in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Surgeons,"cardiac surgeon in Denver, CO with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"cardiologist in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"cardiologist in Denver, CO with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"children's hospital in Philadelphia, PA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"children's hospital in Phoenix, AZ with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"concierge doctor in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"concierge doctor in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"dermatologist in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"dermatologist in Seattle, WA with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"endocrinologist in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"endocrinologist in New York, NY with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"family doctor in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"family doctor in New York, NY with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"gastroenterologist in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"gastroenterologist in Houston, TX with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"general surgeon in Austin, TX with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"general surgeon in Denver, CO with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"geriatrician in Los Angeles, CA with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Primary care,"geriatrician in New York, NY with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"hand surgeon in Chicago, IL with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Surgeons,"hand surgeon in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"heart hospital in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"heart hospital in Houston, TX with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"hospital for knee replacement in Seattle, WA with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"imaging center in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"imaging center in Seattle, WA with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Primary care,"internal medicine doctor in Austin, TX with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"internal medicine doctor in Denver, CO with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"neurologist in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"neurologist in Denver, CO with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"nurse practitioner in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Primary care,"nurse practitioner in Phoenix, AZ with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"orthopedic surgeon in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"orthopedic surgeon in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"outpatient surgery center in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"outpatient surgery center in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Primary care,"pediatrician in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Primary care,"pediatrician in Phoenix, AZ with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"physical therapy clinic in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"physical therapy clinic in New York, NY with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Surgeons,"plastic surgeon in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Surgeons,"plastic surgeon in Seattle, WA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"primary care physician in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Primary care,"primary care physician in Houston, TX with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"psychiatrist in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"psychiatrist in New York, NY with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"rheumatologist in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Office-based specialists,"rheumatologist in Seattle, WA with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Surgeons,"spine surgeon in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Surgeons,"spine surgeon in Phoenix, AZ with good reviews",success,1,0
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"urgent care clinic in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,B,2026-12-10,Hospitals or facilities,"urgent care clinic in Denver, CO with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"ENT surgeon in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"ENT surgeon in Phoenix, AZ with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"OB-GYN in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"OB-GYN in Seattle, WA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"allergist in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"allergist in Phoenix, AZ with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"bariatric surgeon in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"bariatric surgeon in New York, NY with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"best ENT surgeon in Philadelphia, PA",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"best ENT surgeon in Phoenix, AZ",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"best OB-GYN in Atlanta, GA",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"best OB-GYN in Seattle, WA",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best allergist in Philadelphia, PA",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best allergist in Phoenix, AZ",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"best bariatric surgeon in Los Angeles, CA",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"best bariatric surgeon in New York, NY",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best cancer center in Los Angeles, CA",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best cancer center in New York, NY",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"best cardiac surgeon in Austin, TX",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"best cardiac surgeon in Denver, CO",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best cardiologist in Austin, TX",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best cardiologist in Denver, CO",success,1,1
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best children's hospital in Philadelphia, PA",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best children's hospital in Phoenix, AZ",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"best concierge doctor in Chicago, IL",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"best concierge doctor in Houston, TX",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best dermatologist in Atlanta, GA",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best dermatologist in Seattle, WA",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best endocrinologist in Los Angeles, CA",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best endocrinologist in New York, NY",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"best family doctor in Los Angeles, CA",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"best family doctor in New York, NY",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best gastroenterologist in Chicago, IL",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best gastroenterologist in Houston, TX",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"best general surgeon in Austin, TX",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"best general surgeon in Denver, CO",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"best geriatrician in Los Angeles, CA",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"best geriatrician in New York, NY",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"best hand surgeon in Chicago, IL",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"best hand surgeon in Houston, TX",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best heart hospital in Chicago, IL",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best heart hospital in Houston, TX",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best hospital for knee replacement in Atlanta, GA",success,1,1
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best hospital for knee replacement in Seattle, WA",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best imaging center in Atlanta, GA",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best imaging center in Seattle, WA",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"best internal medicine doctor in Austin, TX",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"best internal medicine doctor in Denver, CO",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best neurologist in Austin, TX",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best neurologist in Denver, CO",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"best nurse practitioner in Philadelphia, PA",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"best nurse practitioner in Phoenix, AZ",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"best orthopedic surgeon in Chicago, IL",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"best orthopedic surgeon in Houston, TX",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best outpatient surgery center in Chicago, IL",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best outpatient surgery center in Houston, TX",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"best pediatrician in Philadelphia, PA",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"best pediatrician in Phoenix, AZ",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best physical therapy clinic in Los Angeles, CA",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best physical therapy clinic in New York, NY",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"best plastic surgeon in Atlanta, GA",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"best plastic surgeon in Seattle, WA",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"best primary care physician in Chicago, IL",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"best primary care physician in Houston, TX",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best psychiatrist in Los Angeles, CA",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best psychiatrist in New York, NY",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best rheumatologist in Atlanta, GA",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"best rheumatologist in Seattle, WA",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"best spine surgeon in Philadelphia, PA",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"best spine surgeon in Phoenix, AZ",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best urgent care clinic in Austin, TX",success,1,1
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"best urgent care clinic in Denver, CO",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"cancer center in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"cancer center in New York, NY with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"cardiac surgeon in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"cardiac surgeon in Denver, CO with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"cardiologist in Austin, TX with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"cardiologist in Denver, CO with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"children's hospital in Philadelphia, PA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"children's hospital in Phoenix, AZ with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"concierge doctor in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"concierge doctor in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"dermatologist in Atlanta, GA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"dermatologist in Seattle, WA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"endocrinologist in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"endocrinologist in New York, NY with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"family doctor in Los Angeles, CA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"family doctor in New York, NY with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"gastroenterologist in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"gastroenterologist in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"general surgeon in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"general surgeon in Denver, CO with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"geriatrician in Los Angeles, CA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"geriatrician in New York, NY with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"hand surgeon in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"hand surgeon in Houston, TX with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"heart hospital in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"heart hospital in Houston, TX with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"hospital for knee replacement in Atlanta, GA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"hospital for knee replacement in Seattle, WA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"imaging center in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"imaging center in Seattle, WA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"internal medicine doctor in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"internal medicine doctor in Denver, CO with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"neurologist in Austin, TX with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"neurologist in Denver, CO with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"nurse practitioner in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"nurse practitioner in Phoenix, AZ with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"orthopedic surgeon in Chicago, IL with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"orthopedic surgeon in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"outpatient surgery center in Chicago, IL with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"outpatient surgery center in Houston, TX with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"pediatrician in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"pediatrician in Phoenix, AZ with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"physical therapy clinic in Los Angeles, CA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"physical therapy clinic in New York, NY with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"plastic surgeon in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"plastic surgeon in Seattle, WA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Primary care,"primary care physician in Chicago, IL with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Primary care,"primary care physician in Houston, TX with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"psychiatrist in Los Angeles, CA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"psychiatrist in New York, NY with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"rheumatologist in Atlanta, GA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Office-based specialists,"rheumatologist in Seattle, WA with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Surgeons,"spine surgeon in Philadelphia, PA with good reviews",success,1,1
+Gemini,consumer website,C,2026-12-11,Surgeons,"spine surgeon in Phoenix, AZ with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"urgent care clinic in Austin, TX with good reviews",success,1,0
+Gemini,consumer website,C,2026-12-11,Hospitals or facilities,"urgent care clinic in Denver, CO with good reviews",success,1,0
